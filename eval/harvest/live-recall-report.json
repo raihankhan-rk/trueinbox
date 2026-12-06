@@ -1,0 +1,257 @@
+{
+  "harvestedAt": "2026-12-06",
+  "total": 34,
+  "listHits": 34,
+  "mxOnlyHits": 0,
+  "misses": 0,
+  "listOnlyRecall": 1,
+  "listOrMxRecall": 1,
+  "mxOnlyRecallAmongListMisses": null,
+  "counterfactualMxCatchRateIfRemovedFromList": 0.6470588235294118,
+  "mxFingerprint": [
+    {
+      "domain": "adb3s.com",
+      "mxHosts": [
+        "generator.email"
+      ],
+      "matched": "generator.email"
+    },
+    {
+      "domain": "bwmyga.com",
+      "mxHosts": [
+        "mail.bwmyga.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "datatransfer.site",
+      "mxHosts": [
+        "mail.datatransfer.site"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "denipl.net",
+      "mxHosts": [
+        "mx4.beavis99.com",
+        "mx4.beavis99.net"
+      ],
+      "matched": "beavis99.com"
+    },
+    {
+      "domain": "emailnox.live",
+      "mxHosts": [
+        "mx4.emailnox.live",
+        "mx5.emailnox.live",
+        "mx1.emailnox.live",
+        "mx2.emailnox.live",
+        "mx3.emailnox.live"
+      ],
+      "matched": "mx4.emailnox.live"
+    },
+    {
+      "domain": "forliion.com",
+      "mxHosts": [
+        "mail.forliion.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "gmeenramy.com",
+      "mxHosts": [
+        "mail.gmeenramy.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "grr.la",
+      "mxHosts": [
+        "grr.la"
+      ],
+      "matched": "grr.la"
+    },
+    {
+      "domain": "guerrillamail.biz",
+      "mxHosts": [
+        "mail.guerrillamail.biz"
+      ],
+      "matched": "guerrillamail.biz"
+    },
+    {
+      "domain": "guerrillamail.com",
+      "mxHosts": [
+        "mail.guerrillamail.com"
+      ],
+      "matched": "mail.guerrillamail.com"
+    },
+    {
+      "domain": "guerrillamail.de",
+      "mxHosts": [
+        "mail.guerrillamail.de"
+      ],
+      "matched": "guerrillamail.de"
+    },
+    {
+      "domain": "guerrillamail.info",
+      "mxHosts": [
+        "_dc-mx.95642e8dce05.guerrillamail.info"
+      ],
+      "matched": "guerrillamail.info"
+    },
+    {
+      "domain": "guerrillamail.net",
+      "mxHosts": [
+        "_dc-mx.8b0dfaa65e94.guerrillamail.net"
+      ],
+      "matched": "guerrillamail.net"
+    },
+    {
+      "domain": "guerrillamail.org",
+      "mxHosts": [
+        "_dc-mx.1d1000604dfb.guerrillamail.org"
+      ],
+      "matched": "guerrillamail.org"
+    },
+    {
+      "domain": "guerrillamailblock.com",
+      "mxHosts": [
+        "mail.guerrillamailblock.com"
+      ],
+      "matched": "guerrillamailblock.com"
+    },
+    {
+      "domain": "khamu.me",
+      "mxHosts": [
+        "generator.email"
+      ],
+      "matched": "generator.email"
+    },
+    {
+      "domain": "lazago.com",
+      "mxHosts": [
+        "mail.lazago.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "lebab.nl",
+      "mxHosts": [
+        "generator.email"
+      ],
+      "matched": "generator.email"
+    },
+    {
+      "domain": "maildrop.cc",
+      "mxHosts": [
+        "mx.maildrop.cc"
+      ],
+      "matched": "maildrop.cc"
+    },
+    {
+      "domain": "mailtiktoknew.us",
+      "mxHosts": [
+        "emailfake.com"
+      ],
+      "matched": "emailfake.com"
+    },
+    {
+      "domain": "mailto.plus",
+      "mxHosts": [
+        "mx.fex.plus"
+      ],
+      "matched": "mx.fex.plus"
+    },
+    {
+      "domain": "minafter.com",
+      "mxHosts": [
+        "mail.minafter.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "necub.com",
+      "mxHosts": [
+        "mail.necub.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "olipii.com",
+      "mxHosts": [
+        "mail.olipii.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "ooynib.com",
+      "mxHosts": [
+        "mail.ooynib.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "pokemail.net",
+      "mxHosts": [
+        "mail.pokemail.net"
+      ],
+      "matched": "pokemail.net"
+    },
+    {
+      "domain": "quinz.me",
+      "mxHosts": [
+        "emailfake.com"
+      ],
+      "matched": "emailfake.com"
+    },
+    {
+      "domain": "ripelane.com",
+      "mxHosts": [
+        "mail.ripelane.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "ruutukf.com",
+      "mxHosts": [
+        "mail.ruutukf.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "sharklasers.com",
+      "mxHosts": [
+        "mail.guerrillamail.com"
+      ],
+      "matched": "mail.guerrillamail.com"
+    },
+    {
+      "domain": "spam4.me",
+      "mxHosts": [
+        "smtp.spam4.me"
+      ],
+      "matched": "spam4.me"
+    },
+    {
+      "domain": "streamwolf.store",
+      "mxHosts": [
+        "generator.email"
+      ],
+      "matched": "generator.email"
+    },
+    {
+      "domain": "tanpony.com",
+      "mxHosts": [
+        "mail.tanpony.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "thehjhvj.ink",
+      "mxHosts": [
+        "generator.email"
+      ],
+      "matched": "generator.email"
+    }
+  ],
+  "missDetails": []
+}

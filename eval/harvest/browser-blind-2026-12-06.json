@@ -1,0 +1,231 @@
+{
+  "harvestedAt": "2026-12-06",
+  "method": "browser",
+  "note": "Live addresses read from temp-mail sites' own pages. Blind check against the branch disposable list + dns.google MX was performed by the reporter BEFORE these domains were added to manual-disposable.",
+  "blindCheck": {
+    "checkedAt": "2026-12-06",
+    "distinctDomains": 21,
+    "listOnlyHits": 17,
+    "listOnlyRecall": 0.8095238095238095,
+    "listOnlyRecallPercent": 81,
+    "listPlusMxHits": 20,
+    "listPlusMxRecall": 0.9523809523809523,
+    "listPlusMxRecallPercent": 95,
+    "mxResolver": "dns.google",
+    "listMisses": [
+      {
+        "domain": "mailtiktoknew.us",
+        "mx": "emailfake.com",
+        "caughtByMx": true
+      },
+      {
+        "domain": "lebab.nl",
+        "mx": "generator.email",
+        "caughtByMx": true
+      },
+      {
+        "domain": "adb3s.com",
+        "mx": "generator.email",
+        "caughtByMx": true
+      },
+      {
+        "domain": "emailnox.live",
+        "site": "mohmal.com",
+        "mx": [
+          "mx1.emailnox.live",
+          "mx2.emailnox.live",
+          "mx3.emailnox.live",
+          "mx4.emailnox.live",
+          "mx5.emailnox.live"
+        ],
+        "caughtByMx": false,
+        "note": "Self-hosted MX on the rotating domain itself — not on previously known burner hosts."
+      }
+    ]
+  },
+  "batch1": [
+    {
+      "email": "million.arin@forliion.com",
+      "domain": "forliion.com",
+      "site": "fakemail.net"
+    },
+    {
+      "email": "avenir.quintavius@minafter.com",
+      "domain": "minafter.com",
+      "site": "minuteinbox.com"
+    },
+    {
+      "email": "lefyazomle@necub.com",
+      "domain": "necub.com",
+      "site": "tempail.com"
+    },
+    {
+      "email": "msay63@khamu.me",
+      "domain": "khamu.me",
+      "site": "generator.email"
+    },
+    {
+      "email": "cdingtea@quinz.me",
+      "domain": "quinz.me",
+      "site": "emailfake.com"
+    },
+    {
+      "email": "etpfu@mailto.plus",
+      "domain": "mailto.plus",
+      "site": "tempmail.plus"
+    },
+    {
+      "email": "nwidcgdy@sharklasers.com",
+      "domain": "sharklasers.com",
+      "site": "guerrillamail.com"
+    },
+    {
+      "email": "11j431u+bl0a1yot8hdww@sharklasers.com",
+      "domain": "sharklasers.com",
+      "site": "guerrillamail.com"
+    },
+    {
+      "email": "user@maildrop.cc",
+      "domain": "maildrop.cc",
+      "site": "maildrop.cc",
+      "note": "User-chosen local part"
+    }
+  ],
+  "batch1GuerrillaDropdown": [
+    "sharklasers.com",
+    "guerrillamail.info",
+    "grr.la",
+    "guerrillamail.biz",
+    "guerrillamail.com",
+    "guerrillamail.de",
+    "guerrillamail.net",
+    "guerrillamail.org",
+    "guerrillamailblock.com",
+    "pokemail.net",
+    "spam4.me"
+  ],
+  "batch2": [
+    {
+      "email": "kazutti@mailtiktoknew.us",
+      "domain": "mailtiktoknew.us",
+      "site": "generator.email",
+      "blindListHit": false,
+      "blindMxHit": true,
+      "mx": "emailfake.com"
+    },
+    {
+      "email": "ivanngombo@lebab.nl",
+      "domain": "lebab.nl",
+      "site": "generator.email",
+      "blindListHit": false,
+      "blindMxHit": true,
+      "mx": "generator.email"
+    },
+    {
+      "email": "jlmason76@adb3s.com",
+      "domain": "adb3s.com",
+      "site": "generator.email",
+      "blindListHit": false,
+      "blindMxHit": true,
+      "mx": "generator.email"
+    },
+    {
+      "email": "seniordimetrio@thehjhvj.ink",
+      "domain": "thehjhvj.ink",
+      "site": "emailfake.com",
+      "blindListHit": true
+    },
+    {
+      "email": "tsebaout@streamwolf.store",
+      "domain": "streamwolf.store",
+      "site": "emailfake.com",
+      "blindListHit": true
+    },
+    {
+      "email": "yishai.keyson@forliion.com",
+      "domain": "forliion.com",
+      "site": "fakemail.net",
+      "blindListHit": true
+    },
+    {
+      "email": "adarien.mukunda@forliion.com",
+      "domain": "forliion.com",
+      "site": "fakemail.net",
+      "blindListHit": true
+    },
+    {
+      "email": "mouhamadou.teryn@forliion.com",
+      "domain": "forliion.com",
+      "site": "fakemail.net",
+      "blindListHit": true
+    },
+    {
+      "email": "abijah.surya@forliion.com",
+      "domain": "forliion.com",
+      "site": "fakemail.net",
+      "blindListHit": true
+    },
+    {
+      "email": "genessa.rihanna@minafter.com",
+      "domain": "minafter.com",
+      "site": "minuteinbox.com",
+      "blindListHit": true
+    },
+    {
+      "email": "devontae.exander@minafter.com",
+      "domain": "minafter.com",
+      "site": "minuteinbox.com",
+      "blindListHit": true
+    },
+    {
+      "email": "ardis.westyn@minafter.com",
+      "domain": "minafter.com",
+      "site": "minuteinbox.com",
+      "blindListHit": true
+    },
+    {
+      "email": "zerzefurza@necub.com",
+      "domain": "necub.com",
+      "site": "tempail.com",
+      "blindListHit": true
+    },
+    {
+      "email": "kolos43956@lazago.com",
+      "domain": "lazago.com",
+      "site": "temp-mail.org",
+      "blindListHit": true
+    },
+    {
+      "email": "u2cmf4iwjt@gmeenramy.com",
+      "domain": "gmeenramy.com",
+      "site": "temp-mail.io",
+      "blindListHit": true
+    },
+    {
+      "email": "660b6b7b6c@emailnox.live",
+      "domain": "emailnox.live",
+      "site": "mohmal.com",
+      "blindListHit": false,
+      "blindMxHit": false,
+      "mx": [
+        "mx1.emailnox.live",
+        "mx2.emailnox.live",
+        "mx3.emailnox.live",
+        "mx4.emailnox.live",
+        "mx5.emailnox.live"
+      ]
+    },
+    {
+      "email": "lindon.merit@datatransfer.site",
+      "domain": "datatransfer.site",
+      "site": "disposablemail.com",
+      "blindListHit": true
+    },
+    {
+      "email": "sumuqini@denipl.net",
+      "domain": "denipl.net",
+      "site": "tempmailo.com",
+      "blindListHit": true
+    }
+  ]
+}

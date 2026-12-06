@@ -1,0 +1,213 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-06",
+  "removals": [
+    {
+      "domain": "mooo.com",
+      "reason": "FreeDNS (afraid.org) shared dynamic-DNS parent with real mailbox users."
+    },
+    {
+      "domain": "chickenkiller.com",
+      "reason": "FreeDNS shared public domain; same FP class as mooo.com."
+    },
+    {
+      "domain": "us.to",
+      "reason": "FreeDNS shared public domain."
+    },
+    {
+      "domain": "rf.gd",
+      "reason": "InfinityFree shared free-hosting parent."
+    },
+    {
+      "domain": "uk.to",
+      "reason": "FreeDNS shared parent (found via Tranco-100k FP scan)."
+    },
+    {
+      "domain": "ezua.com",
+      "reason": "FreeDNS shared parent (Tranco-100k FP scan)."
+    },
+    {
+      "domain": "25u.com",
+      "reason": "FreeDNS shared parent (Tranco-100k FP scan)."
+    },
+    {
+      "domain": "zyns.com",
+      "reason": "FreeDNS shared parent (Tranco-100k FP scan)."
+    },
+    {
+      "domain": "ftp.sh",
+      "reason": "FreeDNS/afraid.org shared parent (Tranco-100k FP scan)."
+    },
+    {
+      "domain": "ydns.eu",
+      "reason": "Free dynamic-DNS parent (Tranco-100k FP scan)."
+    },
+    {
+      "domain": "co.cc",
+      "reason": "Free subdomain registry parent (Tranco-100k FP scan)."
+    },
+    {
+      "domain": "42web.io",
+      "reason": "Byet/InfinityFree-style free hosting parent (Tranco-100k FP scan)."
+    },
+    {
+      "domain": "qd.je",
+      "reason": "DigitalPlat free-domain parent (Tranco-100k FP scan)."
+    },
+    {
+      "domain": "mail-tester.com",
+      "reason": "Spam/deliverability testing product — not disposable mail. force-remove."
+    },
+    {
+      "domain": "webhook.site",
+      "reason": "HTTP webhook debugging tool — not disposable mail. force-remove."
+    },
+    {
+      "domain": "yourdomain.com",
+      "reason": "Placeholder domain with Google MX — not disposable mail. force-remove."
+    },
+    {
+      "domain": "bugmenot.com",
+      "reason": "Shared-password cheat site — not disposable mail. force-remove."
+    },
+    {
+      "domain": "vpn64.de",
+      "reason": "VPN/personal domain, not a public throwaway mailbox. force-remove."
+    }
+  ],
+  "kept_specific_subdomains": [
+    {
+      "domain": "dis.hopto.org",
+      "reason": "Specific No-IP disposable hostname; parent hopto.org denylisted."
+    },
+    {
+      "domain": "gpt-mail.myftp.org",
+      "reason": "Specific disposable hostname; parent myftp.org denylisted."
+    },
+    {
+      "domain": "inmune.ddns.net",
+      "reason": "Specific disposable hostname; parent ddns.net denylisted."
+    },
+    {
+      "domain": "ma1l.duckdns.org",
+      "reason": "Specific disposable hostname; parent duckdns.org denylisted."
+    },
+    {
+      "domain": "myhosrn.servehalflife.com",
+      "reason": "Specific disposable hostname; parent servehalflife.com denylisted."
+    }
+  ],
+  "exceptions_retained": [
+    {
+      "domain": "temp-mail.org",
+      "reason": "Throwaway product ranked in Tranco for its own traffic."
+    },
+    {
+      "domain": "10minutemail.com",
+      "reason": "Canonical temp-mail product in Tranco-100k."
+    },
+    {
+      "domain": "emailondeck.com",
+      "reason": "Disposable inbox product in Tranco-100k."
+    },
+    {
+      "domain": "generator.email",
+      "reason": "Disposable generator product in Tranco-100k."
+    },
+    {
+      "domain": "guerrillamail.com",
+      "reason": "Guerrilla Mail product in Tranco-100k."
+    },
+    {
+      "domain": "kuku.lu",
+      "reason": "Disposable service in Tranco-100k."
+    },
+    {
+      "domain": "mail.tm",
+      "reason": "mail.tm disposable API/service in Tranco-100k."
+    },
+    {
+      "domain": "mailinator.com",
+      "reason": "Mailinator product in Tranco-100k."
+    },
+    {
+      "domain": "moakt.com",
+      "reason": "Moakt temp-mail in Tranco-100k."
+    },
+    {
+      "domain": "mohmal.com",
+      "reason": "Mohmal temp-mail in Tranco-100k."
+    },
+    {
+      "domain": "tempmail.ninja",
+      "reason": "TempMail Ninja product in Tranco-100k."
+    },
+    {
+      "domain": "tempmail.plus",
+      "reason": "TempMail Plus product in Tranco-100k."
+    },
+    {
+      "domain": "yopmail.com",
+      "reason": "YOPmail product in Tranco-100k."
+    }
+  ],
+  "mx_fingerprint_additions": [
+    {
+      "hosts": ["generator.email", "emailfake.com", "fex.plus", "mx.fex.plus", "mailto.plus"],
+      "reason": "Browser harvest 2026-12-06: rotating domains khamu.me / quinz.me / mailto.plus point MX at these shared burner hosts — catches brand-new rotations before the domain list updates."
+    }
+  ],
+  "browser_blind_2026_12_06": {
+    "blind_before_additions": {
+      "distinctDomains": 21,
+      "listOnly": "17/21 = 81%",
+      "listPlusMx": "20/21 = 95%",
+      "mxResolver": "dns.google"
+    },
+    "manual_additions_after_blind": [
+      {
+        "domain": "mailtiktoknew.us",
+        "reason": "Blind list miss; MX→emailfake.com"
+      },
+      {
+        "domain": "lebab.nl",
+        "reason": "Blind list miss; MX→generator.email"
+      },
+      {
+        "domain": "adb3s.com",
+        "reason": "Blind list miss; MX→generator.email"
+      },
+      {
+        "domain": "emailnox.live",
+        "reason": "Blind miss on list and MX (self-hosted mxN.emailnox.live); mohmal.com rotating domain"
+      }
+    ],
+    "mx_hosts_added_for_future_rotations": [
+      "emailnox.live",
+      "mx1.emailnox.live",
+      "mx2.emailnox.live",
+      "mx3.emailnox.live",
+      "mx4.emailnox.live",
+      "mx5.emailnox.live",
+      "mohmal.com",
+      "beavis99.com",
+      "beavis99.net"
+    ]
+  },
+  "allowlist_additions_round2": [
+    {
+      "group": "privacy_long_lived",
+      "reason": "Long-lived mailbox / privacy providers — never disposable."
+    },
+    {
+      "group": "regional_consumer_isp",
+      "reason": "Major regional free/ISP mailbox providers from round-2 audit."
+    }
+  ],
+  "notes": [
+    "Specific FreeDNS/No-IP/DuckDNS children that are known burner hosts remain listed; only shared parents are denylisted.",
+    "eu.org parent is shared infrastructure; specific *.eu.org disposable hosts may remain.",
+    "cock.li family is allowlisted as long-lived anonymous mail.",
+    "Tranco-100k FP scan is independent of the disposable list construction (corpus built from Tranco+Hipo+allowlist+companies)."
+  ]
+}

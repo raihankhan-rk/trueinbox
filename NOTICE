@@ -1,0 +1,21 @@
+trueinbox
+Copyright (c) 2026 raihan khan
+
+This product includes domain data from third-party sources. Attribution:
+
+---------------------------------------------------------------------------
+disposable-email-domains
+https://github.com/disposable-email-domains/disposable-email-domains
+
+License: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The disposable domain blocklist is dedicated to the public domain under CC0.
+---------------------------------------------------------------------------
+
+Tranco List (CI false-positive guard snapshot)
+https://tranco-list.eu/
+
+Used only as a pinned top-domain snapshot for CI collision checks; not
+redistributed as a detection signal inside the library runtime.
+---------------------------------------------------------------------------

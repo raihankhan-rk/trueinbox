@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "description": "Hand-curated disposable domains that supplement (or temporarily patch gaps in) upstream lists. Kept small and reviewable. Each entry has provenance in data/manual-disposable-provenance.json.",
+  "domains": [
+    "adb3s.com",
+    "emailnator.com",
+    "emailnox.live",
+    "guerrillamail.info",
+    "lebab.nl",
+    "mailtiktoknew.us",
+    "minuteinbox.com",
+    "spamgourmet.com",
+    "tempmail.com",
+    "tempmailaddress.com",
+    "tempmailo.com",
+    "throwaway.email"
+  ]
+}

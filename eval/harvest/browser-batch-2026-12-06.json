@@ -1,0 +1,69 @@
+{
+  "harvestedAt": "2026-12-06",
+  "method": "browser",
+  "note": "Live temp-mail addresses read from the sites' own pages on 6 Dec 2026.",
+  "entries": [
+    {
+      "email": "million.arin@forliion.com",
+      "domain": "forliion.com",
+      "site": "fakemail.net"
+    },
+    {
+      "email": "avenir.quintavius@minafter.com",
+      "domain": "minafter.com",
+      "site": "minuteinbox.com"
+    },
+    {
+      "email": "lefyazomle@necub.com",
+      "domain": "necub.com",
+      "site": "tempail.com"
+    },
+    {
+      "email": "msay63@khamu.me",
+      "domain": "khamu.me",
+      "site": "generator.email",
+      "note": "Rotating short-lived domain; MX points at generator.email"
+    },
+    {
+      "email": "cdingtea@quinz.me",
+      "domain": "quinz.me",
+      "site": "emailfake.com",
+      "note": "Rotating short-lived domain; MX points at emailfake.com"
+    },
+    {
+      "email": "etpfu@mailto.plus",
+      "domain": "mailto.plus",
+      "site": "tempmail.plus",
+      "note": "MX points at mx.fex.plus"
+    },
+    {
+      "email": "nwidcgdy@sharklasers.com",
+      "domain": "sharklasers.com",
+      "site": "guerrillamail.com"
+    },
+    {
+      "email": "11j431u+bl0a1yot8hdww@sharklasers.com",
+      "domain": "sharklasers.com",
+      "site": "guerrillamail.com"
+    },
+    {
+      "email": "user@maildrop.cc",
+      "domain": "maildrop.cc",
+      "site": "maildrop.cc",
+      "note": "User-chosen local part"
+    }
+  ],
+  "guerrillaDropdownDomains": [
+    "sharklasers.com",
+    "guerrillamail.info",
+    "grr.la",
+    "guerrillamail.biz",
+    "guerrillamail.com",
+    "guerrillamail.de",
+    "guerrillamail.net",
+    "guerrillamail.org",
+    "guerrillamailblock.com",
+    "pokemail.net",
+    "spam4.me"
+  ]
+}

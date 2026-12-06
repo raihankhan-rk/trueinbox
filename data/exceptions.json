@@ -1,0 +1,58 @@
+{
+  "version": 3,
+  "description": "Disposable entries that collide with Tranco top-10k or appear in the legit corpus Tranco-100k scan but are intentionally kept as disposable. Each entry requires a justification.",
+  "entries": [
+    {
+      "domain": "temp-mail.org",
+      "reason": "Public temporary-email product; Tranco rank reflects throwaway-product traffic."
+    },
+    {
+      "domain": "10minutemail.com",
+      "reason": "Canonical temporary-email service; Tranco traffic is the product itself."
+    },
+    {
+      "domain": "emailondeck.com",
+      "reason": "Public disposable inbox service ranked in Tranco for its own product traffic."
+    },
+    {
+      "domain": "generator.email",
+      "reason": "Disposable email generator / inbox product."
+    },
+    {
+      "domain": "guerrillamail.com",
+      "reason": "Guerrilla Mail temporary email service."
+    },
+    {
+      "domain": "kuku.lu",
+      "reason": "Japanese temporary email (m.kuku.lu) disposable service."
+    },
+    {
+      "domain": "mail.tm",
+      "reason": "mail.tm disposable email API/service."
+    },
+    {
+      "domain": "mailinator.com",
+      "reason": "Mailinator public disposable inbox product."
+    },
+    {
+      "domain": "moakt.com",
+      "reason": "Moakt temporary email service."
+    },
+    {
+      "domain": "mohmal.com",
+      "reason": "Mohmal temporary email service."
+    },
+    {
+      "domain": "tempmail.ninja",
+      "reason": "TempMail Ninja disposable email product."
+    },
+    {
+      "domain": "tempmail.plus",
+      "reason": "TempMail Plus disposable email product."
+    },
+    {
+      "domain": "yopmail.com",
+      "reason": "YOPmail temporary email service."
+    }
+  ]
+}

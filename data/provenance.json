@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-06",
+  "sources": [
+    {
+      "source": "disposable-email-domains",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "fetchedAt": "2026-12-06",
+      "count": 10502
+    },
+    {
+      "source": "trueinbox-manual",
+      "license": "MIT",
+      "homepage": "https://github.com/raihankhan-rk/trueinbox/blob/main/data/manual-disposable.json",
+      "fetchedAt": "2026-12-06",
+      "count": 8
+    }
+  ],
+  "notes": "Domains are attributed to the first upstream source in SOURCES order. Shared-infrastructure parents are never listed; specific children may remain."
+}

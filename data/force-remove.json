@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "description": "Domains that must be stripped from the disposable set even if upstream lists them. Not shared-infrastructure parents — wrong classifications / non-mailbox services.",
+  "domains": ["bugmenot.com", "mail-tester.com", "vpn64.de", "webhook.site", "yourdomain.com"]
+}
