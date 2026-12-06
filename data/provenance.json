@@ -14,7 +14,7 @@
       "license": "MIT",
       "homepage": "https://github.com/raihankhan-rk/trueinbox/blob/main/data/manual-disposable.json",
       "fetchedAt": "2026-12-06",
-      "count": 4
+      "count": 8
     }
   ],
   "notes": "Domains are attributed to the first upstream source in SOURCES order. Shared-infrastructure parents are never listed; specific children may remain."

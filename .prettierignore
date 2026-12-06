@@ -11,4 +11,5 @@ eval/corpora/fp-report.json
 eval/harvest/live-snapshot.json
 eval/harvest/live-ledger.json
 eval/harvest/live-recall-report.json
+eval/harvest/browser-blind-2026-12-06.json
 eval/holdout-report.json

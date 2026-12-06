@@ -116,6 +116,34 @@ describe('MX layer', () => {
     }
   })
 
+  it('MX-only hit via generator.email is disposable + likely (not certain)', async () => {
+    // Simulates a brand-new rotating domain hosted on generator.email infrastructure.
+    const r = await check('x@never-seen-before-rotator.test', {
+      mx: true,
+      mxResolver: async () => ['generator.email'],
+    })
+    expect(r.verdict).toBe('disposable')
+    expect(r.confidence).toBe('likely')
+    if (r.verdict === 'disposable') {
+      expect(r.reasons).toEqual([
+        expect.objectContaining({
+          code: 'disposable_mx',
+          mxHost: 'generator.email',
+          matched: 'generator.email',
+        }),
+      ])
+    }
+  })
+
+  it('MX-only hit via emailnox.live (mohmal infra) is disposable + likely', async () => {
+    const r = await check('x@fresh-mohmal-rotate.example', {
+      mx: true,
+      mxResolver: async () => ['mx1.emailnox.live', 'mx2.emailnox.live'],
+    })
+    expect(r.verdict).toBe('disposable')
+    expect(r.confidence).toBe('likely')
+  })
+
   it('treats no MX as a weak ok signal only', async () => {
     const r = await check('x@no-mx-here.example', {
       mx: true,

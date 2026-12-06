@@ -1,20 +1,53 @@
 {
   "harvestedAt": "2026-12-06",
-  "total": 25,
-  "listHits": 25,
+  "total": 34,
+  "listHits": 34,
   "mxOnlyHits": 0,
   "misses": 0,
   "listOnlyRecall": 1,
   "listOrMxRecall": 1,
   "mxOnlyRecallAmongListMisses": null,
-  "counterfactualMxCatchRateIfRemovedFromList": 0.6,
+  "counterfactualMxCatchRateIfRemovedFromList": 0.6470588235294118,
   "mxFingerprint": [
+    {
+      "domain": "adb3s.com",
+      "mxHosts": [
+        "generator.email"
+      ],
+      "matched": "generator.email"
+    },
     {
       "domain": "bwmyga.com",
       "mxHosts": [
         "mail.bwmyga.com"
       ],
       "matched": null
+    },
+    {
+      "domain": "datatransfer.site",
+      "mxHosts": [
+        "mail.datatransfer.site"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "denipl.net",
+      "mxHosts": [
+        "mx4.beavis99.com",
+        "mx4.beavis99.net"
+      ],
+      "matched": "beavis99.com"
+    },
+    {
+      "domain": "emailnox.live",
+      "mxHosts": [
+        "mx4.emailnox.live",
+        "mx5.emailnox.live",
+        "mx1.emailnox.live",
+        "mx2.emailnox.live",
+        "mx3.emailnox.live"
+      ],
+      "matched": "mx4.emailnox.live"
     },
     {
       "domain": "forliion.com",
@@ -94,11 +127,32 @@
       "matched": "generator.email"
     },
     {
+      "domain": "lazago.com",
+      "mxHosts": [
+        "mail.lazago.com"
+      ],
+      "matched": null
+    },
+    {
+      "domain": "lebab.nl",
+      "mxHosts": [
+        "generator.email"
+      ],
+      "matched": "generator.email"
+    },
+    {
       "domain": "maildrop.cc",
       "mxHosts": [
         "mx.maildrop.cc"
       ],
       "matched": "maildrop.cc"
+    },
+    {
+      "domain": "mailtiktoknew.us",
+      "mxHosts": [
+        "emailfake.com"
+      ],
+      "matched": "emailfake.com"
     },
     {
       "domain": "mailto.plus",
@@ -178,11 +232,25 @@
       "matched": "spam4.me"
     },
     {
+      "domain": "streamwolf.store",
+      "mxHosts": [
+        "generator.email"
+      ],
+      "matched": "generator.email"
+    },
+    {
       "domain": "tanpony.com",
       "mxHosts": [
         "mail.tanpony.com"
       ],
       "matched": null
+    },
+    {
+      "domain": "thehjhvj.ink",
+      "mxHosts": [
+        "generator.email"
+      ],
+      "matched": "generator.email"
     }
   ],
   "missDetails": []

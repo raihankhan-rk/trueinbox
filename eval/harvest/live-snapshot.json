@@ -6,7 +6,8 @@
     "guerrillamail-family",
     "temp-mail.io",
     "maildrop.cc",
-    "browser-harvest-2026-12-06"
+    "browser-harvest-2026-12-06",
+    "browser-blind-2026-12-06"
   ],
   "sourcesOk": [
     "mail.tm",
@@ -14,10 +15,20 @@
     "guerrillamail-family",
     "temp-mail.io",
     "maildrop.cc",
-    "browser-harvest-2026-12-06"
+    "browser-harvest-2026-12-06",
+    "browser-blind-2026-12-06"
   ],
   "sourcesFailed": [],
   "domains": [
+    {
+      "domain": "adb3s.com",
+      "source": "browser:generator.email",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "jlmason76@adb3s.com",
+      "mxHosts": [
+        "generator.email"
+      ]
+    },
     {
       "domain": "bwmyga.com",
       "source": "temp-mail.io",
@@ -27,18 +38,51 @@
       ]
     },
     {
+      "domain": "datatransfer.site",
+      "source": "browser:disposablemail.com",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "lindon.merit@datatransfer.site",
+      "mxHosts": [
+        "mail.datatransfer.site"
+      ]
+    },
+    {
+      "domain": "denipl.net",
+      "source": "browser:tempmailo.com",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "sumuqini@denipl.net",
+      "mxHosts": [
+        "mx4.beavis99.com",
+        "mx4.beavis99.net"
+      ]
+    },
+    {
+      "domain": "emailnox.live",
+      "source": "browser:mohmal.com",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "660b6b7b6c@emailnox.live",
+      "mxHosts": [
+        "mx4.emailnox.live",
+        "mx5.emailnox.live",
+        "mx1.emailnox.live",
+        "mx2.emailnox.live",
+        "mx3.emailnox.live"
+      ]
+    },
+    {
       "domain": "forliion.com",
       "source": "browser:fakemail.net",
       "harvestedAt": "2026-12-06",
-      "sampleEmail": "million.arin@forliion.com",
+      "sampleEmail": "abijah.surya@forliion.com",
       "mxHosts": [
         "mail.forliion.com"
       ]
     },
     {
       "domain": "gmeenramy.com",
-      "source": "temp-mail.io",
+      "source": "browser:temp-mail.io",
       "harvestedAt": "2026-12-06",
+      "sampleEmail": "u2cmf4iwjt@gmeenramy.com",
       "mxHosts": [
         "mail.gmeenramy.com"
       ]
@@ -125,12 +169,39 @@
       ]
     },
     {
+      "domain": "lazago.com",
+      "source": "browser:temp-mail.org",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "kolos43956@lazago.com",
+      "mxHosts": [
+        "mail.lazago.com"
+      ]
+    },
+    {
+      "domain": "lebab.nl",
+      "source": "browser:generator.email",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "ivanngombo@lebab.nl",
+      "mxHosts": [
+        "generator.email"
+      ]
+    },
+    {
       "domain": "maildrop.cc",
       "source": "browser:maildrop.cc",
       "harvestedAt": "2026-12-06",
-      "sampleEmail": "trueinbox@maildrop.cc",
+      "sampleEmail": "user@maildrop.cc",
       "mxHosts": [
         "mx.maildrop.cc"
+      ]
+    },
+    {
+      "domain": "mailtiktoknew.us",
+      "source": "browser:generator.email",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "kazutti@mailtiktoknew.us",
+      "mxHosts": [
+        "emailfake.com"
       ]
     },
     {
@@ -146,7 +217,7 @@
       "domain": "minafter.com",
       "source": "browser:minuteinbox.com",
       "harvestedAt": "2026-12-06",
-      "sampleEmail": "avenir.quintavius@minafter.com",
+      "sampleEmail": "ardis.westyn@minafter.com",
       "mxHosts": [
         "mail.minafter.com"
       ]
@@ -155,7 +226,7 @@
       "domain": "necub.com",
       "source": "browser:tempail.com",
       "harvestedAt": "2026-12-06",
-      "sampleEmail": "lefyazomle@necub.com",
+      "sampleEmail": "zerzefurza@necub.com",
       "mxHosts": [
         "mail.necub.com"
       ]
@@ -213,9 +284,9 @@
     },
     {
       "domain": "sharklasers.com",
-      "source": "browser:guerrillamail.com",
+      "source": "browser:guerrillamail.com-dropdown",
       "harvestedAt": "2026-12-06",
-      "sampleEmail": "nwidcgdy@sharklasers.com",
+      "sampleEmail": "probe@sharklasers.com",
       "mxHosts": [
         "mail.guerrillamail.com"
       ]
@@ -230,6 +301,15 @@
       ]
     },
     {
+      "domain": "streamwolf.store",
+      "source": "browser:emailfake.com",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "tsebaout@streamwolf.store",
+      "mxHosts": [
+        "generator.email"
+      ]
+    },
+    {
       "domain": "tanpony.com",
       "source": "temp-mail.io",
       "harvestedAt": "2026-12-06",
@@ -237,11 +317,61 @@
         "mail.tanpony.com"
       ],
       "sampleEmail": "0xsf7b21woc3u@tanpony.com"
+    },
+    {
+      "domain": "thehjhvj.ink",
+      "source": "browser:emailfake.com",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "seniordimetrio@thehjhvj.ink",
+      "mxHosts": [
+        "generator.email"
+      ]
     }
   ],
   "browserBatch": {
     "harvestedAt": "2026-12-06",
     "note": "Addresses read from the sites own pages (browser harvest). Includes Guerrilla Mail dropdown domains.",
     "count": 18
+  },
+  "blindBrowserCheck": {
+    "checkedAt": "2026-12-06",
+    "distinctDomains": 21,
+    "listOnlyHits": 17,
+    "listOnlyRecall": 0.8095238095238095,
+    "listOnlyRecallPercent": 81,
+    "listPlusMxHits": 20,
+    "listPlusMxRecall": 0.9523809523809523,
+    "listPlusMxRecallPercent": 95,
+    "mxResolver": "dns.google",
+    "listMisses": [
+      {
+        "domain": "mailtiktoknew.us",
+        "mx": "emailfake.com",
+        "caughtByMx": true
+      },
+      {
+        "domain": "lebab.nl",
+        "mx": "generator.email",
+        "caughtByMx": true
+      },
+      {
+        "domain": "adb3s.com",
+        "mx": "generator.email",
+        "caughtByMx": true
+      },
+      {
+        "domain": "emailnox.live",
+        "site": "mohmal.com",
+        "mx": [
+          "mx1.emailnox.live",
+          "mx2.emailnox.live",
+          "mx3.emailnox.live",
+          "mx4.emailnox.live",
+          "mx5.emailnox.live"
+        ],
+        "caughtByMx": false,
+        "note": "Self-hosted MX on the rotating domain itself — not on previously known burner hosts."
+      }
+    ]
   }
 }

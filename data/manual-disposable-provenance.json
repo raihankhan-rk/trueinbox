@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-06",
+  "entries": [
+    {
+      "domain": "throwaway.email",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "Well-known disposable service missing from upstream at seed time."
+    },
+    {
+      "domain": "tempmail.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "Well-known disposable service missing from upstream at seed time."
+    },
+    {
+      "domain": "tempmailo.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "tempmailo.com disposable service."
+    },
+    {
+      "domain": "tempmailaddress.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "Disposable service gap-fill."
+    },
+    {
+      "domain": "minuteinbox.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "minuteinbox.com disposable front-end."
+    },
+    {
+      "domain": "emailnator.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "emailnator disposable service."
+    },
+    {
+      "domain": "guerrillamail.info",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "Guerrilla Mail family domain."
+    },
+    {
+      "domain": "spamgourmet.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "Disposable/forwarding throwaway service."
+    },
+    {
+      "domain": "mailtiktoknew.us",
+      "added": "2026-12-06",
+      "source": "browser-blind-2026-12-06",
+      "site": "generator.email",
+      "sampleEmail": "kazutti@mailtiktoknew.us",
+      "mx": "emailfake.com",
+      "reason": "Blind list miss (caught by MX→emailfake.com). Added after recording 17/21 list-only recall."
+    },
+    {
+      "domain": "lebab.nl",
+      "added": "2026-12-06",
+      "source": "browser-blind-2026-12-06",
+      "site": "generator.email",
+      "sampleEmail": "ivanngombo@lebab.nl",
+      "mx": "generator.email",
+      "reason": "Blind list miss (caught by MX→generator.email). Added after recording blind result."
+    },
+    {
+      "domain": "adb3s.com",
+      "added": "2026-12-06",
+      "source": "browser-blind-2026-12-06",
+      "site": "generator.email",
+      "sampleEmail": "jlmason76@adb3s.com",
+      "mx": "generator.email",
+      "reason": "Blind list miss (caught by MX→generator.email). Added after recording blind result."
+    },
+    {
+      "domain": "emailnox.live",
+      "added": "2026-12-06",
+      "source": "browser-blind-2026-12-06",
+      "site": "mohmal.com",
+      "sampleEmail": "660b6b7b6c@emailnox.live",
+      "mx": [
+        "mx1.emailnox.live",
+        "mx2.emailnox.live",
+        "mx3.emailnox.live",
+        "mx4.emailnox.live",
+        "mx5.emailnox.live"
+      ],
+      "reason": "Blind miss on both list and MX (self-hosted mxN.emailnox.live). Only total miss in 21-domain blind set."
+    }
+  ]
+}

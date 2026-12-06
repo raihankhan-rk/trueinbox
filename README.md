@@ -10,7 +10,7 @@ pnpm add trueinbox
 ```ts
 import { isDisposable, check } from 'trueinbox'
 
-isDisposable('x@10minutemail.com') // true — sync, offline
+isDisposable('x@10minutemail.com') // true — sync, offline, **list-only**
 
 const r = await check('x@new-temp.xyz', { mx: true })
 // r.verdict: 'disposable' | 'relay' | 'invalid' | 'ok'
@@ -19,6 +19,8 @@ const r = await check('x@new-temp.xyz', { mx: true })
 ```
 
 Works in Node, Bun, Deno and edge runtimes for the offline path. Optional MX checks use `trueinbox/node` (or an injected resolver).
+
+**Signup flows should prefer `check()` with MX enabled.** `isDisposable` is intentionally list-only (fast, edge-safe). Services like generator.email / emailfake.com rotate short-lived domains (often expired real domains) onto shared burner MX faster than any static list can track — the MX layer is what catches those.
 
 ## Verdicts
 
@@ -51,11 +53,11 @@ Wrongly flagged? Open an issue with the [wrongly flagged domain](.github/ISSUE_T
 
 ### `isDisposable(email): boolean`
 
-Sync convenience over the offline disposable set. Relays, allowlisted domains, invalid input, and unknowns all return `false`.
+Sync convenience over the **offline disposable domain set only**. Relays, allowlisted domains, invalid input, and unknowns all return `false`. It does **not** resolve MX. Use it for coarse filters and edge runtimes; do not treat it as complete coverage against rotating burner domains.
 
 ### `check(email, options?): Promise<CheckResult>`
 
-Full verdict with evidence. Discriminated union — illegal states are unrepresentable in TypeScript.
+Full verdict with evidence. Discriminated union — illegal states are unrepresentable in TypeScript. An MX-only hit returns `verdict: 'disposable'` with `confidence: 'likely'` (never `certain`).
 
 ```ts
 const r = await check('alias@mozmail.com')
@@ -113,9 +115,38 @@ A weekly GitHub Action runs `data:update` and opens a PR (never auto-merges).
 
 See [NOTICE](./NOTICE) for full attribution. Domain counts and provenance live in `data/provenance.json`.
 
-## Bundle & performance
+## Measured accuracy
 
-Measured on the offline entry (`dist/index.js`) after build — see the latest PR / `pnpm measure` for numbers. Core runtime dependency: **tldts** only (PSL + IDN). No other runtime deps.
+Numbers below are real measurements from this repo’s eval harness (dates noted). Prefer these over marketing claims.
+
+### Blind fresh-domain check (2026-12-06, before list additions)
+
+Reporter harvested live addresses from temp-mail sites and checked them against the branch **before** the four misses were added to `manual-disposable`. MX via `dns.google`.
+
+| Metric                | Result                                                           |
+| --------------------- | ---------------------------------------------------------------- |
+| Distinct live domains | **21**                                                           |
+| List-only recall      | **17/21 = 81%**                                                  |
+| List + MX recall      | **20/21 = 95%**                                                  |
+| Total miss            | `emailnox.live` (mohmal.com) — self-hosted `mx1–5.emailnox.live` |
+
+List misses that MX caught: `mailtiktoknew.us` → emailfake.com, `lebab.nl` / `adb3s.com` → generator.email. Recorded in `eval/harvest/browser-blind-2026-12-06.json`.
+
+### Independent legit corpus FP scan (2026-12-06)
+
+|                                                           |                                                                                           |
+| --------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Corpus                                                    | **107,859** domains (Tranco top 100k + Hipo universities + mailbox providers + companies) |
+| Raw flagged (incl. real temp-mail sites ranked in Tranco) | **13** (~0.012%)                                                                          |
+| Untriaged false positives                                 | **0**                                                                                     |
+
+### Holdout (2026-12-06)
+
+Live-harvest positives vs 20k deterministic legit negatives (excludes curated smoke domains and justified Tranco disposable products): precision **1.0**, recall **1.0**, FP rate **0**.
+
+### Bundle & latency
+
+Measured with `pnpm measure` after build — see the latest PR for current figures. Core runtime dependency: **tldts** only (PSL + IDN).
 
 ## Contributing
 

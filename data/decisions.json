@@ -157,27 +157,41 @@
       "reason": "Browser harvest 2026-12-06: rotating domains khamu.me / quinz.me / mailto.plus point MX at these shared burner hosts — catches brand-new rotations before the domain list updates."
     }
   ],
-  "browser_harvest_2026_12_06": {
-    "result": "All harvested domains already present in disposable list (list-only recall 1.0). No manual-disposable additions required. MX fingerprints strengthened for generator.email / emailfake.com / fex.plus family.",
-    "domains": [
-      "forliion.com",
-      "minafter.com",
-      "necub.com",
-      "khamu.me",
-      "quinz.me",
-      "mailto.plus",
-      "sharklasers.com",
-      "guerrillamail.info",
-      "grr.la",
-      "guerrillamail.biz",
-      "guerrillamail.com",
-      "guerrillamail.de",
-      "guerrillamail.net",
-      "guerrillamail.org",
-      "guerrillamailblock.com",
-      "pokemail.net",
-      "spam4.me",
-      "maildrop.cc"
+  "browser_blind_2026_12_06": {
+    "blind_before_additions": {
+      "distinctDomains": 21,
+      "listOnly": "17/21 = 81%",
+      "listPlusMx": "20/21 = 95%",
+      "mxResolver": "dns.google"
+    },
+    "manual_additions_after_blind": [
+      {
+        "domain": "mailtiktoknew.us",
+        "reason": "Blind list miss; MX→emailfake.com"
+      },
+      {
+        "domain": "lebab.nl",
+        "reason": "Blind list miss; MX→generator.email"
+      },
+      {
+        "domain": "adb3s.com",
+        "reason": "Blind list miss; MX→generator.email"
+      },
+      {
+        "domain": "emailnox.live",
+        "reason": "Blind miss on list and MX (self-hosted mxN.emailnox.live); mohmal.com rotating domain"
+      }
+    ],
+    "mx_hosts_added_for_future_rotations": [
+      "emailnox.live",
+      "mx1.emailnox.live",
+      "mx2.emailnox.live",
+      "mx3.emailnox.live",
+      "mx4.emailnox.live",
+      "mx5.emailnox.live",
+      "mohmal.com",
+      "beavis99.com",
+      "beavis99.net"
     ]
   },
   "allowlist_additions_round2": [
