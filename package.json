@@ -40,8 +40,22 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "dist",
-    "data",
+    "dist/*.js",
+    "dist/*.cjs",
+    "dist/*.d.ts",
+    "dist/*.d.cts",
+    "data/disposable.json",
+    "data/allowlist.json",
+    "data/relay.json",
+    "data/mx-hosts.json",
+    "data/manual-disposable.json",
+    "data/manual-disposable-provenance.json",
+    "data/provenance.json",
+    "data/decisions.json",
+    "data/exceptions.json",
+    "data/shared-infrastructure.json",
+    "data/force-remove.json",
+    "data/fp-triage.json",
     "NOTICE",
     "LICENSE",
     "README.md"
@@ -86,8 +100,7 @@
     "vitest": "^3.0.8"
   },
   "publishConfig": {
-    "access": "public",
-    "provenance": true
+    "access": "public"
   },
   "packageManager": "pnpm@9.15.0"
 }
