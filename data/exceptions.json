@@ -1,38 +1,186 @@
 {
-  "version": 3,
+  "version": 5,
   "description": "Disposable entries that collide with Tranco top-10k or appear in the legit corpus Tranco-100k scan but are intentionally kept as disposable. Each entry requires a justification.",
   "entries": [
     {
-      "domain": "temp-mail.org",
-      "reason": "Public temporary-email product; Tranco rank reflects throwaway-product traffic."
+      "domain": "10minemail.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
     },
     {
       "domain": "10minutemail.com",
       "reason": "Canonical temporary-email service; Tranco traffic is the product itself."
     },
     {
+      "domain": "10minutemail.net",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "6ip.us",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "anonmails.de",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "byom.de",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "catchmail.io",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "chacuo.net",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "chong-mail.net",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "cuoly.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "domozmail.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "dropmail.me",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "e4ward.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "email-fake.com",
+      "reason": "Email-Fake disposable generator product ranked in Tranco."
+    },
+    {
+      "domain": "emailax.pro",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "emailfake.com",
+      "reason": "EmailFake disposable generator product ranked in Tranco."
+    },
+    {
+      "domain": "emailnator.com",
+      "reason": "EmailNator disposable service ranked in Tranco."
+    },
+    {
       "domain": "emailondeck.com",
       "reason": "Public disposable inbox service ranked in Tranco for its own product traffic."
+    },
+    {
+      "domain": "emlhub.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "emlpro.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "emltmp.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "enayu.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "fakeinbox.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "fakemail.net",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "fakemailgenerator.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "firstmail.ltd",
+      "reason": "FirstMail temporary/ anonymous mailbox product ranked in Tranco."
+    },
+    {
+      "domain": "fviainboxes.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
     },
     {
       "domain": "generator.email",
       "reason": "Disposable email generator / inbox product."
     },
     {
+      "domain": "getnada.com",
+      "reason": "GetNada temporary email product ranked in Tranco."
+    },
+    {
       "domain": "guerrillamail.com",
       "reason": "Guerrilla Mail temporary email service."
+    },
+    {
+      "domain": "gufum.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "hi2.in",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "highstar.shop",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
     },
     {
       "domain": "kuku.lu",
       "reason": "Japanese temporary email (m.kuku.lu) disposable service."
     },
     {
+      "domain": "linshiyouxiang.net",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
       "domain": "mail.tm",
       "reason": "mail.tm disposable email API/service."
     },
     {
+      "domain": "mailcatch.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "maildrop.cc",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "mailforspam.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
       "domain": "mailinator.com",
       "reason": "Mailinator public disposable inbox product."
+    },
+    {
+      "domain": "mailnesia.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "mailsac.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "mailslurp.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "mannawo.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "minuteinbox.com",
+      "reason": "MinuteInbox disposable front-end ranked in Tranco."
     },
     {
       "domain": "moakt.com",
@@ -43,12 +191,104 @@
       "reason": "Mohmal temporary email service."
     },
     {
+      "domain": "moreawesomethanyou.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "muellmail.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "pii.at",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "pookmail.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "powered.name",
+      "reason": "Burner MX parent (trbvm.com \u2192 mx.powered.name) appearing in Tranco."
+    },
+    {
+      "domain": "samsclass.info",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "sharklasers.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "smailpro.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "spamgourmet.com",
+      "reason": "Spamgourmet disposable/forwarding throwaway service ranked in Tranco."
+    },
+    {
+      "domain": "sute.jp",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "temp-mail.io",
+      "reason": "Public temporary-email product (temp-mail.io); Tranco traffic is the product."
+    },
+    {
+      "domain": "temp-mail.org",
+      "reason": "Public temporary-email product; Tranco rank reflects throwaway-product traffic."
+    },
+    {
+      "domain": "tempail.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "tempm.com",
+      "reason": "Temp-mail brand on mx.add5000.com infrastructure; Tranco-ranked product."
+    },
+    {
       "domain": "tempmail.ninja",
       "reason": "TempMail Ninja disposable email product."
     },
     {
       "domain": "tempmail.plus",
       "reason": "TempMail Plus disposable email product."
+    },
+    {
+      "domain": "temporary-mail.net",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "tempr.email",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "tmailor.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "trash-mail.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "trashmail.com",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "trashmail.de",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
+    },
+    {
+      "domain": "trbvm.com",
+      "reason": "Tranco-ranked disposable product (TP_verified_by_site_or_mx); kept intentionally."
+    },
+    {
+      "domain": "xxi2.com",
+      "reason": "Disposable / free-mail brand on mx.add5000.com; listed as product not shared parent."
+    },
+    {
+      "domain": "yomail.info",
+      "reason": "Tranco-ranked disposable product (TP_known_brand_site_blocks_bots); kept intentionally."
     },
     {
       "domain": "yopmail.com",

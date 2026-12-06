@@ -1,0 +1,14 @@
+{
+  "pinnedAt": "2026-12-06",
+  "n": 251,
+  "staticHits": 250,
+  "staticRecall": 0.9960159362549801,
+  "staticRecallFloor": 0.25,
+  "mxEligible": 1,
+  "mxHits": 1,
+  "mxRecall": 1,
+  "combinedHits": 251,
+  "combinedRecall": 1,
+  "staticMisses": ["never-seen-rotator.example"],
+  "mxMisses": []
+}

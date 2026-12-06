@@ -1,11 +1,5 @@
 import { domainCandidates, normalizeEmail } from './normalize.js'
-import {
-  disposableDomains,
-  matchAllowlist,
-  matchDomainSet,
-  matchMxHost,
-  matchRelay,
-} from './datasets.js'
+import { matchAllowlist, matchDisposable, matchMxHost, matchRelay, matchTypo } from './datasets.js'
 import type {
   CheckOptions,
   CheckResult,
@@ -15,6 +9,7 @@ import type {
   OkResult,
   RelayResult,
 } from './types.js'
+import { DEFAULT_MX_TIMEOUT_MS } from './types.js'
 
 function invalid(email: string, message: string): InvalidResult {
   return {
@@ -26,13 +21,45 @@ function invalid(email: string, message: string): InvalidResult {
   }
 }
 
+function isNxDomainError(err: unknown): boolean {
+  if (!err || typeof err !== 'object') return false
+  const code = 'code' in err ? String((err as { code?: unknown }).code ?? '') : ''
+  if (code === 'ENOTFOUND' || code === 'ENXDOMAIN') return true
+  const message = 'message' in err ? String((err as { message?: unknown }).message ?? '') : ''
+  return /\bENOTFOUND\b|\bNXDOMAIN\b/i.test(message)
+}
+
+async function resolveWithTimeout(
+  resolver: MxResolver,
+  domain: string,
+  timeoutMs: number,
+): Promise<string[]> {
+  if (!timeoutMs || timeoutMs <= 0) return resolver(domain)
+
+  let timer: ReturnType<typeof setTimeout> | undefined
+  try {
+    return await Promise.race([
+      resolver(domain),
+      new Promise<string[]>((_, reject) => {
+        timer = setTimeout(() => {
+          const err = new Error(`MX lookup timed out after ${timeoutMs}ms`)
+          ;(err as Error & { code: string }).code = 'ETIMEOUT'
+          reject(err)
+        }, timeoutMs)
+      }),
+    ])
+  } finally {
+    if (timer) clearTimeout(timer)
+  }
+}
+
 /**
  * Classify an email address.
  *
- * Offline path (default): syntax → allowlist → relay → disposable domain.
+ * Offline path (default): syntax → allowlist → relay → typo → disposable domain.
  * Optional MX path: when `{ mx: true }` and a resolver is available, match
  * MX exchanges against known disposable mail infrastructure. Weak signals
- * such as "no MX" never raise confidence above `likely`.
+ * such as "no MX" / NXDOMAIN / unmatched MX never raise confidence above `likely`.
  */
 export async function check(input: unknown, options: CheckOptions = {}): Promise<CheckResult> {
   const normalized = normalizeEmail(input)
@@ -76,7 +103,27 @@ export async function check(input: unknown, options: CheckOptions = {}): Promise
     return result
   }
 
-  const disposableHit = matchDomainSet(candidates, disposableDomains)
+  // Typo / typosquat domains — rejected for signups, but not labeled disposable_domain.
+  const typoHit = matchTypo(domain, candidates)
+  if (typoHit) {
+    const result: DisposableResult = {
+      verdict: 'disposable',
+      email,
+      domain,
+      confidence: 'certain',
+      reasons: [
+        {
+          code: 'typo_domain',
+          domain,
+          matched: typoHit.domain,
+          ...(typoHit.suggests ? { suggests: typoHit.suggests } : {}),
+        },
+      ],
+    }
+    return result
+  }
+
+  const disposableHit = matchDisposable(domain, candidates)
   if (disposableHit) {
     const result: DisposableResult = {
       verdict: 'disposable',
@@ -99,7 +146,8 @@ export async function check(input: unknown, options: CheckOptions = {}): Promise
     if (!resolver) {
       throw new Error('MX checks require options.mxResolver, or import check from "trueinbox/node"')
     }
-    return checkWithMx(email, domain, resolver)
+    const timeoutMs = options.mxTimeoutMs ?? DEFAULT_MX_TIMEOUT_MS
+    return checkWithMx(email, domain, resolver, timeoutMs)
   }
 
   const ok: OkResult = {
@@ -116,18 +164,33 @@ async function checkWithMx(
   email: string,
   domain: string,
   resolver: MxResolver,
+  timeoutMs: number,
 ): Promise<CheckResult> {
   let hosts: string[]
   try {
-    hosts = await resolver(domain)
-  } catch {
-    // DNS failure is inconclusive — do not punish the user.
+    hosts = await resolveWithTimeout(resolver, domain, timeoutMs)
+  } catch (err) {
+    if (isNxDomainError(err)) {
+      const ok: OkResult = {
+        verdict: 'ok',
+        email,
+        domain,
+        confidence: 'likely',
+        reasons: [{ code: 'nxdomain', domain }],
+      }
+      return ok
+    }
+    // DNS failure / timeout is inconclusive — do not punish the user.
+    const detail =
+      err && typeof err === 'object' && 'code' in err
+        ? String((err as { code?: unknown }).code ?? '')
+        : undefined
     const ok: OkResult = {
       verdict: 'ok',
       email,
       domain,
       confidence: 'likely',
-      reasons: [],
+      reasons: [{ code: 'mx_lookup_failed', domain, ...(detail ? { detail } : {}) }],
     }
     return ok
   }
@@ -162,11 +225,12 @@ async function checkWithMx(
     return result
   }
 
+  // MX exists and did not match burner infrastructure — suggestive, not proof.
   const ok: OkResult = {
     verdict: 'ok',
     email,
     domain,
-    confidence: 'certain',
+    confidence: 'likely',
     reasons: [],
   }
   return ok
@@ -174,8 +238,8 @@ async function checkWithMx(
 
 /**
  * Synchronous offline convenience. True only when the curated disposable
- * domain set matches. Relays, allowlisted, invalid, and unknown domains
- * all return false.
+ * domain set matches, or the domain is a known provider typo. Relays,
+ * allowlisted, invalid, and unknown domains all return false.
  */
 export function isDisposable(input: unknown): boolean {
   const normalized = normalizeEmail(input)
@@ -186,5 +250,6 @@ export function isDisposable(input: unknown): boolean {
 
   if (matchAllowlist(candidates, domain)) return false
   if (matchRelay(candidates)) return false
-  return matchDomainSet(candidates, disposableDomains) !== null
+  if (matchTypo(domain, candidates)) return true
+  return matchDisposable(domain, candidates) !== null
 }

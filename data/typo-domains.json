@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "description": "Provider typosquats / common misspellings. Flagged with reason code typo_domain (not disposable_domain) — they are not temp-mail services.",
+  "domains": [
+    { "domain": "gmial.com", "suggests": "gmail.com" },
+    { "domain": "gmal.com", "suggests": "gmail.com" },
+    { "domain": "gamil.com", "suggests": "gmail.com" },
+    { "domain": "gmai.com", "suggests": "gmail.com" },
+    { "domain": "gmail.con", "suggests": "gmail.com" },
+    { "domain": "gmail.co", "suggests": "gmail.com" },
+    { "domain": "hotmial.com", "suggests": "hotmail.com" },
+    { "domain": "hotmal.com", "suggests": "hotmail.com" },
+    { "domain": "hotmai.com", "suggests": "hotmail.com" },
+    { "domain": "hotmail.con", "suggests": "hotmail.com" },
+    { "domain": "outlok.com", "suggests": "outlook.com" },
+    { "domain": "outloo.com", "suggests": "outlook.com" },
+    { "domain": "outlook.con", "suggests": "outlook.com" },
+    { "domain": "yaho.com", "suggests": "yahoo.com" },
+    { "domain": "yahooo.com", "suggests": "yahoo.com" },
+    { "domain": "yahoo.con", "suggests": "yahoo.com" }
+  ]
+}

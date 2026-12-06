@@ -35,17 +35,23 @@ Works in Node, Bun, Deno and edge runtimes for the offline path. Optional MX che
 
 Confidence:
 
-- `certain` — curated domain / relay / allowlist / syntax hit
-- `likely` — weak signals only (e.g. MX match on known burner hosts, or no MX). Weak signals never produce `certain`.
+- `certain` — curated domain / relay / allowlist / typo / syntax hit
+- `likely` — weak signals only (MX match on known burner hosts, no MX, NXDOMAIN, unmatched MX, or DNS failure). Weak signals never produce `certain`.
+
+Reason codes of note (0.2.0+):
+
+- `typo_domain` — provider misspelling (`gmial.com`); verdict stays `disposable` so blockers keep working
+- `nxdomain` / `no_mx` / `mx_lookup_failed` — distinct MX-layer outcomes (fail-open as `ok`/`likely`)
 
 ## Why false positives are hard to create
 
 1. **Allowlist precedence** — Gmail, Outlook, Yahoo, iCloud, Proton, Zoho, Fastmail, Tuta, major ISPs/regionals, privacy providers (Posteo, mailbox.org, cock.li, …), plus `edu` / `gov` / `mil` can never be flagged disposable.
-2. **Shared-infrastructure denylist** — FreeDNS/No-IP/DuckDNS/free-hosting _parents_ (e.g. `mooo.com`) are never listed; only specific burner children may be.
-3. **CI collision guards** — disposable entries are checked against allowlist, relays, shared parents, and a pinned Tranco top-10k snapshot. Collisions fail CI unless justified in `data/exceptions.json`.
-4. **Independent FP scan** — `pnpm eval:fp` runs the package over a large legit corpus (Tranco 100k + universities + mailbox providers + companies). Untriaged hits fail CI.
-5. **Live + holdout eval** — API/browser harvest recall and a holdout set graded separately from the curated smoke cases.
-6. **No SMTP probing** — we never talk to recipient servers.
+2. **Shared-infrastructure denylist** — FreeDNS/No-IP/DuckDNS/free-hosting/free-subdomain _parents_ (e.g. `mooo.com`, `usa.cc`) are never listed; only specific burner children may be.
+3. **Exact disposable match by default** — parent/registrable walk applies only to `wildcard-disposable.json` (services that mint subdomains). Stops FPs like `basil.nowhere.org`.
+4. **CI collision guards** — disposable entries are checked against allowlist, relays, shared parents, and a pinned Tranco top-10k snapshot. Collisions fail CI unless justified in `data/exceptions.json`.
+5. **Independent FP scan** — `pnpm eval:fp` covers Tranco 100k + universities + real-address corpora (kernel/Enron-seed/SpamAssassin-seed) + a pinned Tranco 1M sample. Untriaged hits fail CI.
+6. **Live + holdout eval** — harvest recall, holdout precision, and gated multi-source holdout recall.
+7. **No SMTP probing** — we never talk to recipient servers.
 
 Wrongly flagged? Open an issue with the [wrongly flagged domain](.github/ISSUE_TEMPLATE/wrongly-flagged-domain.md) template.
 
@@ -53,7 +59,7 @@ Wrongly flagged? Open an issue with the [wrongly flagged domain](.github/ISSUE_T
 
 ### `isDisposable(email): boolean`
 
-Sync convenience over the **offline disposable domain set only**. Relays, allowlisted domains, invalid input, and unknowns all return `false`. It does **not** resolve MX. Use it for coarse filters and edge runtimes; do not treat it as complete coverage against rotating burner domains.
+Sync convenience over the **offline disposable domain set** (plus typo list). Relays, allowlisted domains, invalid input, and unknowns all return `false`. It does **not** resolve MX. Use it for coarse filters and edge runtimes; do not treat it as complete coverage against rotating burner domains.
 
 ### `check(email, options?): Promise<CheckResult>`
 
@@ -70,6 +76,7 @@ Options:
 
 - `mx?: boolean` — enable MX layer (requires Node entry or `mxResolver`)
 - `mxResolver?: (domain) => Promise<string[]>` — injectable for tests / edge
+- `mxTimeoutMs?: number` — soft timeout (default `2500`; `0` disables). On timeout → `ok`/`likely` + `mx_lookup_failed`
 
 ```ts
 import { check } from 'trueinbox/node'
@@ -78,9 +85,9 @@ await check('x@brand-new.xyz', { mx: true })
 
 ## Detection layers
 
-1. **Offline (sync)** — normalize (trim, lowercase domain, IDN → punycode), validate, then match the domain and parents down to eTLD+1 (via [tldts](https://github.com/remusao/tldts) / Public Suffix List) against curated sets. Lookups are `Set`-backed (O(1) average).
+1. **Offline (sync)** — normalize (trim, lowercase domain, IDN → punycode), validate, then match allowlist → relay → typo → disposable (exact, plus wildcard parents). Lookups are `Set`-backed (O(1) average).
 2. **Relay classification** — separate list; never folded into `disposable`.
-3. **Optional MX** — resolve MX and match known disposable mail hosts. Catches brand-new domains on burner infrastructure. No MX → `ok` + `likely` only.
+3. **Optional MX** — resolve MX (with timeout) and match known disposable mail hosts. Catches brand-new domains on burner infrastructure. NXDOMAIN / no MX / errors → `ok` + `likely` with distinct reason codes.
 
 ## Data
 
@@ -90,7 +97,9 @@ await check('x@brand-new.xyz', { mx: true })
 | `data/relay.json`                 | Privacy relay domains + provider labels            |
 | `data/allowlist.json`             | Never-flag domains / suffixes                      |
 | `data/mx-hosts.json`              | Known disposable MX hostnames                      |
-| `data/shared-infrastructure.json` | FreeDNS/DDNS/hosting parents never listed          |
+| `data/wildcard-disposable.json`   | Parents whose subdomains are also disposable       |
+| `data/typo-domains.json`          | Provider misspellings (`typo_domain` reason)       |
+| `data/shared-infrastructure.json` | FreeDNS/DDNS/free-subdomain parents never listed   |
 | `data/force-remove.json`          | Wrong classifications stripped from upstream       |
 | `data/exceptions.json`            | Justified Tranco collisions (real temp-mail sites) |
 | `data/decisions.json`             | Audit log of removals/additions                    |
@@ -99,25 +108,27 @@ await check('x@brand-new.xyz', { mx: true })
 Refresh / evaluate:
 
 ```bash
-pnpm data:update        # fetch, dedupe, drop allow/relay/shared/force-remove, sorted output
-pnpm data:guard         # CI collision checks
-pnpm eval:harvest       # pull live temp-mail domains (network)
-pnpm eval:build-legit   # rebuild independent legit corpus (network)
-pnpm eval:all           # curated + live recall + FP scan + holdout
+pnpm data:update           # fetch gated sources, dedupe, sorted output
+pnpm data:guard            # CI collision checks
+pnpm eval:harvest          # pull live temp-mail domains (network)
+pnpm eval:build-legit      # rebuild independent legit corpus (network)
+pnpm eval:build-real-corpora
+pnpm eval:all              # curated + live recall + FP scan + holdout + holdout-recall
 ```
 
 A weekly GitHub Action runs `data:update` and opens a PR (never auto-merges).
 
 ### Sources & licenses
 
-- [disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains) — **CC0-1.0**
-- Tranco top list — used only as a pinned CI snapshot (not shipped as a runtime signal)
+- [disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains) — **CC0-1.0** (primary)
+- Curated secondaries (gated, not wholesale): [7c/fakefilter](https://github.com/7c/fakefilter), emailondeck, unkn0w, MattKetmo, castle — see [NOTICE](./NOTICE)
+- Tranco top list — pinned CI snapshot only (not a runtime signal)
 
-See [NOTICE](./NOTICE) for full attribution. Domain counts and provenance live in `data/provenance.json`.
+Domain counts and provenance live in `data/provenance.json`. See [CHANGELOG.md](./CHANGELOG.md) for 0.2.0 measurement notes in PRs.
 
 ## Measured accuracy
 
-Numbers below are real measurements from this repo’s eval harness (dates noted). Prefer these over marketing claims.
+Numbers below are real measurements from this repo’s eval harness (dates noted). Prefer these over marketing claims. Re-run `pnpm eval:all` / `pnpm measure` after data changes; the latest PR for 0.2.0 reports holdout recall, FP counts, package size, and MX latency.
 
 ### Blind fresh-domain check (2026-12-06, before list additions)
 
@@ -130,23 +141,17 @@ Reporter harvested live addresses from temp-mail sites and checked them against 
 | List + MX recall      | **20/21 = 95%**                                                  |
 | Total miss            | `emailnox.live` (mohmal.com) — self-hosted `mx1–5.emailnox.live` |
 
-List misses that MX caught: `mailtiktoknew.us` → emailfake.com, `lebab.nl` / `adb3s.com` → generator.email. Recorded in `eval/harvest/browser-blind-2026-12-06.json`.
+### Independent FP scan
 
-### Independent legit corpus FP scan (2026-12-06)
+CI fails on untriaged hits across:
 
-|                                                           |                                                                                           |
-| --------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| Corpus                                                    | **107,859** domains (Tranco top 100k + Hipo universities + mailbox providers + companies) |
-| Raw flagged (incl. real temp-mail sites ranked in Tranco) | **13** (~0.012%)                                                                          |
-| Untriaged false positives                                 | **0**                                                                                     |
-
-### Holdout (2026-12-06)
-
-Live-harvest positives vs 20k deterministic legit negatives (excludes curated smoke domains and justified Tranco disposable products): precision **1.0**, recall **1.0**, FP rate **0**.
+- Tranco top 100k + Hipo universities + mailbox providers
+- Pinned real-address domains (kernel MAINTAINERS / Enron-seed / SpamAssassin-seed)
+- Pinned Tranco 1M sample (eval-flagged domains + deterministic hash sample)
 
 ### Bundle & latency
 
-Measured with `pnpm measure` after build — see the latest PR for current figures. Core runtime dependency: **tldts** only (PSL + IDN).
+Measured with `pnpm measure` after build. Core runtime dependency: **tldts** only (PSL + IDN).
 
 ## Contributing
 

@@ -1,0 +1,18 @@
+{
+  "curatedHoldoutUnion": 4679,
+  "staticHits": 244,
+  "staticRecall": 0.052147894849326776,
+  "multiAgreeHoldout": 245,
+  "multiStaticHits": 238,
+  "multiStaticRecall": 0.9714285714285714,
+  "mxSampleOfStaticMisses": 400,
+  "mxHitsAmongMisses": 112,
+  "mxLiftOnSample": 0.28,
+  "mxSampleBreakdown": {
+    "nx": 164,
+    "nomx": 29,
+    "otherOk": 91,
+    "err": 4
+  },
+  "note": "Holdout = curated secondary lists minus primary upstream. Static recall on noisy union remains limited by dead domains; multi-agree subset is the gated ingest target. MX sample is native resolveMx on 400 hash-sampled static misses."
+}

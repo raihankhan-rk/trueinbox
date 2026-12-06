@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-06",
   "sources": [
     {
@@ -7,15 +7,77 @@
       "license": "CC0-1.0",
       "homepage": "https://github.com/disposable-email-domains/disposable-email-domains",
       "fetchedAt": "2026-12-06",
-      "count": 10502
+      "rawCount": 10520,
+      "acceptedCount": 10474,
+      "kind": "primary"
+    },
+    {
+      "source": "7c-fakefilter",
+      "license": "MIT",
+      "homepage": "https://github.com/7c/fakefilter",
+      "fetchedAt": "2026-12-06",
+      "rawCount": 4082,
+      "acceptedCount": 1758,
+      "kind": "curated"
+    },
+    {
+      "source": "emailondeck",
+      "license": "UNKNOWN",
+      "homepage": "https://github.com/GeroldSetz/emailondeck.com-domains",
+      "fetchedAt": "2026-12-06",
+      "rawCount": 1121,
+      "acceptedCount": 142,
+      "kind": "curated"
+    },
+    {
+      "source": "unkn0w",
+      "license": "MIT",
+      "homepage": "https://github.com/unkn0w/disposable-email-domain-list",
+      "fetchedAt": "2026-12-06",
+      "rawCount": 3616,
+      "acceptedCount": 3105,
+      "kind": "curated"
+    },
+    {
+      "source": "mattketmo",
+      "license": "MIT",
+      "homepage": "https://github.com/MattKetmo/EmailChecker",
+      "fetchedAt": "2026-12-06",
+      "rawCount": 2516,
+      "acceptedCount": 2260,
+      "kind": "curated"
+    },
+    {
+      "source": "castle",
+      "license": "MIT",
+      "homepage": "https://github.com/castle/disposable-email-domains",
+      "fetchedAt": "2026-12-06",
+      "rawCount": 1000,
+      "acceptedCount": 573,
+      "kind": "curated"
     },
     {
       "source": "trueinbox-manual",
       "license": "MIT",
       "homepage": "https://github.com/raihankhan-rk/trueinbox/blob/main/data/manual-disposable.json",
       "fetchedAt": "2026-12-06",
-      "count": 8
+      "rawCount": 27,
+      "acceptedCount": 27,
+      "kind": "primary"
     }
   ],
-  "notes": "Domains are attributed to the first upstream source in SOURCES order. Shared-infrastructure parents are never listed; specific children may remain."
+  "gating": {
+    "curatedMinSources": 2,
+    "dropTrancoTop100kUnlessException": true,
+    "excludedWholesaleAggregators": [
+      "amieiro/disposable-email-domains",
+      "eramitgupta/disposable-email",
+      "ivolo/disposable-email-domains",
+      "disposable/disposable-email-domains",
+      "FGRibreau/mailchecker",
+      "wesbos/burner-email-providers",
+      "groundcat/disposable-email-domain-list"
+    ]
+  },
+  "notes": "Primary source domains are accepted subject to allow/relay/shared/force-remove filters. Curated secondary domains require ≥2-source agreement (or manual listing). Tranco top-100k domains require an exceptions.json entry. Shared-infrastructure parents are never listed; specific children may remain."
 }

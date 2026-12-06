@@ -1,0 +1,56 @@
+{
+  "measuredAt": "2026-12-06T20:06:32.001Z",
+  "bundle": {
+    "path": "dist/index.js",
+    "bytes": 248872,
+    "bytesHuman": "243.0 KiB",
+    "gzipBytes": 68313,
+    "gzipHuman": "66.7 KiB",
+    "disposableJsonBytes": 230878,
+    "disposableJsonHuman": "225.5 KiB",
+    "mxHostsJsonBytes": 2589,
+    "mxHostsJsonHuman": "2.5 KiB"
+  },
+  "latency": {
+    "isDisposable": {
+      "iterations": 50000,
+      "totalMs": 145.7,
+      "avgMicroseconds": 2.914
+    },
+    "checkOffline": {
+      "iterations": 5000,
+      "totalMs": 15.87,
+      "avgMicroseconds": 3.174
+    },
+    "mxNative": {
+      "samples": 20,
+      "domains": [
+        "gmail.com",
+        "outlook.com",
+        "yahoo.com",
+        "proton.me",
+        "mailinator.com",
+        "yopmail.com",
+        "guerrillamail.com",
+        "temp-mail.org",
+        "example.com",
+        "kernel.org"
+      ],
+      "p50Ms": 0.01,
+      "p95Ms": 8.13,
+      "maxMs": 12.26,
+      "note": "Native dns.promises.resolveMx from this host; includes cold+warm passes over a fixed 10-domain set. Not comparable to DoH sandbox numbers from the external eval."
+    },
+    "method": "Local Node process, performance.now(), warm cache for offline path; mixed allowlist/disposable/unknown samples.",
+    "mxLegitSample": {
+      "n": 200,
+      "concurrency": 10,
+      "mxInducedFlags": 0,
+      "p50Ms": 268.74,
+      "p95Ms": 1391.81,
+      "p99Ms": 2500.95,
+      "maxMs": 2501,
+      "note": "Native resolveMx, concurrency 10, 200 Tranco 100k\u20131M hash-sample domains. mxInducedFlags must stay 0."
+    }
+  }
+}

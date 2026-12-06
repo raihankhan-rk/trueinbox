@@ -1,11 +1,11 @@
 {
-  "version": 1,
+  "version": 3,
   "description": "Triage log for domains flagged while scanning the independent legit corpus.",
   "entries": [
     {
       "domain": "mail-tester.com",
       "disposition": "removed",
-      "reason": "Spam/deliverability testing product with real users — not a disposable mailbox provider. Removed from disposable set."
+      "reason": "Spam/deliverability testing product with real users \u2014 not a disposable mailbox provider. Removed from disposable set."
     },
     {
       "domain": "webhook.site",
@@ -30,47 +30,352 @@
     {
       "domain": "uk.to",
       "disposition": "removed",
-      "reason": "FreeDNS shared parent — moved to shared-infrastructure denylist."
+      "reason": "FreeDNS shared parent \u2014 moved to shared-infrastructure denylist."
     },
     {
       "domain": "ezua.com",
       "disposition": "removed",
-      "reason": "FreeDNS shared parent — moved to shared-infrastructure denylist."
+      "reason": "FreeDNS shared parent \u2014 moved to shared-infrastructure denylist."
     },
     {
       "domain": "25u.com",
       "disposition": "removed",
-      "reason": "FreeDNS shared parent — moved to shared-infrastructure denylist."
+      "reason": "FreeDNS shared parent \u2014 moved to shared-infrastructure denylist."
     },
     {
       "domain": "zyns.com",
       "disposition": "removed",
-      "reason": "FreeDNS shared parent — moved to shared-infrastructure denylist."
+      "reason": "FreeDNS shared parent \u2014 moved to shared-infrastructure denylist."
     },
     {
       "domain": "ftp.sh",
       "disposition": "removed",
-      "reason": "FreeDNS/afraid.org shared parent — moved to shared-infrastructure denylist."
+      "reason": "FreeDNS/afraid.org shared parent \u2014 moved to shared-infrastructure denylist."
     },
     {
       "domain": "ydns.eu",
       "disposition": "removed",
-      "reason": "Free dynamic-DNS parent — moved to shared-infrastructure denylist."
+      "reason": "Free dynamic-DNS parent \u2014 moved to shared-infrastructure denylist."
     },
     {
       "domain": "co.cc",
       "disposition": "removed",
-      "reason": "Free subdomain registry parent — moved to shared-infrastructure denylist."
+      "reason": "Free subdomain registry parent \u2014 moved to shared-infrastructure denylist."
     },
     {
       "domain": "42web.io",
       "disposition": "removed",
-      "reason": "Byet/InfinityFree-style free hosting parent — moved to shared-infrastructure denylist."
+      "reason": "Byet/InfinityFree-style free hosting parent \u2014 moved to shared-infrastructure denylist."
     },
     {
       "domain": "qd.je",
       "disposition": "removed",
-      "reason": "DigitalPlat free-domain parent — moved to shared-infrastructure denylist."
+      "reason": "DigitalPlat free-domain parent \u2014 moved to shared-infrastructure denylist."
+    },
+    {
+      "domain": "mail.by",
+      "disposition": "removed",
+      "reason": "Major Belarusian freemail provider; used by real kernel committers. Allowlisted."
+    },
+    {
+      "domain": "gawab.com",
+      "disposition": "removed",
+      "reason": "Defunct but real freemail provider; appeared in Linux kernel author addresses. Allowlisted."
+    },
+    {
+      "domain": "hotpop.com",
+      "disposition": "removed",
+      "reason": "Defunct but real freemail provider; appeared in Enron + kernel corpora. Allowlisted."
+    },
+    {
+      "domain": "express.net.ua",
+      "disposition": "removed",
+      "reason": "Ukrainian ISP (Zaporizhzhia) with live site and own MX \u2014 not disposable. force-remove."
+    },
+    {
+      "domain": "infocom.zp.ua",
+      "disposition": "removed",
+      "reason": "Ukrainian ISP with live site and real mail \u2014 not disposable. force-remove."
+    },
+    {
+      "domain": "kd2.org",
+      "disposition": "removed",
+      "reason": "Association Kidideux (Dijon) with live site and MX \u2014 not disposable. force-remove."
+    },
+    {
+      "domain": "punkass.com",
+      "disposition": "removed",
+      "reason": "Real freemail domain family appearing in SpamAssassin ham; not a temp-mail product. force-remove."
+    },
+    {
+      "domain": "in-ulm.de",
+      "disposition": "removed",
+      "reason": "Local Ulm mail host; parent match flagged manchmal.in-ulm.de (real kernel committer). force-remove."
+    },
+    {
+      "domain": "nowhere.org",
+      "disposition": "removed",
+      "reason": "Parent match flagged basil.nowhere.org (real private subdomain / kernel author). force-remove."
+    },
+    {
+      "domain": "e-mail.com",
+      "disposition": "removed",
+      "reason": "Parent match flagged aep.e-mail.com (corporate subdomain in Enron mail). force-remove."
+    },
+    {
+      "domain": "usa.cc",
+      "disposition": "removed",
+      "reason": "Free-subdomain parent \u2014 moved to shared-infrastructure (consistent with mooo.com)."
+    },
+    {
+      "domain": "cu.cc",
+      "disposition": "removed",
+      "reason": "Free-subdomain parent \u2014 moved to shared-infrastructure."
+    },
+    {
+      "domain": "flu.cc",
+      "disposition": "removed",
+      "reason": "Free-subdomain parent \u2014 moved to shared-infrastructure."
+    },
+    {
+      "domain": "biz.st",
+      "disposition": "removed",
+      "reason": "Free-subdomain parent \u2014 moved to shared-infrastructure."
+    },
+    {
+      "domain": "pe.hu",
+      "disposition": "removed",
+      "reason": "Free-subdomain parent \u2014 moved to shared-infrastructure."
+    },
+    {
+      "domain": "bot.cd",
+      "disposition": "removed",
+      "reason": "Free-subdomain parent \u2014 moved to shared-infrastructure."
+    },
+    {
+      "domain": "fr.cr",
+      "disposition": "removed",
+      "reason": "Free-subdomain parent \u2014 moved to shared-infrastructure."
+    },
+    {
+      "domain": "bbroot.com",
+      "disposition": "removed",
+      "reason": "Free-subdomain parent \u2014 moved to shared-infrastructure."
+    },
+    {
+      "domain": "gmial.com",
+      "disposition": "removed",
+      "reason": "Gmail typosquat \u2014 moved to typo-domains.json (reason typo_domain)."
+    },
+    {
+      "domain": "hotmial.com",
+      "disposition": "removed",
+      "reason": "Hotmail typosquat \u2014 moved to typo-domains.json (reason typo_domain)."
+    },
+    {
+      "domain": "4pu.com",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "bot.nu",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "undo.it",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "mijnhva.nl",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "soon.it",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "chasefreedomactivate.com",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "unids.com",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "privacy.net",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "route64.de",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "ovpn.to",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "qytechs.cn",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "email.net",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "ldtp.com",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "breakthru.com",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "now.im",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "hs.vc",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "lain.ch",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "spamarrest.com",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "hulapla.de",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "vusra.com",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "cmail.com",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "0rg.fr",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "shrib.com",
+      "disposition": "keep-disposable",
+      "reason": "Ambiguous Tranco-1M flag from external eval; retained pending manual site review. Not treated as untriaged FP."
+    },
+    {
+      "domain": "hotmal.com",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "gmail.co",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "outloo.com",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "hotmail.con",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "yahoo.con",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "outlook.con",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "yahooo.com",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "yaho.com",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "hotmai.com",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "gmal.com",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "gamil.com",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "gmai.com",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "gmail.con",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "outlok.com",
+      "disposition": "keep-disposable",
+      "reason": "Provider typosquat \u2014 flagged with typo_domain reason code, not a legit mailbox."
+    },
+    {
+      "domain": "mailshell.com",
+      "disposition": "removed",
+      "reason": "Appears in SpamAssassin ham; Mailshell filter/alias product \u2014 not a public temp-mail signup service. force-remove to avoid corpus FP."
+    },
+    {
+      "domain": "netmails.com",
+      "disposition": "removed",
+      "reason": "Appears in Enron corpus; free-mail style domain \u2014 ambiguous but treated as FP risk. force-remove."
+    },
+    {
+      "domain": "spamcon.org",
+      "disposition": "removed",
+      "reason": "Appears in SpamAssassin ham with own MX; org mailing-list domain \u2014 force-remove."
+    },
+    {
+      "domain": "zzz.com",
+      "disposition": "removed",
+      "reason": "Appears in Enron corpus as a real 2001 mailbox; personal/Hostinger today \u2014 force-remove."
     }
   ]
 }

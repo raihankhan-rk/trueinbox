@@ -9,14 +9,18 @@ describe('isDisposable (sync offline)', () => {
     expect(isDisposable('x@guerrillamail.com')).toBe(true)
   })
 
-  it('matches subdomains of disposable domains', () => {
+  it('matches subdomains only for wildcard disposable parents', () => {
     expect(isDisposable('x@a.b.mailinator.com')).toBe(true)
+    // Non-wildcard parents must not flag unrelated subdomains
+    expect(isDisposable('andi@basil.nowhere.org')).toBe(false)
+    expect(isDisposable('x@aep.e-mail.com')).toBe(false)
   })
 
   it('does not flag major providers', () => {
     expect(isDisposable('a@gmail.com')).toBe(false)
     expect(isDisposable('a+x@outlook.com')).toBe(false)
     expect(isDisposable('a@proton.me')).toBe(false)
+    expect(isDisposable('a@mail.by')).toBe(false)
   })
 
   it('does not flag relays as disposable', () => {
@@ -24,6 +28,11 @@ describe('isDisposable (sync offline)', () => {
     expect(isDisposable('x@mozmail.com')).toBe(false)
     expect(isDisposable('x@duck.com')).toBe(false)
     expect(isDisposable('x@addy.io')).toBe(false)
+  })
+
+  it('flags provider typos with isDisposable true', () => {
+    expect(isDisposable('a@gmial.com')).toBe(true)
+    expect(isDisposable('a@hotmial.com')).toBe(true)
   })
 
   it('returns false for malformed input', () => {
@@ -44,6 +53,51 @@ describe('check (async offline)', () => {
         code: 'disposable_domain',
         matched: 'yopmail.com',
       })
+    }
+  })
+
+  it('returns typo_domain reason for provider misspellings', async () => {
+    const r = await check('x@gmial.com')
+    expect(r.verdict).toBe('disposable')
+    if (r.verdict === 'disposable') {
+      expect(r.reasons[0]).toMatchObject({
+        code: 'typo_domain',
+        matched: 'gmial.com',
+        suggests: 'gmail.com',
+      })
+    }
+  })
+
+  it('does not false-positive known legit domains from the accuracy eval', async () => {
+    for (const email of [
+      'sergey@mail.by',
+      'user@express.net.ua',
+      'user@infocom.zp.ua',
+      'user@kd2.org',
+      'user@gawab.com',
+      'user@hotpop.com',
+      'user@punkass.com',
+      'andi@basil.nowhere.org',
+      'x@manchmal.in-ulm.de',
+      'x@aep.e-mail.com',
+      'x@foo.usa.cc',
+    ]) {
+      const r = await check(email)
+      expect(r.verdict).not.toBe('disposable')
+    }
+  })
+
+  it('flags verified missed brands', async () => {
+    for (const domain of [
+      'temp-mail.io',
+      'firstmail.ltd',
+      'tempm.com',
+      'getnada.net',
+      'freedomainmail.com',
+      'altaddress.org',
+    ]) {
+      const r = await check(`x@${domain}`)
+      expect(r.verdict).toBe('disposable')
     }
   })
 
@@ -116,8 +170,16 @@ describe('MX layer', () => {
     }
   })
 
+  it('flags mx.add5000.com burner infrastructure', async () => {
+    const r = await check('x@rotating-generator-clone.test', {
+      mx: true,
+      mxResolver: async () => ['mx.add5000.com'],
+    })
+    expect(r.verdict).toBe('disposable')
+    expect(r.confidence).toBe('likely')
+  })
+
   it('MX-only hit via generator.email is disposable + likely (not certain)', async () => {
-    // Simulates a brand-new rotating domain hosted on generator.email infrastructure.
     const r = await check('x@never-seen-before-rotator.test', {
       mx: true,
       mxResolver: async () => ['generator.email'],
@@ -156,14 +218,54 @@ describe('MX layer', () => {
     })
   })
 
+  it('emits nxdomain for ENOTFOUND resolver errors', async () => {
+    const r = await check('x@nx.example', {
+      mx: true,
+      mxResolver: async () => {
+        const err = new Error('ENOTFOUND') as Error & { code: string }
+        err.code = 'ENOTFOUND'
+        throw err
+      },
+    })
+    expect(r).toMatchObject({
+      verdict: 'ok',
+      confidence: 'likely',
+      reasons: [{ code: 'nxdomain' }],
+    })
+  })
+
   it('does not escalate DNS failures to disposable', async () => {
     const r = await check('x@dns-fail.example', {
       mx: true,
       mxResolver: async () => {
-        throw new Error('ENOTFOUND')
+        throw new Error('SERVFAIL')
       },
     })
+    expect(r.verdict).toBe('ok')
+    expect(r.confidence).toBe('likely')
+    expect(r.reasons[0]?.code).toBe('mx_lookup_failed')
+  })
+
+  it('does not report certain on merely-unmatched MX', async () => {
+    const r = await check('x@legit-with-mx.example', {
+      mx: true,
+      mxResolver: async () => ['gmail-smtp-in.l.google.com'],
+    })
     expect(r).toMatchObject({ verdict: 'ok', confidence: 'likely' })
+  })
+
+  it('honours mxTimeoutMs by failing open', async () => {
+    const r = await check('x@slow.example', {
+      mx: true,
+      mxTimeoutMs: 20,
+      mxResolver: async () => {
+        await new Promise((resolve) => setTimeout(resolve, 200))
+        return ['gmail-smtp-in.l.google.com']
+      },
+    })
+    expect(r.verdict).toBe('ok')
+    expect(r.confidence).toBe('likely')
+    expect(r.reasons[0]?.code).toBe('mx_lookup_failed')
   })
 
   it('node entry wires a default resolver when mx:true', async () => {

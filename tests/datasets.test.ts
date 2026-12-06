@@ -3,10 +3,13 @@ import {
   allowlistDomains,
   disposableDomains,
   matchAllowlist,
+  matchDisposable,
   matchDomainSet,
   matchMxHost,
   matchRelay,
+  matchTypo,
   relayByDomain,
+  wildcardDisposableParents,
 } from '../src/datasets.js'
 import { domainCandidates } from '../src/normalize.js'
 
@@ -15,6 +18,7 @@ describe('dataset integrity', () => {
     expect(disposableDomains.size).toBeGreaterThan(1000)
     expect(allowlistDomains.size).toBeGreaterThan(20)
     expect(relayByDomain.size).toBeGreaterThan(5)
+    expect(wildcardDisposableParents.size).toBeGreaterThan(5)
   })
 
   it('has no allowlist ∩ disposable overlap', () => {
@@ -31,9 +35,24 @@ describe('dataset integrity', () => {
 })
 
 describe('matching helpers', () => {
-  it('matches parent disposable domains', () => {
+  it('matches wildcard disposable parents for subdomains', () => {
     const c = domainCandidates('a.b.mailinator.com', 'mailinator.com')
-    expect(matchDomainSet(c, disposableDomains)).toBe('mailinator.com')
+    expect(matchDisposable('a.b.mailinator.com', c)).toBe('mailinator.com')
+  })
+
+  it('does not parent-match non-wildcard disposable entries', () => {
+    // Even if a parent were listed, non-wildcard parents must not match children
+    // via matchDisposable unless listed in wildcard-disposable.json.
+    const c = domainCandidates('basil.nowhere.org', 'nowhere.org')
+    expect(matchDisposable('basil.nowhere.org', c)).toBeNull()
+    expect(matchDomainSet(c, disposableDomains)).toBeNull()
+  })
+
+  it('matches typos', () => {
+    expect(matchTypo('gmial.com', ['gmial.com'])).toEqual({
+      domain: 'gmial.com',
+      suggests: 'gmail.com',
+    })
   })
 
   it('matches allowlist suffixes like edu', () => {
@@ -47,7 +66,7 @@ describe('matching helpers', () => {
     })
   })
 
-  it('matches MX hosts by parent label', () => {
+  it('matches MX hosts by parent label including add5000.com', () => {
     expect(matchMxHost(['mx1.mail.guerrillamail.com'])).toEqual({
       mxHost: 'mx1.mail.guerrillamail.com',
       matched: 'mail.guerrillamail.com',
@@ -55,6 +74,14 @@ describe('matching helpers', () => {
     expect(matchMxHost(['custom.mx.yopmail.com'])).toEqual({
       mxHost: 'custom.mx.yopmail.com',
       matched: 'mx.yopmail.com',
+    })
+    expect(matchMxHost(['mx.add5000.com'])).toEqual({
+      mxHost: 'mx.add5000.com',
+      matched: 'add5000.com',
+    })
+    expect(matchMxHost(['mail.wabblywabble.com'])).toEqual({
+      mxHost: 'mail.wabblywabble.com',
+      matched: 'wabblywabble.com',
     })
   })
 })
