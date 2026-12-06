@@ -13,21 +13,22 @@ import { isDisposable, check } from 'trueinbox'
 isDisposable('x@10minutemail.com') // true — sync, offline, **list-only**
 
 const r = await check('x@new-temp.xyz', { mx: true })
-// r.verdict: 'disposable' | 'relay' | 'invalid' | 'ok'
+// r.verdict: 'disposable' | 'relay' | 'invalid' | 'suspicious' | 'ok'
 // r.confidence: 'certain' | 'likely'
 // r.reasons: structured evidence
 ```
 
-Works in Node, Bun, Deno and edge runtimes for the offline path. Optional MX checks use `trueinbox/node` (or an injected resolver).
+Works in Node, Bun, Deno and edge runtimes for the offline path. Optional MX / infra checks use `trueinbox/node`, `trueinbox/doh`, or an injected DNS client.
 
-**Signup flows should prefer `check()` with MX enabled.** `isDisposable` is intentionally list-only (fast, edge-safe). Services like generator.email / emailfake.com rotate short-lived domains (often expired real domains) onto shared burner MX faster than any static list can track — the MX layer is what catches those.
+**Signup flows should prefer `check()` with MX enabled.** `isDisposable` is intentionally list-only (fast, edge-safe). Services like generator.email / emailfake.com rotate short-lived domains onto shared burner MX faster than any static list can track — the infrastructure fingerprint is what catches those.
 
 ## Verdicts
 
 | Verdict      | Meaning                                                                |
 | ------------ | ---------------------------------------------------------------------- |
-| `disposable` | Domain (or MX) matched curated throwaway infrastructure                |
+| `disposable` | Domain (or burner MX fingerprint) matched throwaway infrastructure     |
 | `relay`      | Privacy relay (Apple HME, Firefox Relay, SimpleLogin, addy.io, DDG, …) |
+| `suspicious` | Weak corroborating signals only — challenge, don’t hard-block (0.3.0+) |
 | `invalid`    | Input failed pragmatic syntax / hostname checks                        |
 | `ok`         | Allowlisted or unknown — not flagged                                   |
 
@@ -35,13 +36,17 @@ Works in Node, Bun, Deno and edge runtimes for the offline path. Optional MX che
 
 Confidence:
 
-- `certain` — curated domain / relay / allowlist / typo / syntax hit
-- `likely` — weak signals only (MX match on known burner hosts, no MX, NXDOMAIN, unmatched MX, or DNS failure). Weak signals never produce `certain`.
+- `certain` — curated domain / relay / allowlist / typo / syntax hit only
+- `likely` — infrastructure MX/IP fingerprint match (or degraded DNS). Never `certain` from network alone.
 
-Reason codes of note (0.2.0+):
+Combiner rules (0.3.0): allowlist always wins; `disposable`/`certain` only from the static list; `disposable`/`likely` needs one strong signal (MX fingerprint) or two moderate signals from different families; weak heuristics alone → `suspicious`; DNS errors fail open.
 
-- `typo_domain` — provider misspelling (`gmial.com`); verdict stays `disposable` so blockers keep working
-- `nxdomain` / `no_mx` / `mx_lookup_failed` — distinct MX-layer outcomes (fail-open as `ok`/`likely`)
+Reason codes of note:
+
+- `typo_domain` — provider misspelling (`gmial.com`); verdict stays `disposable`
+- `disposable_mx` / `disposable_mx_ip` — fingerprint hits (host or IP cluster)
+- `suspicious_signals` — weak-only evidence
+- `nxdomain` / `no_mx` / `mx_lookup_failed` — distinct MX-layer outcomes (fail-open)
 
 ## Why false positives are hard to create
 
@@ -74,20 +79,27 @@ if (r.verdict === 'relay') {
 
 Options:
 
-- `mx?: boolean` — enable MX layer (requires Node entry or `mxResolver`)
-- `mxResolver?: (domain) => Promise<string[]>` — injectable for tests / edge
-- `mxTimeoutMs?: number` — soft timeout (default `2500`; `0` disables). On timeout → `ok`/`likely` + `mx_lookup_failed`
+- `mx?: boolean` — enable infrastructure (MX host / MX IP) signals
+- `network?: { dns?, timeoutMs? }` — injectable `DnsClient` + total budget (default **1500ms**)
+- `cache?: CacheStore` — optional DNS answer cache across checks
+- `heuristics?: boolean` — weak signals only (at most `suspicious`)
+- `mxResolver` / `mxTimeoutMs` — deprecated aliases still accepted
 
 ```ts
 import { check } from 'trueinbox/node'
 await check('x@brand-new.xyz', { mx: true })
+
+// Optional DoH (edge / custom resolvers)
+import { check as checkDoh } from 'trueinbox/doh'
+await checkDoh('x@brand-new.xyz', { mx: true })
 ```
 
 ## Detection layers
 
-1. **Offline (sync)** — normalize (trim, lowercase domain, IDN → punycode), validate, then match allowlist → relay → typo → disposable (exact, plus wildcard parents). Lookups are `Set`-backed (O(1) average).
-2. **Relay classification** — separate list; never folded into `disposable`.
-3. **Optional MX** — resolve MX (with timeout) and match known disposable mail hosts. Catches brand-new domains on burner infrastructure. NXDOMAIN / no MX / errors → `ok` + `likely` with distinct reason codes.
+1. **Offline signals** — normalize → allowlist → relay → typo → static disposable (exact + wildcard parents).
+2. **Network signals** (`mx: true`) — resolve MX (and A of MX) under a time budget; match `data/infra.json` fingerprint minus `shared-mx` exclusions. Fail-open on DNS errors.
+3. **Optional weak heuristics** — never disposable alone; may yield `suspicious`.
+4. **Combiner** — deterministic evidence → verdict (see Confidence above).
 
 ## Data
 
@@ -96,7 +108,9 @@ await check('x@brand-new.xyz', { mx: true })
 | `data/disposable.json`            | Curated throwaway domains                          |
 | `data/relay.json`                 | Privacy relay domains + provider labels            |
 | `data/allowlist.json`             | Never-flag domains / suffixes                      |
-| `data/mx-hosts.json`              | Known disposable MX hostnames                      |
+| `data/mx-hosts.json`              | Seed disposable MX hostnames                       |
+| `data/infra.json`                 | MX-host + MX-IP fingerprint (≥3 burner clusters)   |
+| `data/shared-mx.json`             | Mainstream / forwarding / parking MX exclusions    |
 | `data/wildcard-disposable.json`   | Parents whose subdomains are also disposable       |
 | `data/typo-domains.json`          | Provider misspellings (`typo_domain` reason)       |
 | `data/shared-infrastructure.json` | FreeDNS/DDNS/free-subdomain parents never listed   |
@@ -109,14 +123,15 @@ Refresh / evaluate:
 
 ```bash
 pnpm data:update           # fetch gated sources, dedupe, sorted output
+pnpm data:build-infra      # rebuild MX host/IP fingerprint
 pnpm data:guard            # CI collision checks
 pnpm eval:harvest          # pull live temp-mail domains (network)
-pnpm eval:build-legit      # rebuild independent legit corpus (network)
-pnpm eval:build-real-corpora
-pnpm eval:all              # curated + live recall + FP scan + holdout + holdout-recall
+pnpm eval:fp-dns           # pinned DNS-snapshot FP gate
+pnpm eval:temporal         # future-domain recall ≥ 50%
+pnpm eval:all              # curated + live + FP + holdout + DNS FP
 ```
 
-A weekly GitHub Action runs `data:update` and opens a PR (never auto-merges).
+A weekly GitHub Action runs `data:update` and opens a PR (never auto-merges). The **harvester** daily workflow (see `harvester/`) scrapes / aggregates candidates and opens a **data review PR only** — it never publishes to npm. Harvester code is not part of the published package.
 
 ### Sources & licenses
 
@@ -128,7 +143,7 @@ Domain counts and provenance live in `data/provenance.json`. See [CHANGELOG.md](
 
 ## Measured accuracy
 
-Numbers below are real measurements from this repo’s eval harness (dates noted). Prefer these over marketing claims. Re-run `pnpm eval:all` / `pnpm measure` after data changes; the latest PR for 0.2.0 reports holdout recall, FP counts, package size, and MX latency.
+Numbers below are real measurements from this repo’s eval harness (dates noted). Prefer these over marketing claims. Re-run `pnpm eval:all` / `pnpm measure` after data changes; PRs for 0.2.0 / 0.3.0 report holdout recall, temporal MX recall, FP counts (incl. DNS snapshot), package size, and MX latency with denominators.
 
 ### Blind fresh-domain check (2026-12-06, before list additions)
 

@@ -29,6 +29,8 @@ async function main(): Promise<void> {
 
   const dataDisposable = statSync(join(root, 'data', 'disposable.json')).size
   const dataMx = statSync(join(root, 'data', 'mx-hosts.json')).size
+  const dataInfra = statSync(join(root, 'data', 'infra.json')).size
+  const dataSharedMx = statSync(join(root, 'data', 'shared-mx.json')).size
 
   const samples = [
     'user@gmail.com',
@@ -98,6 +100,10 @@ async function main(): Promise<void> {
       disposableJsonHuman: formatBytes(dataDisposable),
       mxHostsJsonBytes: dataMx,
       mxHostsJsonHuman: formatBytes(dataMx),
+      infraJsonBytes: dataInfra,
+      infraJsonHuman: formatBytes(dataInfra),
+      sharedMxJsonBytes: dataSharedMx,
+      sharedMxJsonHuman: formatBytes(dataSharedMx),
     },
     latency: {
       isDisposable: {

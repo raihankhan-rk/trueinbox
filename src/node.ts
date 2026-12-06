@@ -1,55 +1,60 @@
-import { resolveMx } from 'node:dns/promises'
 import { check as baseCheck, isDisposable } from './check.js'
-import type { CheckOptions, CheckResult, MxResolver } from './types.js'
-import { DEFAULT_MX_TIMEOUT_MS } from './types.js'
+import { createNodeDnsClient } from './dns/node-client.js'
+import { adaptMxResolver } from './dns/adapt.js'
+import type { CheckOptions, CheckResult, DnsClient, MxResolver, NetworkOptions } from './types.js'
+import { DEFAULT_NETWORK_TIMEOUT_MS, DEFAULT_MX_TIMEOUT_MS } from './types.js'
+
+export const nodeDnsClient: DnsClient = createNodeDnsClient()
 
 /**
- * Default Node MX resolver using dns.promises.resolveMx.
- * NXDOMAIN surfaces as ENOTFOUND (mapped to reason `nxdomain` by `check`).
- * Domains with no MX records resolve to an empty list (reason `no_mx`).
+ * @deprecated Prefer `nodeDnsClient`. Legacy MX-only adapter for 0.2 call sites.
  */
 export const nodeMxResolver: MxResolver = async (domain) => {
-  try {
-    const records = await resolveMx(domain)
-    return records.sort((a, b) => a.priority - b.priority).map((r) => r.exchange.toLowerCase())
-  } catch (err) {
-    // Node returns ENODATA / ENOTFOUND interchangeably across versions for
-    // "name exists but has no MX". Prefer empty list (no_mx) when the
-    // authoritative answer is NODATA; keep ENOTFOUND for true NXDOMAIN.
-    const code =
-      err && typeof err === 'object' && 'code' in err
-        ? String((err as { code?: unknown }).code ?? '')
-        : ''
-    if (code === 'ENODATA' || code === 'EDNS') return []
+  const result = await nodeDnsClient.mx(domain)
+  if (result.status === 'nxdomain') {
+    const err = new Error('ENOTFOUND') as Error & { code: string }
+    err.code = 'ENOTFOUND'
     throw err
   }
+  if (result.status === 'error') {
+    const err = new Error(result.detail ?? 'DNS error') as Error & { code: string }
+    err.code = result.detail ?? 'ESERVFAIL'
+    throw err
+  }
+  return result.hosts
 }
 
 /**
  * Same as `check` from the main entry, but when `{ mx: true }` is set,
- * uses Node's DNS resolver unless `mxResolver` is injected.
- * Applies `mxTimeoutMs` (default 2500) around the resolver.
+ * uses Node's DNS client unless `network.dns` / `mxResolver` is injected.
  */
 export async function check(input: unknown, options: CheckOptions = {}): Promise<CheckResult> {
-  const withDefaults: CheckOptions = {
-    mxTimeoutMs: DEFAULT_MX_TIMEOUT_MS,
-    ...options,
+  const network: NetworkOptions = {
+    timeoutMs: options.network?.timeoutMs ?? options.mxTimeoutMs ?? DEFAULT_NETWORK_TIMEOUT_MS,
   }
-  if (withDefaults.mx && !withDefaults.mxResolver) {
-    return baseCheck(input, { ...withDefaults, mxResolver: nodeMxResolver })
+  if (options.network?.dns) {
+    network.dns = options.network.dns
+  } else if (options.mx) {
+    network.dns = options.mxResolver ? adaptMxResolver(options.mxResolver) : nodeDnsClient
   }
-  return baseCheck(input, withDefaults)
+
+  return baseCheck(input, { ...options, network })
 }
 
-export { isDisposable, DEFAULT_MX_TIMEOUT_MS }
+export { isDisposable, DEFAULT_MX_TIMEOUT_MS, DEFAULT_NETWORK_TIMEOUT_MS, createNodeDnsClient }
 export type {
   CheckOptions,
   CheckResult,
   Confidence,
   DisposableResult,
+  DnsClient,
+  Evidence,
   InvalidResult,
   MxResolver,
   OkResult,
   Reason,
   RelayResult,
+  SuspiciousResult,
+  Signal,
+  Strength,
 } from './types.js'

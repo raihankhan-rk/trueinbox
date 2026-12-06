@@ -4,6 +4,7 @@ export default defineConfig([
   {
     entry: {
       index: 'src/index.ts',
+      doh: 'src/doh.ts',
     },
     format: ['esm', 'cjs'],
     dts: true,

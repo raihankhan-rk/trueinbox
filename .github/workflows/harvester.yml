@@ -1,0 +1,76 @@
+name: Harvester (data PR only)
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  harvest:
+    name: Harvest + gate (no npm publish)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Harvest (best-effort)
+        run: pnpm harvester:harvest || true
+
+      - name: Aggregate open lists
+        run: pnpm harvester:aggregate
+
+      - name: Cluster summary
+        run: pnpm harvester:cluster
+
+      - name: Gate
+        run: pnpm harvester:gate
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: harvester-out
+          path: harvester/out/
+          retention-days: 7
+
+      - name: Open data PR when novel candidates exist
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          NOVEL=$(node -e "const r=require('./harvester/out/gate-report.json'); process.stdout.write(String((r.acceptedNovelForReview||[]).length))")
+          echo "Novel candidates for review: $NOVEL"
+          if [ "$NOVEL" = "0" ]; then
+            echo "No novel candidates — skipping PR"
+            exit 0
+          fi
+          BRANCH="data/harvester-$(date -u +%Y%m%d)"
+          git config user.name "trueinbox-harvester[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Scaffold: attach the gate report for humans; do not rewrite data/ automatically.
+          git checkout -B "$BRANCH"
+          mkdir -p harvester/out
+          git add harvester/out/gate-report.json harvester/out/cluster-summary.json || true
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -m "data: harvester candidates $(date -u +%Y-%m-%d)"
+          git push -u origin "$BRANCH" --force-with-lease
+          gh pr create \
+            --title "data: harvester refresh $(date -u +%Y-%m-%d)" \
+            --body "Automated harvester run. **No npm publish.** Novel candidates are listed in \`harvester/out/gate-report.json\` for human MX/cluster review before promoting into \`data/disposable.json\`." \
+            --label "needs-human-review" \
+            || echo "PR may already exist"
