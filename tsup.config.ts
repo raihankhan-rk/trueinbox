@@ -1,0 +1,33 @@
+import { defineConfig } from 'tsup'
+
+export default defineConfig([
+  {
+    entry: {
+      index: 'src/index.ts',
+    },
+    format: ['esm', 'cjs'],
+    dts: true,
+    sourcemap: true,
+    clean: true,
+    treeshake: true,
+    splitting: false,
+    target: 'es2022',
+    platform: 'neutral',
+    outDir: 'dist',
+  },
+  {
+    entry: {
+      node: 'src/node.ts',
+    },
+    format: ['esm', 'cjs'],
+    dts: true,
+    sourcemap: true,
+    clean: false,
+    treeshake: true,
+    splitting: false,
+    target: 'es2022',
+    platform: 'node',
+    outDir: 'dist',
+    external: ['node:dns/promises', 'node:dns'],
+  },
+])

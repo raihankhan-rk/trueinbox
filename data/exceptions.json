@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "description": "Disposable entries that collide with Tranco top-10k or look sensitive but are intentionally kept. Each entry requires a justification.",
+  "entries": [
+    {
+      "domain": "temp-mail.org",
+      "reason": "Operates a well-known public temporary email service; presence in Tranco top-10k reflects traffic to the throwaway product itself, not a legitimate mailbox provider."
+    },
+    {
+      "domain": "mooo.com",
+      "reason": "Free dynamic-DNS namespace heavily abused for throwaway mail hostnames; retained from upstream disposable-email-domains. Legitimate use is rare relative to burner volume; revisit if FP reports appear."
+    }
+  ]
+}

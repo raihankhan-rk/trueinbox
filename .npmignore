@@ -1,0 +1,14 @@
+# Extra safety; package.json "files" is the source of truth.
+src
+tests
+scripts
+eval
+.github
+coverage
+*.tsbuildinfo
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+eslint.config.js
+.prettierrc.json
+.prettierignore

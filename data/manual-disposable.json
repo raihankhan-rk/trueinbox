@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "description": "Hand-curated disposable domains that supplement (or temporarily patch gaps in) upstream lists. Kept small and reviewable.",
+  "domains": [
+    "throwaway.email",
+    "tempmail.com",
+    "tempmailo.com",
+    "tempmailaddress.com",
+    "minuteinbox.com",
+    "emailnator.com",
+    "guerrillamail.info",
+    "spamgourmet.com"
+  ]
+}

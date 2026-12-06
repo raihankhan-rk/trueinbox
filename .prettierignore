@@ -1,0 +1,7 @@
+dist
+node_modules
+coverage
+pnpm-lock.yaml
+data/disposable.json
+data/tranco-top.json
+data/generated
