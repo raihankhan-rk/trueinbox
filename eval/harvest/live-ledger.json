@@ -1,0 +1,226 @@
+{
+  "updatedAt": "2026-12-06",
+  "count": 25,
+  "domains": [
+    {
+      "domain": "bwmyga.com",
+      "source": "temp-mail.io",
+      "harvestedAt": "2026-12-06",
+      "mxHosts": [
+        "mail.bwmyga.com"
+      ]
+    },
+    {
+      "domain": "forliion.com",
+      "source": "browser:fakemail.net",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "million.arin@forliion.com",
+      "mxHosts": [
+        "mail.forliion.com"
+      ]
+    },
+    {
+      "domain": "gmeenramy.com",
+      "source": "temp-mail.io",
+      "harvestedAt": "2026-12-06",
+      "mxHosts": [
+        "mail.gmeenramy.com"
+      ]
+    },
+    {
+      "domain": "grr.la",
+      "source": "browser:guerrillamail.com-dropdown",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "probe@grr.la",
+      "mxHosts": [
+        "grr.la"
+      ]
+    },
+    {
+      "domain": "guerrillamail.biz",
+      "source": "browser:guerrillamail.com-dropdown",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "probe@guerrillamail.biz",
+      "mxHosts": [
+        "mail.guerrillamail.biz"
+      ]
+    },
+    {
+      "domain": "guerrillamail.com",
+      "source": "browser:guerrillamail.com-dropdown",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "probe@guerrillamail.com",
+      "mxHosts": [
+        "mail.guerrillamail.com"
+      ]
+    },
+    {
+      "domain": "guerrillamail.de",
+      "source": "browser:guerrillamail.com-dropdown",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "probe@guerrillamail.de",
+      "mxHosts": [
+        "mail.guerrillamail.de"
+      ]
+    },
+    {
+      "domain": "guerrillamail.info",
+      "source": "browser:guerrillamail.com-dropdown",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "probe@guerrillamail.info",
+      "mxHosts": [
+        "_dc-mx.95642e8dce05.guerrillamail.info"
+      ]
+    },
+    {
+      "domain": "guerrillamail.net",
+      "source": "browser:guerrillamail.com-dropdown",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "probe@guerrillamail.net",
+      "mxHosts": [
+        "_dc-mx.8b0dfaa65e94.guerrillamail.net"
+      ]
+    },
+    {
+      "domain": "guerrillamail.org",
+      "source": "browser:guerrillamail.com-dropdown",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "probe@guerrillamail.org",
+      "mxHosts": [
+        "_dc-mx.1d1000604dfb.guerrillamail.org"
+      ]
+    },
+    {
+      "domain": "guerrillamailblock.com",
+      "source": "browser:guerrillamail.com-dropdown",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "probe@guerrillamailblock.com",
+      "mxHosts": [
+        "mail.guerrillamailblock.com"
+      ]
+    },
+    {
+      "domain": "khamu.me",
+      "source": "browser:generator.email",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "msay63@khamu.me",
+      "mxHosts": [
+        "generator.email"
+      ]
+    },
+    {
+      "domain": "maildrop.cc",
+      "source": "browser:maildrop.cc",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "trueinbox@maildrop.cc",
+      "mxHosts": [
+        "mx.maildrop.cc"
+      ]
+    },
+    {
+      "domain": "mailto.plus",
+      "source": "browser:tempmail.plus",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "etpfu@mailto.plus",
+      "mxHosts": [
+        "mx.fex.plus"
+      ]
+    },
+    {
+      "domain": "minafter.com",
+      "source": "browser:minuteinbox.com",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "avenir.quintavius@minafter.com",
+      "mxHosts": [
+        "mail.minafter.com"
+      ]
+    },
+    {
+      "domain": "necub.com",
+      "source": "browser:tempail.com",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "lefyazomle@necub.com",
+      "mxHosts": [
+        "mail.necub.com"
+      ]
+    },
+    {
+      "domain": "olipii.com",
+      "source": "temp-mail.io",
+      "harvestedAt": "2026-12-06",
+      "mxHosts": [
+        "mail.olipii.com"
+      ]
+    },
+    {
+      "domain": "ooynib.com",
+      "source": "temp-mail.io",
+      "harvestedAt": "2026-12-06",
+      "mxHosts": [
+        "mail.ooynib.com"
+      ],
+      "sampleEmail": "c3uue7qlrnajmc31qlk@ooynib.com"
+    },
+    {
+      "domain": "pokemail.net",
+      "source": "browser:guerrillamail.com-dropdown",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "probe@pokemail.net",
+      "mxHosts": [
+        "mail.pokemail.net"
+      ]
+    },
+    {
+      "domain": "quinz.me",
+      "source": "browser:emailfake.com",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "cdingtea@quinz.me",
+      "mxHosts": [
+        "emailfake.com"
+      ]
+    },
+    {
+      "domain": "ripelane.com",
+      "source": "temp-mail.io",
+      "harvestedAt": "2026-12-06",
+      "mxHosts": [
+        "mail.ripelane.com"
+      ]
+    },
+    {
+      "domain": "ruutukf.com",
+      "source": "temp-mail.io",
+      "harvestedAt": "2026-12-06",
+      "mxHosts": [
+        "mail.ruutukf.com"
+      ]
+    },
+    {
+      "domain": "sharklasers.com",
+      "source": "browser:guerrillamail.com",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "nwidcgdy@sharklasers.com",
+      "mxHosts": [
+        "mail.guerrillamail.com"
+      ]
+    },
+    {
+      "domain": "spam4.me",
+      "source": "browser:guerrillamail.com-dropdown",
+      "harvestedAt": "2026-12-06",
+      "sampleEmail": "probe@spam4.me",
+      "mxHosts": [
+        "smtp.spam4.me"
+      ]
+    },
+    {
+      "domain": "tanpony.com",
+      "source": "temp-mail.io",
+      "harvestedAt": "2026-12-06",
+      "mxHosts": [
+        "mail.tanpony.com"
+      ],
+      "sampleEmail": "0xsf7b21woc3u@tanpony.com"
+    }
+  ]
+}

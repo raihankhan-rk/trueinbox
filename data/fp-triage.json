@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "description": "Triage log for domains flagged while scanning the independent legit corpus.",
+  "entries": [
+    {
+      "domain": "mail-tester.com",
+      "disposition": "removed",
+      "reason": "Spam/deliverability testing product with real users — not a disposable mailbox provider. Removed from disposable set."
+    },
+    {
+      "domain": "webhook.site",
+      "disposition": "removed",
+      "reason": "HTTP webhook debugging tool, not disposable email. Removed."
+    },
+    {
+      "domain": "yourdomain.com",
+      "disposition": "removed",
+      "reason": "Placeholder/parked example-style domain with Google MX; not a temp-mail service. Removed."
+    },
+    {
+      "domain": "bugmenot.com",
+      "disposition": "removed",
+      "reason": "Shared-password cheat site, not a disposable email provider. Removed."
+    },
+    {
+      "domain": "vpn64.de",
+      "disposition": "removed",
+      "reason": "Personal/VPN-related domain (ipv64), not a public throwaway mailbox service. Removed."
+    },
+    {
+      "domain": "uk.to",
+      "disposition": "removed",
+      "reason": "FreeDNS shared parent — moved to shared-infrastructure denylist."
+    },
+    {
+      "domain": "ezua.com",
+      "disposition": "removed",
+      "reason": "FreeDNS shared parent — moved to shared-infrastructure denylist."
+    },
+    {
+      "domain": "25u.com",
+      "disposition": "removed",
+      "reason": "FreeDNS shared parent — moved to shared-infrastructure denylist."
+    },
+    {
+      "domain": "zyns.com",
+      "disposition": "removed",
+      "reason": "FreeDNS shared parent — moved to shared-infrastructure denylist."
+    },
+    {
+      "domain": "ftp.sh",
+      "disposition": "removed",
+      "reason": "FreeDNS/afraid.org shared parent — moved to shared-infrastructure denylist."
+    },
+    {
+      "domain": "ydns.eu",
+      "disposition": "removed",
+      "reason": "Free dynamic-DNS parent — moved to shared-infrastructure denylist."
+    },
+    {
+      "domain": "co.cc",
+      "disposition": "removed",
+      "reason": "Free subdomain registry parent — moved to shared-infrastructure denylist."
+    },
+    {
+      "domain": "42web.io",
+      "disposition": "removed",
+      "reason": "Byet/InfinityFree-style free hosting parent — moved to shared-infrastructure denylist."
+    },
+    {
+      "domain": "qd.je",
+      "disposition": "removed",
+      "reason": "DigitalPlat free-domain parent — moved to shared-infrastructure denylist."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "corpusSize": 107859,
+  "corpusSources": {
+    "tranco-top100k": 100000,
+    "hipo-university-domains": 7827,
+    "allowlist-mailbox-providers": 32
+  },
+  "flaggedCount": 13,
+  "falsePositiveRate": 0.00012052772601266468,
+  "justifiedCount": 13,
+  "untriagedCount": 0,
+  "flagged": [
+    {
+      "domain": "10minutemail.com",
+      "source": "tranco-top100k",
+      "matched": "10minutemail.com"
+    },
+    {
+      "domain": "emailondeck.com",
+      "source": "tranco-top100k",
+      "matched": "emailondeck.com"
+    },
+    {
+      "domain": "generator.email",
+      "source": "tranco-top100k",
+      "matched": "generator.email"
+    },
+    {
+      "domain": "guerrillamail.com",
+      "source": "tranco-top100k",
+      "matched": "guerrillamail.com"
+    },
+    {
+      "domain": "kuku.lu",
+      "source": "tranco-top100k",
+      "matched": "kuku.lu"
+    },
+    {
+      "domain": "mail.tm",
+      "source": "tranco-top100k",
+      "matched": "mail.tm"
+    },
+    {
+      "domain": "mailinator.com",
+      "source": "tranco-top100k",
+      "matched": "mailinator.com"
+    },
+    {
+      "domain": "moakt.com",
+      "source": "tranco-top100k",
+      "matched": "moakt.com"
+    },
+    {
+      "domain": "mohmal.com",
+      "source": "tranco-top100k",
+      "matched": "mohmal.com"
+    },
+    {
+      "domain": "temp-mail.org",
+      "source": "tranco-top100k",
+      "matched": "temp-mail.org"
+    },
+    {
+      "domain": "tempmail.ninja",
+      "source": "tranco-top100k",
+      "matched": "tempmail.ninja"
+    },
+    {
+      "domain": "tempmail.plus",
+      "source": "tranco-top100k",
+      "matched": "tempmail.plus"
+    },
+    {
+      "domain": "yopmail.com",
+      "source": "tranco-top100k",
+      "matched": "yopmail.com"
+    }
+  ],
+  "untriaged": []
+}

@@ -14,6 +14,9 @@ const required = [
   'allowlist.json',
   'mx-hosts.json',
   'provenance.json',
+  'shared-infrastructure.json',
+  'force-remove.json',
+  'exceptions.json',
 ] as const
 
 for (const file of required) {

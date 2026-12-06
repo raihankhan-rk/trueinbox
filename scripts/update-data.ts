@@ -1,6 +1,6 @@
 /**
- * Pull upstream disposable-domain sources, dedupe, remove allowlist/relay
- * collisions, and write deterministic (sorted) data files.
+ * Pull upstream disposable-domain sources, dedupe, remove allowlist/relay/
+ * shared-infrastructure collisions, and write deterministic (sorted) data files.
  *
  * Usage: pnpm data:update
  */
@@ -47,6 +47,15 @@ function normalizeDomain(line: string): string | null {
   return d
 }
 
+function isUnder(domain: string, suffix: string): boolean {
+  return domain === suffix || domain.endsWith(`.${suffix}`)
+}
+
+/** True if `domain` is exactly a shared parent (children of shared parents are OK). */
+function isSharedParent(domain: string, shared: Set<string>): boolean {
+  return shared.has(domain)
+}
+
 async function fetchText(url: string): Promise<string> {
   const res = await fetch(url)
   if (!res.ok) throw new Error(`Failed to fetch ${url}: ${res.status}`)
@@ -59,6 +68,16 @@ async function main(): Promise<void> {
   )
   const relays = new Set(
     loadJson<RelayFile>(join(dataDir, 'relay.json')).domains.map((e) => e.domain.toLowerCase()),
+  )
+  const shared = new Set(
+    loadJson<{ domains: string[] }>(join(dataDir, 'shared-infrastructure.json')).domains.map((d) =>
+      d.toLowerCase(),
+    ),
+  )
+  const forceRemove = new Set(
+    loadJson<{ domains: string[] }>(join(dataDir, 'force-remove.json')).domains.map((d) =>
+      d.toLowerCase(),
+    ),
   )
 
   const domainToSource = new Map<string, string>()
@@ -76,9 +95,14 @@ async function main(): Promise<void> {
     for (const line of text.split(/\r?\n/)) {
       const domain = normalizeDomain(line)
       if (!domain) continue
-      if (allowlist.has(domain) || relays.has(domain)) continue
-      // Also skip if any allowlist/relay entry is a parent of this domain
-      // (handled in guard as well; skip exact here).
+      if (
+        allowlist.has(domain) ||
+        relays.has(domain) ||
+        isSharedParent(domain, shared) ||
+        forceRemove.has(domain)
+      ) {
+        continue
+      }
       if (!domainToSource.has(domain)) {
         domainToSource.set(domain, source.id)
         count++
@@ -93,13 +117,20 @@ async function main(): Promise<void> {
     })
   }
 
-  // Merge hand-curated supplements (fill upstream gaps; never override allow/relay).
+  // Merge hand-curated supplements (fill upstream gaps; never override allow/relay/shared).
   const manual = loadJson<{ domains: string[] }>(join(dataDir, 'manual-disposable.json'))
   let manualCount = 0
   for (const raw of manual.domains) {
     const domain = normalizeDomain(raw)
     if (!domain) continue
-    if (allowlist.has(domain) || relays.has(domain)) continue
+    if (
+      allowlist.has(domain) ||
+      relays.has(domain) ||
+      isSharedParent(domain, shared) ||
+      forceRemove.has(domain)
+    ) {
+      continue
+    }
     if (!domainToSource.has(domain)) {
       domainToSource.set(domain, 'trueinbox-manual')
       manualCount++
@@ -113,26 +144,30 @@ async function main(): Promise<void> {
     count: manualCount,
   })
 
-  // Drop anything that is an allowlisted suffix (e.g. foo.edu under "edu")
-  // or equals a relay domain.
   const filtered: string[] = []
+  const dropped: Array<{ domain: string; why: string }> = []
   for (const domain of domainToSource.keys()) {
-    let blocked = false
-    for (const a of allowlist) {
-      if (domain === a || domain.endsWith(`.${a}`)) {
-        blocked = true
-        break
-      }
-    }
+    let blocked: string | null = null
+    if (isSharedParent(domain, shared)) blocked = `shared-infrastructure parent`
+    if (!blocked && forceRemove.has(domain)) blocked = `force-remove`
     if (!blocked) {
-      for (const r of relays) {
-        if (domain === r || domain.endsWith(`.${r}`)) {
-          blocked = true
+      for (const a of allowlist) {
+        if (isUnder(domain, a)) {
+          blocked = `allowlist ${a}`
           break
         }
       }
     }
-    if (!blocked) filtered.push(domain)
+    if (!blocked) {
+      for (const r of relays) {
+        if (isUnder(domain, r)) {
+          blocked = `relay ${r}`
+          break
+        }
+      }
+    }
+    if (blocked) dropped.push({ domain, why: blocked })
+    else filtered.push(domain)
   }
 
   filtered.sort((a, b) => (a < b ? -1 : a > b ? 1 : 0))
@@ -149,9 +184,12 @@ async function main(): Promise<void> {
     updatedAt: TODAY,
     sources: provenance,
     notes:
-      'Domains are attributed to the first upstream source in SOURCES order. All entries in this snapshot share that source unless additional lists are added.',
+      'Domains are attributed to the first upstream source in SOURCES order. Shared-infrastructure parents are never listed; specific children may remain.',
   })
 
+  if (dropped.length) {
+    console.log(`Dropped ${dropped.length} colliding domain(s) (allow/relay/shared)`)
+  }
   console.log(`Wrote ${filtered.length} disposable domains (${TODAY})`)
 }
 

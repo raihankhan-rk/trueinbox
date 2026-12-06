@@ -44,8 +44,17 @@ jobs:
       - name: Data guards
         run: pnpm data:guard
 
-      - name: Eval
+      - name: Curated eval
         run: pnpm eval
+
+      - name: Live-harvest recall
+        run: pnpm eval:live-recall
+
+      - name: Legit-corpus FP scan
+        run: pnpm eval:fp
+
+      - name: Holdout eval
+        run: pnpm eval:holdout
 
       - name: Measure (informational)
         if: matrix.node == 22

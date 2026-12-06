@@ -7,7 +7,7 @@
       "license": "CC0-1.0",
       "homepage": "https://github.com/disposable-email-domains/disposable-email-domains",
       "fetchedAt": "2026-12-06",
-      "count": 10520
+      "count": 10502
     },
     {
       "source": "trueinbox-manual",
@@ -17,5 +17,5 @@
       "count": 4
     }
   ],
-  "notes": "Domains are attributed to the first upstream source in SOURCES order. All entries in this snapshot share that source unless additional lists are added."
+  "notes": "Domains are attributed to the first upstream source in SOURCES order. Shared-infrastructure parents are never listed; specific children may remain."
 }

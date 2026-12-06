@@ -62,8 +62,14 @@
     "data:update": "tsx scripts/update-data.ts",
     "data:guard": "tsx scripts/guard-data.ts",
     "eval": "tsx scripts/eval.ts",
+    "eval:harvest": "tsx eval/harvest/harvest-live.ts",
+    "eval:build-legit": "tsx scripts/build-legit-corpus.ts",
+    "eval:fp": "tsx scripts/fp-scan.ts",
+    "eval:live-recall": "tsx scripts/live-recall.ts",
+    "eval:holdout": "tsx scripts/holdout-eval.ts",
+    "eval:all": "pnpm eval && pnpm eval:live-recall && pnpm eval:fp && pnpm eval:holdout",
     "measure": "tsx scripts/measure.ts",
-    "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test && pnpm build && pnpm data:guard && pnpm eval"
+    "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test && pnpm build && pnpm data:guard && pnpm eval:all"
   },
   "dependencies": {
     "tldts": "^6.1.86"

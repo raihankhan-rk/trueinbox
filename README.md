@@ -38,10 +38,12 @@ Confidence:
 
 ## Why false positives are hard to create
 
-1. **Allowlist precedence** — Gmail, Outlook, Yahoo, iCloud, Proton, Zoho, Fastmail, Tuta, major ISPs, plus `edu` / `gov` / `mil` (and similar) can never be flagged disposable.
-2. **CI collision guards** — every disposable entry is checked against the allowlist, relay list, and a **pinned Tranco top-10k** snapshot. Collisions fail CI unless justified in `data/exceptions.json`.
-3. **Labeled eval set** — `pnpm eval` prints precision / recall / false-positive rate and fails on any FP in the suite.
-4. **No SMTP probing** — we never talk to recipient servers.
+1. **Allowlist precedence** — Gmail, Outlook, Yahoo, iCloud, Proton, Zoho, Fastmail, Tuta, major ISPs/regionals, privacy providers (Posteo, mailbox.org, cock.li, …), plus `edu` / `gov` / `mil` can never be flagged disposable.
+2. **Shared-infrastructure denylist** — FreeDNS/No-IP/DuckDNS/free-hosting _parents_ (e.g. `mooo.com`) are never listed; only specific burner children may be.
+3. **CI collision guards** — disposable entries are checked against allowlist, relays, shared parents, and a pinned Tranco top-10k snapshot. Collisions fail CI unless justified in `data/exceptions.json`.
+4. **Independent FP scan** — `pnpm eval:fp` runs the package over a large legit corpus (Tranco 100k + universities + mailbox providers + companies). Untriaged hits fail CI.
+5. **Live + holdout eval** — API/browser harvest recall and a holdout set graded separately from the curated smoke cases.
+6. **No SMTP probing** — we never talk to recipient servers.
 
 Wrongly flagged? Open an issue with the [wrongly flagged domain](.github/ISSUE_TEMPLATE/wrongly-flagged-domain.md) template.
 
@@ -80,20 +82,26 @@ await check('x@brand-new.xyz', { mx: true })
 
 ## Data
 
-| File                   | Role                                    |
-| ---------------------- | --------------------------------------- |
-| `data/disposable.json` | Curated throwaway domains               |
-| `data/relay.json`      | Privacy relay domains + provider labels |
-| `data/allowlist.json`  | Never-flag domains / suffixes           |
-| `data/mx-hosts.json`   | Known disposable MX hostnames           |
-| `data/exceptions.json` | Justified Tranco/allowlist exceptions   |
-| `data/tranco-top.json` | Pinned Tranco top-10k for CI guards     |
+| File                              | Role                                               |
+| --------------------------------- | -------------------------------------------------- |
+| `data/disposable.json`            | Curated throwaway domains                          |
+| `data/relay.json`                 | Privacy relay domains + provider labels            |
+| `data/allowlist.json`             | Never-flag domains / suffixes                      |
+| `data/mx-hosts.json`              | Known disposable MX hostnames                      |
+| `data/shared-infrastructure.json` | FreeDNS/DDNS/hosting parents never listed          |
+| `data/force-remove.json`          | Wrong classifications stripped from upstream       |
+| `data/exceptions.json`            | Justified Tranco collisions (real temp-mail sites) |
+| `data/decisions.json`             | Audit log of removals/additions                    |
+| `data/tranco-top.json`            | Pinned Tranco top-10k for CI guards                |
 
-Refresh upstream lists:
+Refresh / evaluate:
 
 ```bash
-pnpm data:update   # fetch, dedupe, drop allowlist/relay collisions, sorted output
-pnpm data:guard    # CI collision checks
+pnpm data:update        # fetch, dedupe, drop allow/relay/shared/force-remove, sorted output
+pnpm data:guard         # CI collision checks
+pnpm eval:harvest       # pull live temp-mail domains (network)
+pnpm eval:build-legit   # rebuild independent legit corpus (network)
+pnpm eval:all           # curated + live recall + FP scan + holdout
 ```
 
 A weekly GitHub Action runs `data:update` and opens a PR (never auto-merges).

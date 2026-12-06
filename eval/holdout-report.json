@@ -1,0 +1,16 @@
+{
+  "note": "Holdout is independent of eval/cases.json. Positives = live harvest minus curated domains. Negatives = deterministic sample of legit corpus minus curated domains and minus exceptions.json (Tranco-ranked disposable products, which are true positives when flagged).",
+  "harvestedAt": "2026-12-06",
+  "positives": 20,
+  "negatives": 20000,
+  "negativesPool": 107823,
+  "tp": 20,
+  "fp": 0,
+  "tn": 20000,
+  "fn": 0,
+  "precision": 1,
+  "recall": 1,
+  "falsePositiveRate": 0,
+  "fpList": [],
+  "fnList": []
+}
