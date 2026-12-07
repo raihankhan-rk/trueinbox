@@ -1,5 +1,5 @@
 import { domainCandidates, normalizeEmail } from '../normalize.js'
-import { createMemoryCache } from './cache.js'
+import { getProcessDnsCache } from './cache.js'
 import { combine } from './combine.js'
 import { defaultOfflineSignals, defaultNetworkSignals, heuristicSignals } from '../signals/index.js'
 import { adaptMxResolver } from '../dns/adapt.js'
@@ -68,7 +68,7 @@ export async function runPipeline(
     timer = setTimeout(() => controller.abort(), timeoutMs)
   }
 
-  const cache = options.cache ?? createMemoryCache()
+  const cache = options.cache ?? getProcessDnsCache()
   const dns = options.mx ? resolveDns(options) : undefined
   if (options.mx && !dns) {
     if (timer) clearTimeout(timer)

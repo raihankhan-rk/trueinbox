@@ -1,21 +1,12 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-06",
-  "description": "Burner MX host/IP fingerprint derived from disposable.json (≥3 domains/host, shared-mx excluded). Seeded with mx-hosts.json. Built by scripts/build-infra.ts.",
+  "version": 2,
+  "updatedAt": "2026-12-07",
+  "description": "Burner MX host/IP fingerprint (≥3 listed domains/host, shared-mx excluded, reserved IPs rejected, exclusive vs legit MX snapshot). Built by scripts/build-infra.ts.",
   "minSeen": 3,
-  "clusterCount": 251,
-  "hostCount": 251,
-  "ipCount": 217,
+  "clusterCount": 29,
+  "hostCount": 29,
+  "ipCount": 20,
   "clusters": [
-    {
-      "id": "10minutemail.com",
-      "hosts": ["10minutemail.com"],
-      "suffixes": ["10minutemail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
     {
       "id": "215.im",
       "hosts": ["215.im"],
@@ -23,51 +14,7 @@
       "ips": [],
       "seen": 3,
       "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "add5000.com",
-      "hosts": ["add5000.com"],
-      "suffixes": ["add5000.com"],
-      "ips": ["91.196.52.205"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "aero4.burnserver.com",
-      "hosts": ["aero4.burnserver.com"],
-      "suffixes": ["burnserver.com", "aero4.burnserver.com"],
-      "ips": ["165.22.193.184"],
-      "seen": 7,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "aero4.unstablemail.com",
-      "hosts": ["aero4.unstablemail.com"],
-      "suffixes": ["unstablemail.com", "aero4.unstablemail.com"],
-      "ips": ["146.190.223.124"],
-      "seen": 6,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "aerospaceemail.com",
-      "hosts": ["aerospaceemail.com"],
-      "suffixes": ["aerospaceemail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "altaddress.net",
-      "hosts": ["altaddress.net"],
-      "suffixes": ["altaddress.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "mx-hosts-seed"
     },
     {
@@ -77,61 +24,8 @@
       "ips": ["138.201.54.18"],
       "seen": 3,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
-    },
-    {
-      "id": "arcadehearth.com",
-      "hosts": ["arcadehearth.com"],
-      "suffixes": ["arcadehearth.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "arrivalserver.com",
-      "hosts": ["arrivalserver.com"],
-      "suffixes": ["arrivalserver.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "asl.h-e-s.de",
-      "hosts": ["asl.h-e-s.de"],
-      "suffixes": ["h-e-s.de", "asl.h-e-s.de"],
-      "ips": ["62.8.234.4"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "asl2.h-e-s.de",
-      "hosts": ["asl2.h-e-s.de"],
-      "suffixes": ["h-e-s.de", "asl2.h-e-s.de"],
-      "ips": ["5.10.179.10"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "beavis99.com",
-      "hosts": ["beavis99.com"],
-      "suffixes": ["beavis99.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "beavis99.net",
-      "hosts": ["beavis99.net"],
-      "suffixes": ["beavis99.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
     },
     {
       "id": "box.m1lf.party",
@@ -140,133 +34,8 @@
       "ips": ["89.58.3.144"],
       "seen": 9,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
-    },
-    {
-      "id": "breakthur.com",
-      "hosts": ["breakthur.com"],
-      "suffixes": ["breakthur.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "broker.balansor.com",
-      "hosts": ["broker.balansor.com"],
-      "suffixes": ["balansor.com", "broker.balansor.com"],
-      "ips": ["195.201.88.41"],
-      "seen": 8,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "brushemail.com",
-      "hosts": ["brushemail.com"],
-      "suffixes": ["brushemail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "bumpemail.com",
-      "hosts": ["bumpemail.com"],
-      "suffixes": ["bumpemail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "catchmail.io",
-      "hosts": ["catchmail.io"],
-      "suffixes": ["catchmail.io"],
-      "ips": ["157.173.105.118"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "catchservers.com",
-      "hosts": ["catchservers.com"],
-      "suffixes": ["catchservers.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "coloa4.hubblehost.com",
-      "hosts": ["coloa4.hubblehost.com"],
-      "suffixes": ["hubblehost.com", "coloa4.hubblehost.com"],
-      "ips": ["146.190.65.64"],
-      "seen": 9,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "colob4.hubblehost.com",
-      "hosts": ["colob4.hubblehost.com"],
-      "suffixes": ["hubblehost.com", "colob4.hubblehost.com"],
-      "ips": ["178.62.210.184"],
-      "seen": 9,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "darkprobe.com",
-      "hosts": ["darkprobe.com"],
-      "suffixes": ["darkprobe.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "darkvilto.biz",
-      "hosts": ["darkvilto.biz"],
-      "suffixes": ["darkvilto.biz"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "dca4.patternemail.com",
-      "hosts": ["dca4.patternemail.com"],
-      "suffixes": ["patternemail.com", "dca4.patternemail.com"],
-      "ips": ["146.190.70.149"],
-      "seen": 20,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "dcb4.patternemail.com",
-      "hosts": ["dcb4.patternemail.com"],
-      "suffixes": ["patternemail.com", "dcb4.patternemail.com"],
-      "ips": ["167.172.35.233"],
-      "seen": 20,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "discard.email",
-      "hosts": ["discard.email"],
-      "suffixes": ["discard.email"],
-      "ips": ["159.195.62.192"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "dispostable.com",
-      "hosts": ["dispostable.com"],
-      "suffixes": ["dispostable.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
     },
     {
       "id": "duckmail.sbs",
@@ -275,79 +44,8 @@
       "ips": ["38.45.67.112"],
       "seen": 3,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "dynainbox.com",
-      "hosts": ["dynainbox.com"],
-      "suffixes": ["dynainbox.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "e4.aerospaceemail.com",
-      "hosts": ["e4.aerospaceemail.com"],
-      "suffixes": ["aerospaceemail.com", "e4.aerospaceemail.com"],
-      "ips": ["64.227.71.107"],
-      "seen": 29,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "em4.catchservers.com",
-      "hosts": ["em4.catchservers.com"],
-      "suffixes": ["catchservers.com", "em4.catchservers.com"],
-      "ips": ["137.184.154.224"],
-      "seen": 48,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "em4.mainnetmail.com",
-      "hosts": ["em4.mainnetmail.com"],
-      "suffixes": ["mainnetmail.com", "em4.mainnetmail.com"],
-      "ips": ["142.93.233.86"],
-      "seen": 40,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "em4.rejecthost.com",
-      "hosts": ["em4.rejecthost.com"],
-      "suffixes": ["rejecthost.com", "em4.rejecthost.com"],
-      "ips": ["165.22.205.213"],
-      "seen": 53,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "email-fake.com",
-      "hosts": ["email-fake.com"],
-      "suffixes": ["email-fake.com"],
-      "ips": ["91.196.52.205"],
-      "seen": 22,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "email.chatgpt.org.uk",
-      "hosts": ["email.chatgpt.org.uk"],
-      "suffixes": ["chatgpt.org.uk", "email.chatgpt.org.uk"],
-      "ips": ["158.101.127.66"],
-      "seen": 870,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "email.gravityengine.cc",
-      "hosts": ["email.gravityengine.cc"],
-      "suffixes": ["gravityengine.cc", "email.gravityengine.cc"],
-      "ips": ["158.101.127.66"],
-      "seen": 296,
-      "reviewed": true,
-      "provenance": "list+dns"
     },
     {
       "id": "email.xgmail.bond",
@@ -356,15 +54,7 @@
       "ips": ["43.157.240.100"],
       "seen": 5,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "emailfake.com",
-      "hosts": ["emailfake.com"],
-      "suffixes": ["emailfake.com"],
-      "ips": ["91.196.52.205"],
-      "seen": 214,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -374,60 +64,7 @@
       "ips": [],
       "seen": 3,
       "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "emailondeck.com",
-      "hosts": ["emailondeck.com"],
-      "suffixes": ["emailondeck.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "emailqu.com",
-      "hosts": ["emailqu.com"],
-      "suffixes": ["emailqu.com"],
-      "ips": ["178.83.181.64"],
-      "seen": 9,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "emkei.cz",
-      "hosts": ["emkei.cz"],
-      "suffixes": ["emkei.cz"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "ereg4.brushemail.com",
-      "hosts": ["ereg4.brushemail.com"],
-      "suffixes": ["brushemail.com", "ereg4.brushemail.com"],
-      "ips": ["146.190.78.248"],
-      "seen": 52,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "fakeinbox.com",
-      "hosts": ["fakeinbox.com"],
-      "suffixes": ["fakeinbox.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "fakemail.net",
-      "hosts": ["fakemail.net"],
-      "suffixes": ["fakemail.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "mx-hosts-seed"
     },
     {
@@ -437,6 +74,7 @@
       "ips": ["193.108.118.7"],
       "seen": 3,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "mx-hosts-seed"
     },
     {
@@ -446,79 +84,8 @@
       "ips": [],
       "seen": 3,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "fmg-mail-2.fakemailgenerator.com",
-      "hosts": ["fmg-mail-2.fakemailgenerator.com"],
-      "suffixes": ["fakemailgenerator.com", "fmg-mail-2.fakemailgenerator.com"],
-      "ips": ["104.237.133.116"],
-      "seen": 9,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "fr.priyohost.net",
-      "hosts": ["fr.priyohost.net"],
-      "suffixes": ["priyohost.net", "fr.priyohost.net"],
-      "ips": ["51.255.64.196"],
-      "seen": 27,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "freedomainmail.com",
-      "hosts": ["freedomainmail.com"],
-      "suffixes": ["freedomainmail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "fwd.regery.net",
-      "hosts": ["fwd.regery.net"],
-      "suffixes": ["regery.net", "fwd.regery.net"],
-      "ips": ["188.40.168.205", "138.201.79.100"],
-      "seen": 10,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "generator.email",
-      "hosts": ["generator.email"],
-      "suffixes": ["generator.email"],
-      "ips": ["91.196.52.205"],
-      "seen": 311,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "getnada.com",
-      "hosts": ["getnada.com"],
-      "suffixes": ["getnada.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "getnada.net",
-      "hosts": ["getnada.net"],
-      "suffixes": ["getnada.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "gourmet7.spamgourmet.com",
-      "hosts": ["gourmet7.spamgourmet.com"],
-      "suffixes": ["spamgourmet.com", "gourmet7.spamgourmet.com"],
-      "ips": ["216.75.62.102"],
-      "seen": 15,
-      "reviewed": true,
-      "provenance": "list+dns"
     },
     {
       "id": "grr.la",
@@ -527,88 +94,8 @@
       "ips": ["178.162.170.166"],
       "seen": 4,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
-    },
-    {
-      "id": "guerrillamail.biz",
-      "hosts": ["guerrillamail.biz"],
-      "suffixes": ["guerrillamail.biz"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "guerrillamail.com",
-      "hosts": ["guerrillamail.com"],
-      "suffixes": ["guerrillamail.com"],
-      "ips": ["178.162.170.166"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "guerrillamail.de",
-      "hosts": ["guerrillamail.de"],
-      "suffixes": ["guerrillamail.de"],
-      "ips": ["178.162.170.166"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "guerrillamail.info",
-      "hosts": ["guerrillamail.info"],
-      "suffixes": ["guerrillamail.info"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "guerrillamail.net",
-      "hosts": ["guerrillamail.net"],
-      "suffixes": ["guerrillamail.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "guerrillamail.org",
-      "hosts": ["guerrillamail.org"],
-      "suffixes": ["guerrillamail.org"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "guerrillamailblock.com",
-      "hosts": ["guerrillamailblock.com"],
-      "suffixes": ["guerrillamailblock.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "hosting.bofhland.org",
-      "hosts": ["hosting.bofhland.org"],
-      "suffixes": ["bofhland.org", "hosting.bofhland.org"],
-      "ips": ["134.209.192.52"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "hubblehost.com",
-      "hosts": ["hubblehost.com"],
-      "suffixes": ["hubblehost.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
     },
     {
       "id": "in.mail.gw",
@@ -617,105 +104,7 @@
       "ips": ["135.181.20.167"],
       "seen": 6,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "localhost.lortemail.dk",
-      "hosts": ["localhost.lortemail.dk"],
-      "suffixes": ["lortemail.dk", "localhost.lortemail.dk"],
-      "ips": ["127.0.0.1"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "m1bp.com",
-      "hosts": ["m1bp.com"],
-      "suffixes": ["m1bp.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mail-server-1.tronics.dev",
-      "hosts": ["mail-server-1.tronics.dev"],
-      "suffixes": ["tronics.dev", "mail-server-1.tronics.dev"],
-      "ips": ["139.99.68.4"],
-      "seen": 5,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.2fa.vn",
-      "hosts": ["mail.2fa.vn"],
-      "suffixes": ["2fa.vn", "mail.2fa.vn"],
-      "ips": ["40.160.59.197"],
-      "seen": 5,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.annnekkk.com",
-      "hosts": ["mail.annnekkk.com"],
-      "suffixes": ["annnekkk.com", "mail.annnekkk.com"],
-      "ips": ["159.195.67.125"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.anonymmail.net",
-      "hosts": ["mail.anonymmail.net"],
-      "suffixes": ["anonymmail.net", "mail.anonymmail.net"],
-      "ips": ["213.239.210.151"],
-      "seen": 5,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.casadorock.com",
-      "hosts": ["mail.casadorock.com"],
-      "suffixes": ["casadorock.com", "mail.casadorock.com"],
-      "ips": ["5.78.44.170"],
-      "seen": 256,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.cleantempmail.com",
-      "hosts": ["mail.cleantempmail.com"],
-      "suffixes": ["cleantempmail.com", "mail.cleantempmail.com"],
-      "ips": ["158.101.127.66"],
-      "seen": 21,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.cpsinet.net",
-      "hosts": ["mail.cpsinet.net"],
-      "suffixes": ["cpsinet.net", "mail.cpsinet.net"],
-      "ips": ["146.71.77.198"],
-      "seen": 9,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.deepmails.org",
-      "hosts": ["mail.deepmails.org"],
-      "suffixes": ["deepmails.org", "mail.deepmails.org"],
-      "ips": ["47.251.66.253"],
-      "seen": 7,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.donthateanyone.com",
-      "hosts": ["mail.donthateanyone.com"],
-      "suffixes": ["donthateanyone.com", "mail.donthateanyone.com"],
-      "ips": ["13.140.155.162"],
-      "seen": 6,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -725,152 +114,7 @@
       "ips": ["38.45.67.112"],
       "seen": 22,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.edumaili.com",
-      "hosts": ["mail.edumaili.com"],
-      "suffixes": ["edumaili.com", "mail.edumaili.com"],
-      "ips": ["104.247.161.194"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.eye-mail.net",
-      "hosts": ["mail.eye-mail.net"],
-      "suffixes": ["eye-mail.net", "mail.eye-mail.net"],
-      "ips": ["65.109.161.215", "164.90.194.37"],
-      "seen": 8,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.fviadropinbox.com",
-      "hosts": ["mail.fviadropinbox.com"],
-      "suffixes": ["fviadropinbox.com", "mail.fviadropinbox.com"],
-      "ips": ["80.78.27.250"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.guerrillamail.com",
-      "hosts": ["mail.guerrillamail.com"],
-      "suffixes": ["guerrillamail.com", "mail.guerrillamail.com"],
-      "ips": ["178.162.170.166"],
-      "seen": 5,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.h-email.net",
-      "hosts": ["mail.h-email.net"],
-      "suffixes": ["h-email.net", "mail.h-email.net"],
-      "ips": [
-        "162.55.164.116",
-        "165.227.159.144",
-        "49.13.4.90",
-        "178.62.199.248",
-        "5.161.194.135",
-        "5.75.171.74",
-        "167.235.143.33",
-        "165.227.156.49",
-        "91.107.214.206",
-        "5.161.98.212"
-      ],
-      "seen": 17,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.jabmag.com",
-      "hosts": ["mail.jabmag.com"],
-      "suffixes": ["jabmag.com", "mail.jabmag.com"],
-      "ips": ["149.248.203.240"],
-      "seen": 6,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.jar4.cn",
-      "hosts": ["mail.jar4.cn"],
-      "suffixes": ["jar4.cn", "mail.jar4.cn"],
-      "ips": ["43.155.206.230"],
-      "seen": 7,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.khoinghiepai.com",
-      "hosts": ["mail.khoinghiepai.com"],
-      "suffixes": ["khoinghiepai.com", "mail.khoinghiepai.com"],
-      "ips": ["103.38.236.98"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.mailde.de",
-      "hosts": ["mail.mailde.de"],
-      "suffixes": ["mailde.de", "mail.mailde.de"],
-      "ips": ["46.4.78.138"],
-      "seen": 7,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.mailinator.com",
-      "hosts": ["mail.mailinator.com"],
-      "suffixes": ["mailinator.com", "mail.mailinator.com"],
-      "ips": ["23.239.11.30"],
-      "seen": 82,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.mailmomy.com",
-      "hosts": ["mail.mailmomy.com"],
-      "suffixes": ["mailmomy.com", "mail.mailmomy.com"],
-      "ips": ["103.21.221.228"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.nukemail.app",
-      "hosts": ["mail.nukemail.app"],
-      "suffixes": ["nukemail.app", "mail.nukemail.app"],
-      "ips": ["5.161.214.60"],
-      "seen": 14,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.pickelhost.com",
-      "hosts": ["mail.pickelhost.com"],
-      "suffixes": ["pickelhost.com", "mail.pickelhost.com"],
-      "ips": ["65.109.128.50", "134.209.200.192"],
-      "seen": 5,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.pusat.email",
-      "hosts": ["mail.pusat.email"],
-      "suffixes": ["pusat.email", "mail.pusat.email"],
-      "ips": ["217.15.167.22"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.secludedhusky.com",
-      "hosts": ["mail.secludedhusky.com"],
-      "suffixes": ["secludedhusky.com", "mail.secludedhusky.com"],
-      "ips": ["104.152.186.148"],
-      "seen": 4,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -880,15 +124,7 @@
       "ips": ["45.61.188.35"],
       "seen": 5,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.spamdecoy.net",
-      "hosts": ["mail.spamdecoy.net"],
-      "suffixes": ["spamdecoy.net", "mail.spamdecoy.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -896,225 +132,10 @@
       "hosts": ["mail.tempmail.cloud"],
       "suffixes": ["tempmail.cloud", "mail.tempmail.cloud"],
       "ips": ["179.67.208.174"],
-      "seen": 35,
+      "seen": 36,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
-    },
-    {
-      "id": "mail.tempmail.id.vn",
-      "hosts": ["mail.tempmail.id.vn"],
-      "suffixes": ["tempmail.id.vn", "mail.tempmail.id.vn"],
-      "ips": ["222.255.181.94"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.temporary-mail.net",
-      "hosts": ["mail.temporary-mail.net"],
-      "suffixes": ["temporary-mail.net", "mail.temporary-mail.net"],
-      "ips": ["47.251.66.253"],
-      "seen": 10,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.thirdechelon.net",
-      "hosts": ["mail.thirdechelon.net"],
-      "suffixes": ["thirdechelon.net", "mail.thirdechelon.net"],
-      "ips": ["78.46.195.16"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.trashmail.de",
-      "hosts": ["mail.trashmail.de"],
-      "suffixes": ["trashmail.de", "mail.trashmail.de"],
-      "ips": ["51.77.159.74"],
-      "seen": 8,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.wabblywabble.com",
-      "hosts": ["mail.wabblywabble.com"],
-      "suffixes": ["wabblywabble.com", "mail.wabblywabble.com"],
-      "ips": ["142.132.166.12", "188.166.111.252"],
-      "seen": 405,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.wallywatts.com",
-      "hosts": ["mail.wallywatts.com"],
-      "suffixes": ["wallywatts.com", "mail.wallywatts.com"],
-      "ips": ["46.101.111.206", "116.202.9.167"],
-      "seen": 405,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.x-networks.net",
-      "hosts": ["mail.x-networks.net"],
-      "suffixes": ["x-networks.net", "mail.x-networks.net"],
-      "ips": ["134.209.192.52"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail.xeramail.com",
-      "hosts": ["mail.xeramail.com"],
-      "suffixes": ["xeramail.com", "mail.xeramail.com"],
-      "ips": ["152.53.47.229"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail1.mailcore.email",
-      "hosts": ["mail1.mailcore.email"],
-      "suffixes": ["mailcore.email", "mail1.mailcore.email"],
-      "ips": ["146.0.73.42"],
-      "seen": 15,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail1.smtp99.com",
-      "hosts": ["mail1.smtp99.com"],
-      "suffixes": ["smtp99.com", "mail1.smtp99.com"],
-      "ips": ["45.56.105.37"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail123.fr",
-      "hosts": ["mail123.fr"],
-      "suffixes": ["mail123.fr"],
-      "ips": ["37.59.205.213"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail2.mailcore.email",
-      "hosts": ["mail2.mailcore.email"],
-      "suffixes": ["mailcore.email", "mail2.mailcore.email"],
-      "ips": ["151.243.3.53"],
-      "seen": 15,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mail2.mailinator.com",
-      "hosts": ["mail2.mailinator.com"],
-      "suffixes": ["mailinator.com", "mail2.mailinator.com"],
-      "ips": ["45.33.83.75"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mailcatch.com",
-      "hosts": ["mailcatch.com"],
-      "suffixes": ["mailcatch.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mailcore.email",
-      "hosts": ["mailcore.email"],
-      "suffixes": ["mailcore.email"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "maildrop.cc",
-      "hosts": ["maildrop.cc"],
-      "suffixes": ["maildrop.cc"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mailforspam.com",
-      "hosts": ["mailforspam.com"],
-      "suffixes": ["mailforspam.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mailgw.ns36.com",
-      "hosts": ["mailgw.ns36.com"],
-      "suffixes": ["ns36.com", "mailgw.ns36.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mailhost12.net",
-      "hosts": ["mailhost12.net"],
-      "suffixes": ["mailhost12.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mailinator.com",
-      "hosts": ["mailinator.com"],
-      "suffixes": ["mailinator.com"],
-      "ips": ["172.66.146.138", "104.20.46.162"],
-      "seen": 8,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mailmomy.com",
-      "hosts": ["mailmomy.com"],
-      "suffixes": ["mailmomy.com"],
-      "ips": ["103.21.221.228"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mailnesia.com",
-      "hosts": ["mailnesia.com"],
-      "suffixes": ["mailnesia.com"],
-      "ips": [],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mailnull.com",
-      "hosts": ["mailnull.com"],
-      "suffixes": ["mailnull.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mailpwr.com",
-      "hosts": ["mailpwr.com"],
-      "suffixes": ["mailpwr.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
     },
     {
       "id": "mailto.plus",
@@ -1123,124 +144,8 @@
       "ips": ["193.108.118.7"],
       "seen": 3,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mainnetmail.com",
-      "hosts": ["mainnetmail.com"],
-      "suffixes": ["mainnetmail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mb1p.com",
-      "hosts": ["mb1p.com"],
-      "suffixes": ["mb1p.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mb5p.com",
-      "hosts": ["mb5p.com"],
-      "suffixes": ["mb5p.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mimimail.me",
-      "hosts": ["mimimail.me"],
-      "suffixes": ["mimimail.me"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "minuteinbox.com",
-      "hosts": ["minuteinbox.com"],
-      "suffixes": ["minuteinbox.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "moakt.com",
-      "hosts": ["moakt.com"],
-      "suffixes": ["moakt.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mohmal.com",
-      "hosts": ["mohmal.com"],
-      "suffixes": ["mohmal.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mx.1secmail.com",
-      "hosts": ["mx.1secmail.com"],
-      "suffixes": ["1secmail.com", "mx.1secmail.com"],
-      "ips": ["178.32.61.35"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.48hr.email",
-      "hosts": ["mx.48hr.email"],
-      "suffixes": ["48hr.email", "mx.48hr.email"],
-      "ips": ["213.202.255.10"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.4mznz.com",
-      "hosts": ["mx.4mznz.com"],
-      "suffixes": ["4mznz.com", "mx.4mznz.com"],
-      "ips": ["49.51.73.15"],
-      "seen": 7,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.add5000.com",
-      "hosts": ["mx.add5000.com"],
-      "suffixes": ["add5000.com", "mx.add5000.com"],
-      "ips": ["91.196.52.205"],
-      "seen": 5,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.dichvugame.net",
-      "hosts": ["mx.dichvugame.net"],
-      "suffixes": ["dichvugame.net", "mx.dichvugame.net"],
-      "ips": ["38.55.78.132"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.discard.email",
-      "hosts": ["mx.discard.email"],
-      "suffixes": ["discard.email", "mx.discard.email"],
-      "ips": ["159.195.62.192"],
-      "seen": 18,
-      "reviewed": true,
-      "provenance": "list+dns"
     },
     {
       "id": "mx.fex.plus",
@@ -1249,24 +154,7 @@
       "ips": ["193.108.118.7"],
       "seen": 11,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.generic-isp.com",
-      "hosts": ["mx.generic-isp.com"],
-      "suffixes": ["generic-isp.com", "mx.generic-isp.com"],
-      "ips": ["142.93.237.125"],
-      "seen": 36,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.kindamail.com",
-      "hosts": ["mx.kindamail.com"],
-      "suffixes": ["kindamail.com", "mx.kindamail.com"],
-      "ips": ["161.35.148.87"],
-      "seen": 3,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -1276,24 +164,7 @@
       "ips": ["43.134.178.93"],
       "seen": 4,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.mail-temporaire.fr",
-      "hosts": ["mx.mail-temporaire.fr"],
-      "suffixes": ["mail-temporaire.fr", "mx.mail-temporaire.fr"],
-      "ips": ["51.158.172.187"],
-      "seen": 7,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.moakt.com",
-      "hosts": ["mx.moakt.com"],
-      "suffixes": ["moakt.com", "mx.moakt.com"],
-      "ips": ["64.31.34.26"],
-      "seen": 14,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -1303,42 +174,7 @@
       "ips": ["185.213.172.57"],
       "seen": 3,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.powered.name",
-      "hosts": ["mx.powered.name"],
-      "suffixes": ["powered.name", "mx.powered.name"],
-      "ips": ["65.109.49.216"],
-      "seen": 30,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.smtp.dev",
-      "hosts": ["mx.smtp.dev"],
-      "suffixes": ["smtp.dev", "mx.smtp.dev"],
-      "ips": ["91.98.8.0"],
-      "seen": 7,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.smtp.is",
-      "hosts": ["mx.smtp.is"],
-      "suffixes": ["smtp.is", "mx.smtp.is"],
-      "ips": ["49.12.18.190"],
-      "seen": 94,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.trouble-free.net",
-      "hosts": ["mx.trouble-free.net"],
-      "suffixes": ["trouble-free.net", "mx.trouble-free.net"],
-      "ips": ["66.45.228.7"],
-      "seen": 6,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -1348,42 +184,7 @@
       "ips": ["165.22.255.46"],
       "seen": 6,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx.yopmail.com",
-      "hosts": ["mx.yopmail.com"],
-      "suffixes": ["yopmail.com", "mx.yopmail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "mx1-hosting.jellyfish.systems",
-      "hosts": ["mx1-hosting.jellyfish.systems"],
-      "suffixes": ["jellyfish.systems", "mx1-hosting.jellyfish.systems"],
-      "ips": ["162.255.118.28"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx1.csof.net",
-      "hosts": ["mx1.csof.net"],
-      "suffixes": ["csof.net", "mx1.csof.net"],
-      "ips": ["46.4.12.146"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx1.darkvilto.biz",
-      "hosts": ["mx1.darkvilto.biz"],
-      "suffixes": ["darkvilto.biz", "mx1.darkvilto.biz"],
-      "ips": ["65.109.56.236"],
-      "seen": 7,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -1393,105 +194,7 @@
       "ips": [],
       "seen": 4,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx1.exolinker.com",
-      "hosts": ["mx1.exolinker.com"],
-      "suffixes": ["exolinker.com", "mx1.exolinker.com"],
-      "ips": ["23.95.192.172"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx1.mijndomein.nl",
-      "hosts": ["mx1.mijndomein.nl"],
-      "suffixes": ["mijndomein.nl", "mx1.mijndomein.nl"],
-      "ips": ["185.233.34.19", "185.233.34.27", "185.233.34.153"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx1.simplelogin.co",
-      "hosts": ["mx1.simplelogin.co"],
-      "suffixes": ["simplelogin.co", "mx1.simplelogin.co"],
-      "ips": ["185.205.70.136", "176.119.200.136"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx156.hostedmxserver.com",
-      "hosts": ["mx156.hostedmxserver.com"],
-      "suffixes": ["hostedmxserver.com", "mx156.hostedmxserver.com"],
-      "ips": [
-        "164.90.197.162",
-        "147.182.180.139",
-        "164.90.197.105",
-        "147.182.189.184",
-        "147.182.160.18",
-        "164.90.197.79",
-        "164.90.197.143",
-        "147.182.130.78"
-      ],
-      "seen": 7,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx195.m1bp.com",
-      "hosts": ["mx195.m1bp.com"],
-      "suffixes": ["m1bp.com", "mx195.m1bp.com"],
-      "ips": [
-        "164.90.197.162",
-        "164.90.197.79",
-        "164.90.197.143",
-        "147.182.160.18",
-        "147.182.180.139",
-        "147.182.130.78",
-        "164.90.197.105",
-        "147.182.189.184"
-      ],
-      "seen": 6,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx195.mb5p.com",
-      "hosts": ["mx195.mb5p.com"],
-      "suffixes": ["mb5p.com", "mx195.mb5p.com"],
-      "ips": [
-        "147.182.130.78",
-        "164.90.197.162",
-        "147.182.189.184",
-        "164.90.197.105",
-        "164.90.197.79",
-        "164.90.197.143",
-        "147.182.160.18",
-        "147.182.180.139"
-      ],
-      "seen": 6,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx2-hosting.jellyfish.systems",
-      "hosts": ["mx2-hosting.jellyfish.systems"],
-      "suffixes": ["jellyfish.systems", "mx2-hosting.jellyfish.systems"],
-      "ips": ["162.255.118.29"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx2.csof.net",
-      "hosts": ["mx2.csof.net"],
-      "suffixes": ["csof.net", "mx2.csof.net"],
-      "ips": ["46.4.10.173"],
-      "seen": 3,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -1501,6 +204,7 @@
       "ips": ["172.245.213.219"],
       "seen": 3,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -1510,33 +214,7 @@
       "ips": [],
       "seen": 4,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx2.mijndomein.nl",
-      "hosts": ["mx2.mijndomein.nl"],
-      "suffixes": ["mijndomein.nl", "mx2.mijndomein.nl"],
-      "ips": ["185.233.34.28", "185.233.34.154", "185.233.34.147"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx2.simplelogin.co",
-      "hosts": ["mx2.simplelogin.co"],
-      "suffixes": ["simplelogin.co", "mx2.simplelogin.co"],
-      "ips": ["185.205.70.136", "176.119.200.136"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx3-hosting.jellyfish.systems",
-      "hosts": ["mx3-hosting.jellyfish.systems"],
-      "suffixes": ["jellyfish.systems", "mx3-hosting.jellyfish.systems"],
-      "ips": ["162.255.118.13"],
-      "seen": 4,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -1546,87 +224,7 @@
       "ips": [],
       "seen": 4,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx37.m1bp.com",
-      "hosts": ["mx37.m1bp.com"],
-      "suffixes": ["m1bp.com", "mx37.m1bp.com"],
-      "ips": [
-        "147.182.160.18",
-        "164.90.197.143",
-        "164.90.197.162",
-        "164.90.197.79",
-        "147.182.189.184",
-        "147.182.180.139",
-        "164.90.197.105",
-        "147.182.130.78"
-      ],
-      "seen": 9,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx37.mb5p.com",
-      "hosts": ["mx37.mb5p.com"],
-      "suffixes": ["mb5p.com", "mx37.mb5p.com"],
-      "ips": [
-        "147.182.130.78",
-        "164.90.197.105",
-        "164.90.197.143",
-        "147.182.180.139",
-        "147.182.189.184",
-        "164.90.197.162",
-        "164.90.197.79",
-        "147.182.160.18"
-      ],
-      "seen": 9,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx4.arrivalserver.com",
-      "hosts": ["mx4.arrivalserver.com"],
-      "suffixes": ["arrivalserver.com", "mx4.arrivalserver.com"],
-      "ips": ["5.161.181.213"],
-      "seen": 11,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx4.beavis99.com",
-      "hosts": ["mx4.beavis99.com"],
-      "suffixes": ["beavis99.com", "mx4.beavis99.com"],
-      "ips": ["195.201.18.63"],
-      "seen": 93,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx4.beavis99.net",
-      "hosts": ["mx4.beavis99.net"],
-      "suffixes": ["beavis99.net", "mx4.beavis99.net"],
-      "ips": ["188.245.74.208"],
-      "seen": 93,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx4.burnserver.com",
-      "hosts": ["mx4.burnserver.com"],
-      "suffixes": ["burnserver.com", "mx4.burnserver.com"],
-      "ips": ["167.99.227.19"],
-      "seen": 7,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx4.catchservers.net",
-      "hosts": ["mx4.catchservers.net"],
-      "suffixes": ["catchservers.net", "mx4.catchservers.net"],
-      "ips": ["165.22.201.68"],
-      "seen": 48,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -1636,15 +234,7 @@
       "ips": [],
       "seen": 4,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "mx4.mainnetmail.com",
-      "hosts": ["mx4.mainnetmail.com"],
-      "suffixes": ["mainnetmail.com", "mx4.mainnetmail.com"],
-      "ips": ["165.22.206.176"],
-      "seen": 40,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -1654,268 +244,8 @@
       "ips": [],
       "seen": 4,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
-    },
-    {
-      "id": "mxcomet.com",
-      "hosts": ["mxcomet.com"],
-      "suffixes": ["mxcomet.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "outsideserver.com",
-      "hosts": ["outsideserver.com"],
-      "suffixes": ["outsideserver.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "patternemail.com",
-      "hosts": ["patternemail.com"],
-      "suffixes": ["patternemail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "peaklima.com",
-      "hosts": ["peaklima.com"],
-      "suffixes": ["peaklima.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "plant.blueberrymail.net",
-      "hosts": ["plant.blueberrymail.net"],
-      "suffixes": ["blueberrymail.net", "plant.blueberrymail.net"],
-      "ips": ["5.161.41.189"],
-      "seen": 12,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "pokemail.net",
-      "hosts": ["pokemail.net"],
-      "suffixes": ["pokemail.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "powered.name",
-      "hosts": ["powered.name"],
-      "suffixes": ["powered.name"],
-      "ips": ["65.109.49.216"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "prd-smtp.10minutemail.com",
-      "hosts": ["prd-smtp.10minutemail.com"],
-      "suffixes": ["10minutemail.com", "prd-smtp.10minutemail.com"],
-      "ips": ["52.25.207.32"],
-      "seen": 7,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "priyohost.net",
-      "hosts": ["priyohost.net"],
-      "suffixes": ["priyohost.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "provider:asso.st",
-      "hosts": ["asso.st"],
-      "suffixes": ["asso.st"],
-      "ips": [],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "provider-cluster"
-    },
-    {
-      "id": "provider:dynv6.net",
-      "hosts": ["dynv6.net"],
-      "suffixes": ["dynv6.net"],
-      "ips": [],
-      "seen": 9,
-      "reviewed": true,
-      "provenance": "provider-cluster"
-    },
-    {
-      "id": "provider:ev6.net",
-      "hosts": ["ev6.net"],
-      "suffixes": ["ev6.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "provider-cluster"
-    },
-    {
-      "id": "provider:fr.nf",
-      "hosts": ["fr.nf"],
-      "suffixes": ["fr.nf"],
-      "ips": [],
-      "seen": 76,
-      "reviewed": true,
-      "provenance": "provider-cluster"
-    },
-    {
-      "id": "provider:infos.st",
-      "hosts": ["infos.st"],
-      "suffixes": ["infos.st"],
-      "ips": [],
-      "seen": 16,
-      "reviewed": true,
-      "provenance": "provider-cluster"
-    },
-    {
-      "id": "provider:junkemailfilter.com",
-      "hosts": ["junkemailfilter.com"],
-      "suffixes": ["junkemailfilter.com"],
-      "ips": [],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "provider-cluster"
-    },
-    {
-      "id": "provider:pp.ua",
-      "hosts": ["pp.ua"],
-      "suffixes": ["pp.ua"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "provider-cluster"
-    },
-    {
-      "id": "recoverhost.com",
-      "hosts": ["recoverhost.com"],
-      "suffixes": ["recoverhost.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "recv300.erinn.biz",
-      "hosts": ["recv300.erinn.biz"],
-      "suffixes": ["erinn.biz", "recv300.erinn.biz"],
-      "ips": ["160.251.81.146"],
-      "seen": 85,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "recv301.erinn.biz",
-      "hosts": ["recv301.erinn.biz"],
-      "suffixes": ["erinn.biz", "recv301.erinn.biz"],
-      "ips": ["133.130.102.153"],
-      "seen": 85,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "recv302.erinn.biz",
-      "hosts": ["recv302.erinn.biz"],
-      "suffixes": ["erinn.biz", "recv302.erinn.biz"],
-      "ips": ["160.251.107.128"],
-      "seen": 85,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "recv303.erinn.biz",
-      "hosts": ["recv303.erinn.biz"],
-      "suffixes": ["erinn.biz", "recv303.erinn.biz"],
-      "ips": ["160.251.83.234"],
-      "seen": 85,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "recv304.erinn.biz",
-      "hosts": ["recv304.erinn.biz"],
-      "suffixes": ["erinn.biz", "recv304.erinn.biz"],
-      "ips": ["133.130.91.161"],
-      "seen": 85,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "recv305.erinn.biz",
-      "hosts": ["recv305.erinn.biz"],
-      "suffixes": ["erinn.biz", "recv305.erinn.biz"],
-      "ips": ["133.130.91.97"],
-      "seen": 85,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "recv306.erinn.biz",
-      "hosts": ["recv306.erinn.biz"],
-      "suffixes": ["erinn.biz", "recv306.erinn.biz"],
-      "ips": ["133.130.108.233"],
-      "seen": 85,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "rejecthost.com",
-      "hosts": ["rejecthost.com"],
-      "suffixes": ["rejecthost.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "sablereels.com",
-      "hosts": ["sablereels.com"],
-      "suffixes": ["sablereels.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "sfxmailbox.com",
-      "hosts": ["sfxmailbox.com"],
-      "suffixes": ["sfxmailbox.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "sharklasers.com",
-      "hosts": ["sharklasers.com"],
-      "suffixes": ["sharklasers.com"],
-      "ips": ["178.162.170.166"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "sinderella.online",
-      "hosts": ["sinderella.online"],
-      "suffixes": ["sinderella.online"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
     },
     {
       "id": "smtp.215.im",
@@ -1924,24 +254,7 @@
       "ips": ["152.53.252.172"],
       "seen": 8,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "smtp.byom.de",
-      "hosts": ["smtp.byom.de"],
-      "suffixes": ["byom.de", "smtp.byom.de"],
-      "ips": ["157.90.89.190"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "smtp.catchmail.io",
-      "hosts": ["smtp.catchmail.io"],
-      "suffixes": ["catchmail.io", "smtp.catchmail.io"],
-      "ips": ["157.173.105.118"],
-      "seen": 7,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -1951,160 +264,8 @@
       "ips": ["188.40.237.153"],
       "seen": 14,
       "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
-    },
-    {
-      "id": "smtp.oneb.net",
-      "hosts": ["smtp.oneb.net"],
-      "suffixes": ["oneb.net", "smtp.oneb.net"],
-      "ips": ["40.160.59.197"],
-      "seen": 137,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "smtp.spam4.me",
-      "hosts": ["smtp.spam4.me"],
-      "suffixes": ["spam4.me", "smtp.spam4.me"],
-      "ips": ["178.162.170.166"],
-      "seen": 12,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "smtp.trashmail.com",
-      "hosts": ["smtp.trashmail.com"],
-      "suffixes": ["trashmail.com", "smtp.trashmail.com"],
-      "ips": ["157.90.89.149"],
-      "seen": 19,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "smtp.yopmail.com",
-      "hosts": ["smtp.yopmail.com"],
-      "suffixes": ["yopmail.com", "smtp.yopmail.com"],
-      "ips": ["87.98.164.155"],
-      "seen": 54,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "spam4.me",
-      "hosts": ["spam4.me"],
-      "suffixes": ["spam4.me"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "spamgourmet.com",
-      "hosts": ["spamgourmet.com"],
-      "suffixes": ["spamgourmet.com"],
-      "ips": ["216.75.62.102"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "srv.tempmail.de",
-      "hosts": ["srv.tempmail.de"],
-      "suffixes": ["tempmail.de", "srv.tempmail.de"],
-      "ips": ["185.194.142.63"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "srv4.arrivalserver.net",
-      "hosts": ["srv4.arrivalserver.net"],
-      "suffixes": ["arrivalserver.net", "srv4.arrivalserver.net"],
-      "ips": ["128.140.75.91"],
-      "seen": 11,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "srv4.rejecthost.com",
-      "hosts": ["srv4.rejecthost.com"],
-      "suffixes": ["rejecthost.com", "srv4.rejecthost.com"],
-      "ips": ["165.22.204.99"],
-      "seen": 53,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "srv4.unstablemail.com",
-      "hosts": ["srv4.unstablemail.com"],
-      "suffixes": ["unstablemail.com", "srv4.unstablemail.com"],
-      "ips": ["146.190.212.90"],
-      "seen": 6,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "stememail.com",
-      "hosts": ["stememail.com"],
-      "suffixes": ["stememail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "temp-mail-pro.com",
-      "hosts": ["temp-mail-pro.com"],
-      "suffixes": ["temp-mail-pro.com"],
-      "ips": ["47.88.24.103"],
-      "seen": 5,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "temp-mail.org",
-      "hosts": ["temp-mail.org"],
-      "suffixes": ["temp-mail.org"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "tempail.com",
-      "hosts": ["tempail.com"],
-      "suffixes": ["tempail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "tempinbox.com",
-      "hosts": ["tempinbox.com"],
-      "suffixes": ["tempinbox.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "tempm.com",
-      "hosts": ["tempm.com"],
-      "suffixes": ["tempm.com"],
-      "ips": ["91.196.52.205"],
-      "seen": 34,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "tempmail.com",
-      "hosts": ["tempmail.com"],
-      "suffixes": ["tempmail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
     },
     {
       "id": "tempmail.plus",
@@ -2113,33 +274,7 @@
       "ips": ["193.108.118.7"],
       "seen": 3,
       "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "tempmail.tw",
-      "hosts": ["tempmail.tw"],
-      "suffixes": ["tempmail.tw"],
-      "ips": ["13.140.134.192"],
-      "seen": 124,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "tempr.email",
-      "hosts": ["tempr.email"],
-      "suffixes": ["tempr.email"],
-      "ips": ["159.195.62.192"],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "throwaway.email",
-      "hosts": ["throwaway.email"],
-      "suffixes": ["throwaway.email"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "mx-hosts-seed"
     },
     {
@@ -2149,159 +284,7 @@
       "ips": ["144.91.107.45"],
       "seen": 268,
       "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "tja.papierkorb.me",
-      "hosts": ["tja.papierkorb.me"],
-      "suffixes": ["papierkorb.me", "tja.papierkorb.me"],
-      "ips": ["37.27.136.159"],
-      "seen": 34,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "tmpmail.net",
-      "hosts": ["tmpmail.net"],
-      "suffixes": ["tmpmail.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "tmpmail.org",
-      "hosts": ["tmpmail.org"],
-      "suffixes": ["tmpmail.org"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "trashmail.com",
-      "hosts": ["trashmail.com"],
-      "suffixes": ["trashmail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "trashmail.me",
-      "hosts": ["trashmail.me"],
-      "suffixes": ["trashmail.me"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "trashmail.net",
-      "hosts": ["trashmail.net"],
-      "suffixes": ["trashmail.net"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "unlimitmail.com",
-      "hosts": ["unlimitmail.com"],
-      "suffixes": ["unlimitmail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "unstablemail.com",
-      "hosts": ["unstablemail.com"],
-      "suffixes": ["unstablemail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "use4.bumpemail.com",
-      "hosts": ["use4.bumpemail.com"],
-      "suffixes": ["bumpemail.com", "use4.bumpemail.com"],
-      "ips": ["5.161.193.72"],
-      "seen": 30,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "usw4.bumpemail.com",
-      "hosts": ["usw4.bumpemail.com"],
-      "suffixes": ["bumpemail.com", "usw4.bumpemail.com"],
-      "ips": ["49.13.117.11"],
-      "seen": 30,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "vietxf.com",
-      "hosts": ["vietxf.com"],
-      "suffixes": ["vietxf.com"],
-      "ips": ["13.140.134.192"],
-      "seen": 158,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "void.blackhole.mx",
-      "hosts": ["void.blackhole.mx"],
-      "suffixes": ["blackhole.mx", "void.blackhole.mx"],
-      "ips": ["78.47.159.103", "95.217.0.12", "195.201.28.161"],
-      "seen": 4,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "vookmail.com",
-      "hosts": ["vookmail.com"],
-      "suffixes": ["vookmail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "w4.aerospaceemail.com",
-      "hosts": ["w4.aerospaceemail.com"],
-      "suffixes": ["aerospaceemail.com", "w4.aerospaceemail.com"],
-      "ips": ["146.190.78.66"],
-      "seen": 29,
-      "reviewed": true,
-      "provenance": "list+dns"
-    },
-    {
-      "id": "wabblywabble.com",
-      "hosts": ["wabblywabble.com"],
-      "suffixes": ["wabblywabble.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "wallywatts.com",
-      "hosts": ["wallywatts.com"],
-      "suffixes": ["wallywatts.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "wreg4.brushemail.com",
-      "hosts": ["wreg4.brushemail.com"],
-      "suffixes": ["brushemail.com", "wreg4.brushemail.com"],
-      "ips": ["134.122.50.100"],
-      "seen": 52,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "list+dns"
     },
     {
@@ -2311,15 +294,7 @@
       "ips": [],
       "seen": 3,
       "reviewed": true,
-      "provenance": "mx-hosts-seed"
-    },
-    {
-      "id": "yopmail.com",
-      "hosts": ["yopmail.com"],
-      "suffixes": ["yopmail.com"],
-      "ips": [],
-      "seen": 3,
-      "reviewed": true,
+      "exclusive": true,
       "provenance": "mx-hosts-seed"
     }
   ]

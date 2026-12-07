@@ -85,6 +85,7 @@ function reasonsFrom(evidence: Evidence[]): Reason[] {
           })
         break
       case 'tld_prior':
+      case 'lexical':
       case 'mail_auth':
       case 'rdap_age':
       case 'feed':

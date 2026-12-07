@@ -15,21 +15,16 @@
     },
     "tranco-1m-sample": {
       "size": 20106,
-      "flaggedCount": 93,
+      "flaggedCount": 70,
       "untriagedCount": 0,
       "untriaged": []
     }
   },
-  "flaggedCount": 95,
-  "falsePositiveRate": 0.0007401520817751185,
-  "justifiedCount": 95,
+  "flaggedCount": 72,
+  "falsePositiveRate": 0.0005609573672400897,
+  "justifiedCount": 72,
   "untriagedCount": 0,
   "flagged": [
-    {
-      "domain": "0rg.fr",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "0rg.fr"
-    },
     {
       "domain": "10minemail.com",
       "source": "tranco-1m-eval-flagged",
@@ -46,11 +41,6 @@
       "matched": "10minutemail.net"
     },
     {
-      "domain": "4pu.com",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "4pu.com"
-    },
-    {
       "domain": "6ip.us",
       "source": "tranco-1m-eval-flagged",
       "matched": "6ip.us"
@@ -59,16 +49,6 @@
       "domain": "anonmails.de",
       "source": "tranco-1m-eval-flagged",
       "matched": "anonmails.de"
-    },
-    {
-      "domain": "bot.nu",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "bot.nu"
-    },
-    {
-      "domain": "breakthru.com",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "breakthru.com"
     },
     {
       "domain": "byom.de",
@@ -86,19 +66,9 @@
       "matched": "chacuo.net"
     },
     {
-      "domain": "chasefreedomactivate.com",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "chasefreedomactivate.com"
-    },
-    {
       "domain": "chong-mail.net",
       "source": "tranco-1m-eval-flagged",
       "matched": "chong-mail.net"
-    },
-    {
-      "domain": "cmail.com",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "cmail.com"
     },
     {
       "domain": "cuoly.com",
@@ -124,11 +94,6 @@
       "domain": "email-fake.com",
       "source": "tranco-1m-eval-flagged",
       "matched": "email-fake.com"
-    },
-    {
-      "domain": "email.net",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "email.net"
     },
     {
       "domain": "emailax.pro",
@@ -226,29 +191,9 @@
       "matched": "highstar.shop"
     },
     {
-      "domain": "hs.vc",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "hs.vc"
-    },
-    {
-      "domain": "hulapla.de",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "hulapla.de"
-    },
-    {
       "domain": "kuku.lu",
       "source": "tranco-top100k",
       "matched": "kuku.lu"
-    },
-    {
-      "domain": "lain.ch",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "lain.ch"
-    },
-    {
-      "domain": "ldtp.com",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "ldtp.com"
     },
     {
       "domain": "linshiyouxiang.net",
@@ -301,11 +246,6 @@
       "matched": "mannawo.com"
     },
     {
-      "domain": "mijnhva.nl",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "mijnhva.nl"
-    },
-    {
       "domain": "minuteinbox.com",
       "source": "tranco-1m-eval-flagged",
       "matched": "minuteinbox.com"
@@ -331,16 +271,6 @@
       "matched": "muellmail.com"
     },
     {
-      "domain": "now.im",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "now.im"
-    },
-    {
-      "domain": "ovpn.to",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "ovpn.to"
-    },
-    {
       "domain": "pii.at",
       "source": "tranco-1m-eval-flagged",
       "matched": "pii.at"
@@ -356,21 +286,6 @@
       "matched": "powered.name"
     },
     {
-      "domain": "privacy.net",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "privacy.net"
-    },
-    {
-      "domain": "qytechs.cn",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "qytechs.cn"
-    },
-    {
-      "domain": "route64.de",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "route64.de"
-    },
-    {
       "domain": "samsclass.info",
       "source": "tranco-1m-eval-flagged",
       "matched": "samsclass.info"
@@ -381,24 +296,9 @@
       "matched": "sharklasers.com"
     },
     {
-      "domain": "shrib.com",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "shrib.com"
-    },
-    {
       "domain": "smailpro.com",
       "source": "tranco-1m-eval-flagged",
       "matched": "smailpro.com"
-    },
-    {
-      "domain": "soon.it",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "soon.it"
-    },
-    {
-      "domain": "spamarrest.com",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "spamarrest.com"
     },
     {
       "domain": "spamgourmet.com",
@@ -469,21 +369,6 @@
       "domain": "trbvm.com",
       "source": "tranco-1m-eval-flagged",
       "matched": "trbvm.com"
-    },
-    {
-      "domain": "undo.it",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "undo.it"
-    },
-    {
-      "domain": "unids.com",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "unids.com"
-    },
-    {
-      "domain": "vusra.com",
-      "source": "tranco-1m-eval-flagged",
-      "matched": "vusra.com"
     },
     {
       "domain": "xxi2.com",

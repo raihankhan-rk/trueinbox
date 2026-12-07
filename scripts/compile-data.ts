@@ -21,6 +21,7 @@ const required = [
   'typo-domains.json',
   'infra.json',
   'shared-mx.json',
+  'relay-mx.json',
 ] as const
 
 for (const file of required) {

@@ -52,11 +52,37 @@ describe('behavior (public API)', () => {
   })
 
   it('heuristics alone can yield suspicious but not disposable', async () => {
-    // cheap TLD alone → ok (single weak)
     const one = await check('x@random-thing.xyz', { heuristics: true })
     expect(one.verdict).not.toBe('disposable')
 
-    // force two weak via custom: covered in combiner tests
+    const two = await check('x@a1b2c3d4e5f67890abcd.xyz', { heuristics: true })
+    expect(two.verdict).toBe('suspicious')
+  })
+
+  it('SimpleLogin custom-domain MX classifies as relay', async () => {
+    const r = await check('x@navy.com', {
+      mx: true,
+      mxResolver: async () => ['mx1.simplelogin.co'],
+    })
+    expect(r.verdict).toBe('relay')
+    expect(r.confidence).toBe('certain')
+  })
+
+  it('loopback / reserved MX IPs never fingerprint-match', async () => {
+    const r = await check('x@voila.fr', {
+      mx: true,
+      network: {
+        dns: {
+          async mx() {
+            return { status: 'ok' as const, hosts: ['mail.voila.fr'] }
+          },
+          async a() {
+            return { status: 'ok' as const, ips: ['127.0.0.1', '10.0.0.5'] }
+          },
+        },
+      },
+    })
+    expect(r.verdict).toBe('ok')
   })
 
   it('node entry wires DNS by default', async () => {

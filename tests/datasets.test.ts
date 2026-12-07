@@ -40,9 +40,12 @@ describe('matching helpers', () => {
     expect(matchDisposable('a.b.mailinator.com', c)).toBe('mailinator.com')
   })
 
-  it('does not parent-match non-wildcard disposable entries', () => {
-    // Even if a parent were listed, non-wildcard parents must not match children
-    // via matchDisposable unless listed in wildcard-disposable.json.
+  it('parent-matches listed disposable parents (0.1.0 behaviour)', () => {
+    const c = domainCandidates('abc.dropmail.me', 'dropmail.me')
+    expect(matchDisposable('abc.dropmail.me', c)).toBe('dropmail.me')
+  })
+
+  it('does not parent-match force-removed / non-listed parents', () => {
     const c = domainCandidates('basil.nowhere.org', 'nowhere.org')
     expect(matchDisposable('basil.nowhere.org', c)).toBeNull()
     expect(matchDomainSet(c, disposableDomains)).toBeNull()

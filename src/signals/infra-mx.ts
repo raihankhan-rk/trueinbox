@@ -16,8 +16,12 @@ async function resolveMx(ctx: SignalContext): Promise<DnsMxResult> {
     return cached as DnsMxResult
   }
   const pending = ctx.dns.mx(ctx.domain, ctx.signal).then((result) => {
-    const ttlMs = Math.min(300_000, Math.max(5_000, (result.ttl ?? 60) * 1000))
-    void ctx.cache.set(cacheKey, result, ttlMs)
+    // Positive + negative caching (errors / nodata / nxdomain).
+    const baseTtl =
+      result.status === 'ok'
+        ? Math.min(300_000, Math.max(5_000, (result.ttl ?? 60) * 1000))
+        : 30_000
+    void ctx.cache.set(cacheKey, result, baseTtl)
     return result
   })
   ctx.memo.set(MEMO_KEY, pending)
@@ -28,6 +32,9 @@ export const infraMxSignal: Signal = {
   id: 'infra_mx',
   tier: 'network',
   async run(ctx): Promise<Evidence[]> {
+    // Skip if relay MX already decided.
+    if (ctx.prior.some((e) => e.leaning === 'relay' && e.strength === 'decisive')) return []
+
     const mx = await resolveMx(ctx)
     if (mx.status === 'nxdomain') {
       return [{ signal: 'dns_status', leaning: 'neutral', strength: 'weak', status: 'nxdomain' }]
@@ -47,12 +54,12 @@ export const infraMxSignal: Signal = {
       ]
     }
 
-    // Filter shared / forwarding / parking providers before fingerprint match.
     const hosts = mx.hosts.filter((h) => !isSharedMx(h))
     if (!hosts.length) {
       return [{ signal: 'dns_status', leaning: 'neutral', strength: 'weak', status: 'ok' }]
     }
 
+    // Curated mx-hosts seed = exclusive/strong by policy (after shared-mx filter).
     const legacy = matchLegacyMxHost(hosts)
     if (legacy) {
       return [
@@ -64,6 +71,7 @@ export const infraMxSignal: Signal = {
           matched: legacy.matched,
           cluster: legacy.matched,
           seen: 999,
+          exclusive: true,
         },
       ]
     }
@@ -74,19 +82,19 @@ export const infraMxSignal: Signal = {
         {
           signal: 'infra_mx',
           leaning: 'disposable',
-          strength: 'strong',
+          strength: clustered.exclusive ? 'strong' : 'moderate',
           mxHost: clustered.mxHost,
           matched: clustered.matched,
           cluster: clustered.cluster,
           seen: clustered.seen,
+          exclusive: clustered.exclusive,
         },
       ]
     }
 
-    // MX resolved, no fingerprint hit — record neutral ok for combiner (likely).
     return [{ signal: 'dns_status', leaning: 'neutral', strength: 'weak', status: 'ok' }]
   },
 }
 
-/** Exported for infra_ip to reuse the same MX answer. */
+/** Exported for infra_ip / relay_mx to reuse the same MX answer. */
 export { resolveMx, MEMO_KEY as MX_MEMO_KEY }

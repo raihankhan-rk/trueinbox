@@ -48,12 +48,14 @@ export function createDohDnsClient(options: DohClientOptions = {}): DnsClient {
     async mx(domain: string, signal?: AbortSignal): Promise<DnsMxResult> {
       try {
         const data = await dohQuery(endpoint, domain, TYPE_MX, fetchImpl, signal)
+        // RFC 1035 RCODEs: 0 NOERROR, 3 NXDOMAIN; 2 SERVFAIL and others → error (fail-open).
         if (data.Status === 3) return { status: 'nxdomain', hosts: [] }
+        if (data.Status !== undefined && data.Status !== 0) {
+          return { status: 'error', hosts: [], detail: `RCODE_${data.Status}` }
+        }
         const answers = (data.Answer ?? []).filter((a) => a.type === TYPE_MX && a.data)
         if (!answers.length) {
-          return data.Status === 0
-            ? { status: 'nodata', hosts: [] }
-            : { status: 'nodata', hosts: [] }
+          return { status: 'nodata', hosts: [] }
         }
         // DoH MX data is "priority exchange"
         const parsed = answers
@@ -79,6 +81,9 @@ export function createDohDnsClient(options: DohClientOptions = {}): DnsClient {
       try {
         const data = await dohQuery(endpoint, host, TYPE_A, fetchImpl, signal)
         if (data.Status === 3) return { status: 'nxdomain', ips: [] }
+        if (data.Status !== undefined && data.Status !== 0) {
+          return { status: 'error', ips: [], detail: `RCODE_${data.Status}` }
+        }
         const ips = (data.Answer ?? [])
           .filter((a) => a.type === TYPE_A && a.data)
           .map((a) => String(a.data))

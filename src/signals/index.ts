@@ -2,6 +2,7 @@ import { allowlistSignal } from './allowlist.js'
 import { relaySignal } from './relay.js'
 import { typoSignal } from './typo.js'
 import { staticDomainSignal } from './static-domain.js'
+import { relayMxSignal } from './relay-mx.js'
 import { infraMxSignal } from './infra-mx.js'
 import { infraIpSignal } from './infra-ip.js'
 import { heuristicSignals } from './heuristics.js'
@@ -14,7 +15,7 @@ export const defaultOfflineSignals: Signal[] = [
   staticDomainSignal,
 ]
 
-export const defaultNetworkSignals: Signal[] = [infraMxSignal, infraIpSignal]
+export const defaultNetworkSignals: Signal[] = [relayMxSignal, infraMxSignal, infraIpSignal]
 
 export { heuristicSignals }
 
@@ -23,6 +24,7 @@ export {
   relaySignal,
   typoSignal,
   staticDomainSignal,
+  relayMxSignal,
   infraMxSignal,
   infraIpSignal,
 }

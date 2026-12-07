@@ -30,7 +30,6 @@ export const tldPriorSignal: Signal = {
   run(ctx): Evidence[] {
     const labels = ctx.registrable.split('.')
     const tld = labels[labels.length - 1] ?? ''
-    // multi-part cheap like biz.id
     const last2 = labels.slice(-2).join('.')
     if (CHEAP_TLDS.has(tld) || last2 === 'biz.id') {
       return [
@@ -46,4 +45,30 @@ export const tldPriorSignal: Signal = {
   },
 }
 
-export const heuristicSignals: Signal[] = [tldPriorSignal]
+/**
+ * Lexical entropy prior on the leftmost label — weak only.
+ * Together with `tld_prior` this makes `suspicious` reachable under heuristics.
+ */
+export const lexicalPriorSignal: Signal = {
+  id: 'lexical',
+  tier: 'offline',
+  run(ctx): Evidence[] {
+    const left = (ctx.domain.split('.')[0] ?? '').toLowerCase()
+    if (left.length < 10) return []
+    // High consonant/digit ratio or long hex-like token.
+    const hexLike = /^[a-f0-9]{12,}$/.test(left)
+    const digitRatio = [...left].filter((c) => c >= '0' && c <= '9').length / left.length
+    const looksRandom = hexLike || (left.length >= 14 && digitRatio >= 0.35)
+    if (!looksRandom) return []
+    return [
+      {
+        signal: 'lexical',
+        leaning: 'disposable',
+        strength: 'weak',
+        detail: 'random_label',
+      },
+    ]
+  },
+}
+
+export const heuristicSignals: Signal[] = [tldPriorSignal, lexicalPriorSignal]

@@ -11,7 +11,8 @@ export default defineConfig([
     sourcemap: false,
     clean: true,
     treeshake: true,
-    splitting: false,
+    // Share bundled data JSON across index + doh entrypoints (smaller npm pack).
+    splitting: true,
     target: 'es2022',
     platform: 'neutral',
     outDir: 'dist',
@@ -25,7 +26,7 @@ export default defineConfig([
     sourcemap: false,
     clean: false,
     treeshake: true,
-    splitting: false,
+    splitting: true,
     target: 'es2022',
     platform: 'node',
     outDir: 'dist',

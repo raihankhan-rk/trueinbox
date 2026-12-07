@@ -162,4 +162,5 @@ harvester/out/
 # Local DNS build cache (not a CI fixture)
 eval/corpora/dns-snapshots/infra-build-cache.json
 eval/corpora/dns-snapshots/fp-dns-report.json
+eval/corpora/dns-snapshots/fpmx-regression-report.json
 

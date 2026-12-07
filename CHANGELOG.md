@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.3.1 — 2026-12-07
+
+Fixes from an independent 0.3.0 benchmark (MX false positives, subdomain regression, unreachable `suspicious`, latency, pack size).
+
+### Detection
+
+- **Stricter MX fingerprint**: clusters must be exclusive vs a pinned legit MX snapshot; shared hosting / spam gateways / registrar mail excluded via expanded `shared-mx.json`. Non-exclusive host matches are moderate (and omitted from shipped `infra.json`).
+- **Reserved IPs rejected** structurally (loopback / private / link-local / CGNAT / multicast) in builder + runtime — fixes `127.0.0.1` fingerprint hits.
+- **Parent-domain matching restored** against the static disposable list (0.1.0 behaviour), with allowlist still winning and shared-infrastructure parents never matching.
+- **Relay MX infrastructure**: SimpleLogin / addy.io custom domains classify as `relay` (`data/relay-mx.json`), not disposable.
+- **`suspicious` reachable**: second weak heuristic (`lexical`) + existing `tld_prior`; rulebook test included.
+- Static FP removals: `gaggle.net`, `vfemail.net`, `c2.hu`, `xmail.com`, plus ambiguous Tranco entries (`privacy.net`, `email.net`, `mijnhva.nl`, …). `33mail.com` moved to **relay**.
+
+### Performance / pack
+
+- Parallel MX-host A lookups; process-wide DNS cache with positive + negative TTL (default, no caller wiring).
+- DoH maps SERVFAIL to `error` (fail-open), not `nodata`.
+- Compact `infra.json`; npm `files` trimmed to runtime data only; tsup code-splitting for shared chunks.
+
+### CI
+
+- New out-of-sample MX FP regression gate (`pnpm eval:fp-mx`, 716 Tranco benchmark FPs).
+- Subdomain parent-walk recall fixture (≥95% of sampled 0.1.0 hits).
+
 ## 0.3.0 — 2026-12-06
 
 Modular, signal-based detector (pluggable evidence + deterministic combiner) so newly minted burner domains can be caught via MX-host / MX-IP fingerprints without relying only on fixed lists.

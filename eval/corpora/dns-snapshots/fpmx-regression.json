@@ -1,0 +1,4191 @@
+{
+  "version": 1,
+  "pinnedAt": "2026-12-07",
+  "description": "Out-of-sample MX FP regression from independent 0.3.0 benchmark (Tranco 200k flags + real corpora). Domains must not be disposable via MX fingerprint.",
+  "tranco": [
+    {
+      "domain": "namecheap.com",
+      "mxHosts": ["jellyfish.systems"],
+      "matchedHint": "jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "goooooooooooooooooooooooooooooooooooooooooooooooooooooooooogle.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "trouble-free.net",
+      "mxHosts": ["mx.trouble-free.net"],
+      "matchedHint": "mx.trouble-free.net",
+      "ips": []
+    },
+    {
+      "domain": "taz.bz",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "boosty.to",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "digmawifi.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "milfat.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "freedot.info",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "oneidrive.org",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "dayonvid.fit",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "vidayu.space",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "bittor.pw", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "spaceship.net",
+      "mxHosts": ["jellyfish.systems"],
+      "matchedHint": "jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "corpscorp.online",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "junkemailfilter.com",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "nwsvr1.com",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "mijndomein.nl",
+      "mxHosts": ["mx1.mijndomein.nl"],
+      "matchedHint": "mx1.mijndomein.nl",
+      "ips": []
+    },
+    {
+      "domain": "eugdpr.org",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "csof.net", "mxHosts": ["mx1.csof.net"], "matchedHint": "mx1.csof.net", "ips": [] },
+    {
+      "domain": "spotim.market",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "mapalrosa.ru",
+      "mxHosts": ["void.blackhole.mx"],
+      "matchedHint": "void.blackhole.mx",
+      "ips": []
+    },
+    { "domain": "krebson.ru", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "nadbro.net",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "webxjobs.org",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "japaneseasmr.com",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "tioeroge.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "glotorrents.pw",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    { "domain": "xbcs.net", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "marketingcloudapps.com",
+      "mxHosts": [],
+      "matchedHint": "127.0.0.1",
+      "ips": ["127.0.0.1"]
+    },
+    {
+      "domain": "donationalerts.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "vanitycore.co",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "free-tracker.ga",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    { "domain": "dump.cl", "mxHosts": [], "matchedHint": "46.4.12.146", "ips": ["46.4.12.146"] },
+    {
+      "domain": "richardsw.club",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "leet-tracker.moe",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "ololosh.space",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "opentor.org",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "trackerlist.xyz",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "moxing.party",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    { "domain": "kebhana.mx", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "ipv6tracker.org",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    { "domain": "bbtnet.com", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "disqometer.com",
+      "mxHosts": ["mail1.smtp99.com"],
+      "matchedHint": "mail1.smtp99.com",
+      "ips": []
+    },
+    { "domain": "x-fins.com", "mxHosts": [], "matchedHint": "46.4.12.146", "ips": ["46.4.12.146"] },
+    {
+      "domain": "globaldomainserver.net",
+      "mxHosts": [],
+      "matchedHint": "127.0.0.1",
+      "ips": ["127.0.0.1"]
+    },
+    {
+      "domain": "nibba.trade",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "a2verify.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    { "domain": "navidns.net", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    { "domain": "voila.fr", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "ihre-kunden-zuliebe.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "arenabg.ch",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "ratuvidy.fit",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "clusterdns.net", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "torrentclub.tech",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    { "domain": "shubt.net", "mxHosts": [], "matchedHint": "46.4.12.146", "ips": ["46.4.12.146"] },
+    {
+      "domain": "antibact.sbs",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "theintrodb.org",
+      "mxHosts": [],
+      "matchedHint": "185.205.70.136",
+      "ips": ["185.205.70.136"]
+    },
+    {
+      "domain": "megalink.com",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "openverse.org",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "baozhuangjixie.org",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "torrentsnipe.info",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "spark-rostov.ru",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "tracker810.xyz",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "spaceref.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "fr.st",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "xiaoduola.xyz",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "adv074.in",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    { "domain": "tracker.bz", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "bt-hash.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "sendmetr.com",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "adv094.in",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "adv084.in",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "hkg-fansub.info",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "0123456789nonexistent.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "casino-mit-gewinnchance.de",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "f5.si",
+      "mxHosts": ["recv303.erinn.biz"],
+      "matchedHint": "recv303.erinn.biz",
+      "ips": []
+    },
+    { "domain": "ozsn.net", "mxHosts": [], "matchedHint": "46.4.12.146", "ips": ["46.4.12.146"] },
+    {
+      "domain": "gahwilertaxservice.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "startwork.cv",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    { "domain": "lintk.me", "mxHosts": [], "matchedHint": "46.4.12.146", "ips": ["46.4.12.146"] },
+    {
+      "domain": "poletracker.org",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "dmcomic.org",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "genesis-sp.org",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    { "domain": "jia.com", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "homilistana.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "100webspace.net",
+      "mxHosts": [],
+      "matchedHint": "127.0.0.1",
+      "ips": ["127.0.0.1"]
+    },
+    {
+      "domain": "hificode.in",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "vtrcdn.com",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "treasure-maps.com",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    { "domain": "fr.nf", "mxHosts": ["fr.nf"], "matchedHint": "fr.nf", "ips": [] },
+    {
+      "domain": "ivermactin.sbs",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "videyou.space",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "vidley.space",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "navy.com",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "kexart.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "novasports.gr",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "vidoyu.space",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "city9x.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "megaknihy.sk",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "viewboot.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "money-review.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "audiogames.net",
+      "mxHosts": ["mijndomein.nl"],
+      "matchedHint": "mijndomein.nl",
+      "ips": []
+    },
+    {
+      "domain": "murdoku.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "buny.uk", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "komiku.asia",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "nonexsistmysite.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "pubt.net",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "guidemefast.com",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "unhchr.ch",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "fawkesgames.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "anteel.xyz",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "po.st",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "exacttargetapis.com",
+      "mxHosts": [],
+      "matchedHint": "127.0.0.1",
+      "ips": ["127.0.0.1"]
+    },
+    {
+      "domain": "xh1b.org",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "pltraffic7.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "heihachi.pw",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    { "domain": "comozero.it", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "viatorinc.com",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "yogicentral.science",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "codedew.com",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "free-press-release.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "iomegacloud.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "frmdom.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "erinn.biz",
+      "mxHosts": ["recv300.erinn.biz"],
+      "matchedHint": "recv300.erinn.biz",
+      "ips": []
+    },
+    { "domain": "comtrance.de", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "leakdad.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "fztvseries.ng",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "toptransitalia.it",
+      "mxHosts": [],
+      "matchedHint": "127.0.0.1",
+      "ips": ["127.0.0.1"]
+    },
+    {
+      "domain": "apyarallcar.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "audionic.co",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "bdxvideohd.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "javrumah.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "seeders-paradise.org",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    { "domain": "zap-srv.com", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "oobsaurt.net",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "avdesu.cc",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "yxgz.club", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "bettinia.org",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "omtogeljoss.guru",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "always-luckyboy.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "aiabt365asli.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "adescargar.net",
+      "mxHosts": [],
+      "matchedHint": "162.255.118.13",
+      "ips": ["162.255.118.13"]
+    },
+    {
+      "domain": "alibabaslots.org",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "allsyonostore.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "alqurans.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "blvietsub.vip",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "clubsitofrao.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "galidisawerking.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "hausajam.com.ng",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "hujantoto-amp.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lyricstape.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "nagalandlotterysambad.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "officialmegabaja.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "pidey.site",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "prabhat-sattamatka.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "quax.cam",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sendsvideo.fit",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sex-egypt.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "ulysses-barat.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "kampungbokep.site",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "aimedads.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "red-cdn.com", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    { "domain": "xxxxbt.cc", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "iamhansen.xyz",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "geosapp.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "em6b6vip.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "bokepmov.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "123doujin.com",
+      "mxHosts": [],
+      "matchedHint": "162.255.118.13",
+      "ips": ["162.255.118.13"]
+    },
+    {
+      "domain": "bscholarly.com",
+      "mxHosts": [],
+      "matchedHint": "162.255.118.13",
+      "ips": ["162.255.118.13"]
+    },
+    {
+      "domain": "masalaseen.com.im",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "malayalamsexvideo.dev",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "xnxvnn.biz", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "flax-se.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "sci-hub.cc",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "ravinads.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "spn977.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "psivora.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "yttalk.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "oldbaseball.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "a2zseoarticlesppcpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "365win.pk",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sshpro.net",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "mtmis.com.pk",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "hnjgj.cn", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "winsupport-ic.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "novamov.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    { "domain": "gsp-fin.ru", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "teenpattigold.net.pk",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "pltraffic13.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "99jitu-dot2.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon61troubles.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "periactin7s.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "wilogic.com",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "signinsupport.net",
+      "mxHosts": [],
+      "matchedHint": "162.255.118.13",
+      "ips": ["162.255.118.13"]
+    },
+    {
+      "domain": "rofl.to",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "bugs3.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "ex-et-com.fr",
+      "mxHosts": ["mx.generic-isp.com"],
+      "matchedHint": "mx.generic-isp.com",
+      "ips": []
+    },
+    {
+      "domain": "tupaiwinbiru.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "allinonestore.pk",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "layarponsel.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "turk-five.lat",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "aztecparadisecasino.net",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "mastirani.watch",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "zlutagapppromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "megagoldz.nl",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "wilbderreis.ru",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "checkeremail.com",
+      "mxHosts": ["add5000.com"],
+      "matchedHint": "add5000.com",
+      "ips": []
+    },
+    {
+      "domain": "omtogelpride.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "arktk.xyz",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    { "domain": "cbzsecure.com", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "opsforgood.fr",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "ocbcwhsb.com",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "vid65.org.im",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "truthinaging.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sabnsaffiliatepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lord217lm.lol",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "rankuvoxtry.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "blowjobface.com",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "cashmounty.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "cablepitch.com",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "aagmaal.futbol",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "predefined.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    { "domain": "diskontsp.ru", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "palarch.nl",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "uncutdesiporn.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "qezta.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "media-convert.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "keymetric.net",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "punt.nl",
+      "mxHosts": ["mx1.mijndomein.nl"],
+      "matchedHint": "mx1.mijndomein.nl",
+      "ips": []
+    },
+    {
+      "domain": "globalproseodigitalmarketingpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rtpracik198.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "naqshiofficial.com",
+      "mxHosts": [],
+      "matchedHint": "162.255.118.13",
+      "ips": ["162.255.118.13"]
+    },
+    {
+      "domain": "fsiblog5.team",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "3s4ynhe5.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "a2zseoarticlessalespromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "hafemall.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "kumahatogel-amp1.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "braman.biz",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "sabnsemailpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "mo.biz",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "triviaroyale.online",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "cloudsond.me",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "islamicresearchcenter.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "seonovo.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon33pains.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "dollnstein.com", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "newpinnacleventures.com",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "federalproductions.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "newsgate.biz",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    { "domain": "dr6.biz", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "migraconnect.us",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "olimpef97.site",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "hipolink.net",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "xxxmms.net.im",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "fynsystems.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "ampamantoto.xyz",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "zomatteventpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "mr-chu.online", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "kinotik12.xyz",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "dcg.ru",
+      "mxHosts": ["void.blackhole.mx"],
+      "matchedHint": "void.blackhole.mx",
+      "ips": []
+    },
+    {
+      "domain": "yelliie-commercepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "simplecloud.club",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    { "domain": "iuzpxe.biz", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "thehollywoodreporter-thailand.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "yelliiproductpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "clicktohighstartuppromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lord61bd.help",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "moon7bests.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "knowledgedigest.site",
+      "mxHosts": [],
+      "matchedHint": "127.0.0.1",
+      "ips": ["127.0.0.1"]
+    },
+    {
+      "domain": "rankyourwebsite.site",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "desibp.guru",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rajacolok-02.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "ecodxn.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "moon61authorss.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "pbb4dsaturaja.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon7heads.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lord37lt.lat",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "pwemas-amp.site",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "runex.one",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "mporedmantap.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "xhsurf.life",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "moon7behinds.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "dzwqoc182ab3e3dc.net",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "boomerangapp.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "browka.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "tnij.org",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "bpww.org",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "moon61expects.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "wearesaners.org",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "99jitu-dot3.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "telugusexvideos.cam",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "petalavenueph.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "mantawapppromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "dramanitam.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "hotfrilocalbusinesspromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rocklogin.site",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "liraspin-casino-es.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "localgovguide.us",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "220w.casino",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "zalithlauncher2.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "zanaflex365.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "zinmanga.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "ebokka.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "zetcasino-fr.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "observatoriourbano.cl",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "moon61overs.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "qdwx.cc",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "gifsoup.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "travelersqa.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "hongkongpools.uno",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "aligowstartuppromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "infolink-communications.net",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "elliteapostas.org",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "genral-tv.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sagarinfosec.site",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "goplay.co.id",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rankpeak.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lordserialss2.pro",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "ageverify.us",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "nexioeadvertisementpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "desmoinesartcenter.org",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "mydesixxx3.rest",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon7newss.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "cikivjto.biz",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "usa61ones.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon61placess.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "cannabiscareaustralia.com",
+      "mxHosts": [],
+      "matchedHint": "127.0.0.1",
+      "ips": ["127.0.0.1"]
+    },
+    {
+      "domain": "fjithr.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "spectraldemo.ru",
+      "mxHosts": [],
+      "matchedHint": "127.0.0.1",
+      "ips": ["127.0.0.1"]
+    },
+    {
+      "domain": "scottpilgrimthemovie.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "luckytreasure-casino-fr.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "moon61experts.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "easycarparts.nl",
+      "mxHosts": ["mx2.mijndomein.nl"],
+      "matchedHint": "mx2.mijndomein.nl",
+      "ips": []
+    },
+    {
+      "domain": "blackhole.mx",
+      "mxHosts": ["void.blackhole.mx"],
+      "matchedHint": "void.blackhole.mx",
+      "ips": []
+    },
+    {
+      "domain": "readtoto.org",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "933883a2.buzz",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "videocode.store",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "dbacloudsupport.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "et-interac-ca-telus-refund-ca72g72h.xyz",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "lordfilm.ink",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "fsiblog5.watch",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rainbowservers.net",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "clusteredweb.com",
+      "mxHosts": [],
+      "matchedHint": "127.0.0.1",
+      "ips": ["127.0.0.1"]
+    },
+    {
+      "domain": "a2zseoarticlesproductpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "amphoki311daftar.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "keyword-suggest-tool.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "desi49.org.im",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "tojuan.com",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "1mobile.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "hanman.info",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "pltraffic33.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "simba-games-se.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "eufxebus.biz",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "yms5.cc",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "rankbacklink.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "proseolinksdirectorybusinesspromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "virdsam.pro",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sabnsstartuppromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "apsozblogpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "supersuit.site",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    { "domain": "futur-ddns.de", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    { "domain": "gold-cdn.com", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "alphanadex.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "fdutyseopromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "electrolux.co.id",
+      "mxHosts": [],
+      "matchedHint": "127.0.0.1",
+      "ips": ["127.0.0.1"]
+    },
+    {
+      "domain": "getgas.world",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "wfwf307.com",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "elcasillo.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "vqtxe.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "elavil365y.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "winspiritslots.net",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    { "domain": "zrlssa.biz", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "cinetv.app",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "ayakids.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "a2zseoarticleslocalbusinesspromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "fdutybrandpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "ex466.com",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "jdjj.cc",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "fget-career.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "sfpb.fr",
+      "mxHosts": ["mx.generic-isp.com"],
+      "matchedHint": "mx.generic-isp.com",
+      "ips": []
+    },
+    {
+      "domain": "behangloods.nl",
+      "mxHosts": ["mx1.mijndomein.nl"],
+      "matchedHint": "mx1.mijndomein.nl",
+      "ips": []
+    },
+    {
+      "domain": "hotfriservicepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "desihub.today",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "blazemail.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    { "domain": "tumune.com", "mxHosts": [], "matchedHint": "46.4.12.146", "ips": ["46.4.12.146"] },
+    {
+      "domain": "boriel.com",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "jxqta.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "bullx.io",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rapidlibrary.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "bithq.org",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "backlinkrankseo.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sevmin.global",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "humanityrelief.help",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "habbotemplarios.com",
+      "mxHosts": [],
+      "matchedHint": "162.255.118.13",
+      "ips": ["162.255.118.13"]
+    },
+    {
+      "domain": "a2zseoarticlesleadgenerationpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "proseoarticlesleadgenerationpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "honeypot.is",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "attached.cc",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "mastibaba.info",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "pravoslavna-srbija.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "myownemailbox.com",
+      "mxHosts": ["mx.generic-isp.com"],
+      "matchedHint": "mx.generic-isp.com",
+      "ips": []
+    },
+    {
+      "domain": "moon7hes.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "cauvip247.net",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "pencariangka.bar",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "bskyview.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "moon33mouths.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "proseoarticlese-commercepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "amplinknaga.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rankdominant.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "ha9y6ttamdwxyhfuh1dlp3e8r64cf6kgvq4hiej2bt0fvj3dz7vh4ch2djiuxwd.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "jade-crack.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    { "domain": "kichiginosp.ru", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "atual2025.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "mzvri.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "aiwqx.com",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "hagujcj.biz",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "ylutagstartuppromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "tutosbajalos.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "gcedd.biz", "mxHosts": [], "matchedHint": "46.4.12.146", "ips": ["46.4.12.146"] },
+    {
+      "domain": "mtlnovels.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "liveball.st",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "sssnf.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "slkjfdf.net",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "dyndns-st20.de", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "moon7modelss.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "line6389m6n9o.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "moon33movies.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "proseoarticlesemailpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon7bes.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "itfmip.de", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "csp-reporting-service.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "fdutyleadgenerationpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rakmanadz.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "bargainbreezehub.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon61somebodys.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "mekantv.xyz",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "nexioeyoutubepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "mytempdir.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    { "domain": "a6ed.com", "mxHosts": ["mx2.csof.net"], "matchedHint": "mx2.csof.net", "ips": [] },
+    {
+      "domain": "icon8.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "51zgszw.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "convert-dates.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "agoodstate.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "linkbuildseo.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "allslots777.net",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rugsdirect4u.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    { "domain": "ds0.biz", "mxHosts": [], "matchedHint": "46.4.12.146", "ips": ["46.4.12.146"] },
+    {
+      "domain": "gotext.ai",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "udlg.nl", "mxHosts": [], "matchedHint": "46.4.12.146", "ips": ["46.4.12.146"] },
+    {
+      "domain": "usa61institutions.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "whatthef.nl",
+      "mxHosts": ["mx1.mijndomein.nl"],
+      "matchedHint": "mx1.mijndomein.nl",
+      "ips": []
+    },
+    {
+      "domain": "nexioeproductpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "whmcs.vip",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "sabnsapppromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "nyxtap.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "modqi.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rai88malaysia.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "seferpanim.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "earnloop.online",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "spinreal.site",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "ngamenjitu.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "linkodirectorystartuppromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "linkodirectorye-commercepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "simchecker.pk",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon7lates.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "wakukimbiza.online",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "desibp2.baby",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "jpgtoexcel.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "opendatausa.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "bnt.com",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "foolz.us",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "webtechologic.com",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "bzctoons.net",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "jiajinjinshu.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "cili001.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "pasadaglobal.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "putritogel.xyz",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    { "domain": "love-bar.ru", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "sabnswebsitepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "francerent.com",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "nivochain.site",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "catadorcolombia.com",
+      "mxHosts": [],
+      "matchedHint": "162.255.118.13",
+      "ips": ["162.255.118.13"]
+    },
+    {
+      "domain": "aceymng.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "tacab.net",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "modvovo.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "hubmasa.world",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "reloadbench.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "giftedsoulsent.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "somoylivebd.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "ptrim.biz", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "dinnermequickly.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "zebetcasino-fr.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "unibytes.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "chouchou.club",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "linknagitatogel.quest",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "apsozsocialmediapromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "garuda404super.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sndvoices.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "sabnsinfluencerpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sensiura.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "celecoxibinfo.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "mydesi.city",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "groot-waterland.nl",
+      "mxHosts": ["mx1.mijndomein.nl"],
+      "matchedHint": "mx1.mijndomein.nl",
+      "ips": []
+    },
+    {
+      "domain": "ice36-es.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "tcl.net.in",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "ziwenxs.cc",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "voetbalinhaarlem.nl",
+      "mxHosts": ["mx1.mijndomein.nl"],
+      "matchedHint": "mx1.mijndomein.nl",
+      "ips": []
+    },
+    { "domain": "xyrgy.biz", "mxHosts": [], "matchedHint": "46.4.12.146", "ips": ["46.4.12.146"] },
+    {
+      "domain": "courtslistings.co.uk",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rtptar10.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "gaspolaman.site",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "gsfar.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "ao-ashi-manga.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon33ages.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lord27oq.cfd",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "tudeporte.lat",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "imgswipe.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "virosat.ru",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "seoexpertshub.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "pojokan28.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "uncyclomedia.co",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    { "domain": "adspirit.info", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "gudanglagu456.cc",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "predictionwap.world",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "abovoductions.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "bwbt365amp.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "clicktohighcontentpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "olimp6301.site",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "sihokicom.online",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lord-serial2.pro",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "malayalamsexvideo.media",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rupee4click.com",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "moon61nones.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "revolutiontt.me",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "clicktohighwebsitepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "crywolf.cc",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "valetira.land",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "remodernrenovations.org",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "leafapp.co",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "510sc.com",
+      "mxHosts": ["powered.name"],
+      "matchedHint": "powered.name",
+      "ips": []
+    },
+    {
+      "domain": "bankonbetcasino-fr.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "nv-casino-se.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "banglaxvideohd.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sabnsonlinecoursepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "fortressnetworx.com",
+      "mxHosts": ["mailgw.ns36.com"],
+      "matchedHint": "mailgw.ns36.com",
+      "ips": []
+    },
+    {
+      "domain": "news-nasiko.cc",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "texaspoker.space",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "globalproseolocalbusinesspromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "tabtab-staging.com",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    { "domain": "scigames.com", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "natechu.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "betgurushome.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "ylutagwebsitepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "desihub.rest",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "pxleo5fbca7141b5.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "cryptonotepool.org.uk",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "xandelissane20.top",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "1cbit.dev",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "fsiblogx.guru",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "udxsva.com", "mxHosts": ["m1bp.com"], "matchedHint": "m1bp.com", "ips": [] },
+    {
+      "domain": "moon61mays.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "web3-authframe.top",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "yelliiadvertisementpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "jumaya.me",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "emaar.ru",
+      "mxHosts": ["void.blackhole.mx"],
+      "matchedHint": "void.blackhole.mx",
+      "ips": []
+    },
+    {
+      "domain": "1techno.org",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "appclick.co",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "fraasarva.co.uk",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "7npop.com",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "grandhavensummerbreeze.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "telugusex.live",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "blucd.org", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "falconbroadband.net.pk",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "degelijkedeuren.nl",
+      "mxHosts": ["mx1.mijndomein.nl"],
+      "matchedHint": "mx1.mijndomein.nl",
+      "ips": []
+    },
+    {
+      "domain": "unblckd.ist",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "bingosoldeoro.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "nijiurachan.net",
+      "mxHosts": ["mx1.simplelogin.co"],
+      "matchedHint": "mx1.simplelogin.co",
+      "ips": []
+    },
+    {
+      "domain": "sarahsoriano.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    { "domain": "lorzl.gq", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "jackbit-fr.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "phimvid.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "transferwireworld.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "mtd4u.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "viley.co",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon7fields.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rdtlabs.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "linkodirectorycontentpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon33personals.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "bighosting.ca",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "dmdiao.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "hcybox.net",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    { "domain": "zqzx.xyz", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "ampbaharbet.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lord59by.help",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "alphastand.win",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "ultrashare.net",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "banglasexvideo.life",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rankboostingagency.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "telugusexvideos.deals",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "aklasbelakarachi.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon7industrys.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon7adds.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "pop-casino-se.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "calculator-online.net",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "ksnetworkbd.net",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    { "domain": "geyerhome.de", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "takebad1.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "896.casino",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "celeb-networth.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "lord26qn.lol",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    { "domain": "deoci.biz", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "januflix.biz",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "backlinkwave.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "allwinbet.bet",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "kyzvo.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "gogodaya4d.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "thetrainer.center",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "gigbicyoutubepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "eduuolvera.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "kakaktogelgroup.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lord64rz.click",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "ocbcwhins.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "gigbicseopromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "anmbl.fun",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "547h.com",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "xhpublications.life",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "maxpages.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "ylutagdigitalmarketingpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "tomcordes.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "himsb.cloud",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "icalserver-multisite.com",
+      "mxHosts": ["m1bp.com"],
+      "matchedHint": "m1bp.com",
+      "ips": []
+    },
+    {
+      "domain": "innerverdanytiresw.shop",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    { "domain": "qualityboy.net", "mxHosts": ["m1bp.com"], "matchedHint": "m1bp.com", "ips": [] },
+    {
+      "domain": "altgalaxy.co",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "zomattapppromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "olimp876c.site",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "djixas.com",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "fakazamag.co.za",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon33becomes.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon7chancess.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "zaimubunseki.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "proseoarticlesproductpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "baksokuah.food",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "afktotoapk.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "37486233.xyz",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lyricsdex.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "apeelectricals.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "today7usa.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "socialtacts.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "apserver.net",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "prima.net.ar",
+      "mxHosts": ["mx.generic-isp.com"],
+      "matchedHint": "mx.generic-isp.com",
+      "ips": []
+    },
+    {
+      "domain": "iwantfollowers.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "guerrapaint.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "felloly.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "37486247.xyz",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lsbkw.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    { "domain": "netzs.in", "mxHosts": ["mx2.csof.net"], "matchedHint": "mx2.csof.net", "ips": [] },
+    {
+      "domain": "znaek9de87780a5d.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.12.146",
+      "ips": ["46.4.12.146"]
+    },
+    {
+      "domain": "tweaknow.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "apsozpodcastpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "justfilms.xyz",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "videograb.online",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "ccgfw.top",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "hotfriseopromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "wakafan.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "wpsoffice-ch.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "gigbicservicepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "ppss22.in",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "linkbuildingagency.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "partserve.co.za",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "parapharmaofficial.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "nexioeleadgenerationpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "wv8nasobi.site",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "vidyayanskillsfoundation.ngo",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "sabnslocalbusinesspromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lottery7.club",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "55ququo.trade",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "wikiupload.com",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "gotomattress.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "instatik.app",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rtp-lima.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "ent.lc", "mxHosts": [], "matchedHint": "46.4.10.173", "ips": ["46.4.10.173"] },
+    {
+      "domain": "dkhr.com",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "ralinktech.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "funcasino-se.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    { "domain": "codewar.ru", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "afroliterarymagazine.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "viralkand.my",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "fdutystartuppromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    { "domain": "simplybits.net", "mxHosts": [], "matchedHint": "127.0.0.1", "ips": ["127.0.0.1"] },
+    {
+      "domain": "seximage.xyz",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "eybokb1853d04c72.net",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    },
+    {
+      "domain": "zamoto.online",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "moon33participants.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "cialisjesh.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "rankagency.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "art-mate.net",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "proseolinksdirectoryinfluencerpromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "mantawservicepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "gencoldfire.com",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "linkodirectorywebsitepromotion.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "codedjobs.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "auta.com",
+      "mxHosts": ["junkemailfilter.com"],
+      "matchedHint": "junkemailfilter.com",
+      "ips": []
+    },
+    {
+      "domain": "prediksirupiahtotoid.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "quick-casino-se.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "clemens-spillehal-se.com",
+      "mxHosts": ["mail.pickelhost.com"],
+      "matchedHint": "mail.pickelhost.com",
+      "ips": []
+    },
+    {
+      "domain": "hiyangplus.com.ph",
+      "mxHosts": ["mx156.hostedmxserver.com"],
+      "matchedHint": "mx156.hostedmxserver.com",
+      "ips": []
+    },
+    {
+      "domain": "512.casino",
+      "mxHosts": ["mail.eye-mail.net"],
+      "matchedHint": "mail.eye-mail.net",
+      "ips": []
+    },
+    {
+      "domain": "otxjosh.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "lherbierdesloufs.fr",
+      "mxHosts": ["mx2.csof.net"],
+      "matchedHint": "mx2.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "i-am-bored.com",
+      "mxHosts": ["mail.h-email.net"],
+      "matchedHint": "mail.h-email.net",
+      "ips": []
+    },
+    {
+      "domain": "vici-group.com",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "tdxflix.beauty",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "wirelessasp.biz",
+      "mxHosts": ["mx1.csof.net"],
+      "matchedHint": "mx1.csof.net",
+      "ips": []
+    },
+    {
+      "domain": "linkcraftor.shop",
+      "mxHosts": ["mx1-hosting.jellyfish.systems"],
+      "matchedHint": "mx1-hosting.jellyfish.systems",
+      "ips": []
+    },
+    {
+      "domain": "dzwqoc182ab3e3dc.com",
+      "mxHosts": [],
+      "matchedHint": "46.4.10.173",
+      "ips": ["46.4.10.173"]
+    }
+  ],
+  "realDomains": [
+    "0xlab.org",
+    "12.com",
+    "21stcenturyinsurance.com",
+    "aculink.net",
+    "ajunto.com",
+    "aklp.com",
+    "amerada.co.uk",
+    "aml.lv",
+    "andinews.com",
+    "animail.net",
+    "antonybailey.net",
+    "aol.cm",
+    "apexmail.com",
+    "asau.am",
+    "aust-abuja.org",
+    "autoalliance.org",
+    "avcan.com",
+    "betzdearborn.com",
+    "bgctrustbd.org",
+    "brodia.com",
+    "bsaa.ru",
+    "cachh.org",
+    "cbomedia.com",
+    "cecropia.com",
+    "charmander.me",
+    "chel.com",
+    "classes.com",
+    "cnearc.fr",
+    "cnnsi.com",
+    "consumersfirst.ca",
+    "copyninja.info",
+    "cse-semaphore.com",
+    "da-iict.org",
+    "daimon.it",
+    "dastyle.net",
+    "datahost.it",
+    "declaratino.com",
+    "drugphish.ch",
+    "dudau.co.uk",
+    "ebts.fi",
+    "eldare.de",
+    "elise.moe",
+    "endocode.com",
+    "engec.ru",
+    "enitac.fr",
+    "enron.co.uk",
+    "esim.imt-mrs.fr",
+    "esslink.com",
+    "etol.co.uk",
+    "fc.net",
+    "fcec.com",
+    "fh-telekom-leipzig.de",
+    "fhoebb.de",
+    "firstunion1.com",
+    "fizlesh.ru",
+    "focusteam.com",
+    "gazzang.com",
+    "ghostbar.co",
+    "gmail.com.com",
+    "gmeil.com",
+    "gmx.ne",
+    "guanajuato.com",
+    "heliosgroup.com",
+    "homenetmail.com",
+    "hooked.net",
+    "hopsonline.com",
+    "iep.illinova.com",
+    "iiuedu.ie",
+    "illinova.com",
+    "info.bmgmusicservice.com",
+    "inp-fc.fr",
+    "internetoffice.com",
+    "intur.net",
+    "jcbradford.com",
+    "joeybednar.com",
+    "josephbreihan.com",
+    "kgpu.ru",
+    "kiu.ru",
+    "konftel.se",
+    "lazureanu.com",
+    "lepus.co.uk",
+    "linuxmafia.com",
+    "litehelpers.net",
+    "lnu.evis.net.ph",
+    "mail.manderson.org",
+    "manorisd.com",
+    "maonyn.com",
+    "matheuslp.com",
+    "merant.com",
+    "mfrgroup.com",
+    "michaelcho.dev",
+    "mindspirng.com",
+    "miun.se",
+    "msaab.ru",
+    "multivision.pl",
+    "munted.org.uk",
+    "naenergy.com",
+    "nagauniv.org.in",
+    "nalwan.com",
+    "ndrille.fr",
+    "neilpang.com",
+    "neopolitannetworks.com",
+    "netmails.com",
+    "netxen.com",
+    "nikrev.com",
+    "nmrc.ie",
+    "novocorp.com",
+    "nzbnbhotels.com",
+    "oblita.com",
+    "ombramarketing.com",
+    "onsitenergy.com",
+    "opengridcomputing.com.com",
+    "ozmodevices.com",
+    "pacbel.net",
+    "padmavatiwomen-univ.org",
+    "pam.szczecin.pl",
+    "pauluniversity.edu.ng",
+    "penwell.com",
+    "perkel.com",
+    "powerlight.com",
+    "premiercorp-usa.com",
+    "projectinitiative.io",
+    "qlusters.com",
+    "ralinktech.com",
+    "ranchiuniversity.org.in",
+    "raresteeds.com",
+    "rau.lv",
+    "realmsys.com",
+    "richardson.k12.tx.com",
+    "riths.ac.in",
+    "rmicorp.com",
+    "rndm.de",
+    "rpiva.lv",
+    "sclondon.ac",
+    "setec.net",
+    "sgfimat.com",
+    "spain-law.com",
+    "tadpole.com",
+    "tarmack.eu",
+    "techie.net",
+    "techpointer.com",
+    "telecommunity.com",
+    "the-i.net",
+    "tibeco.com",
+    "tiim.uz",
+    "tjworld.net",
+    "tlna.com",
+    "tmmna.com",
+    "tndalu.org",
+    "tobias.gr",
+    "tranquility.net",
+    "tsc.k12.in",
+    "uabobo.ci",
+    "uasd.net",
+    "uctem.cl",
+    "uli.com.tw",
+    "umaritima.cl",
+    "uniedpa.com",
+    "univ-ndjamena.org",
+    "unva.cz",
+    "upm.moldnet.md",
+    "urcra.com",
+    "usb.md",
+    "users.sourceforge.jp",
+    "usgt.com",
+    "usp.ph",
+    "uwtgc.org",
+    "vikramuniversity.org",
+    "virtuallogix.com",
+    "vulnwatch.org",
+    "wcu.co",
+    "whale-mail.com",
+    "whitelight.com",
+    "wilcox-tech.com",
+    "wildoak.de",
+    "willian.wang",
+    "wolvesburrow.com",
+    "xindex.de",
+    "xlhelp.com",
+    "xoxy.net",
+    "xtdl.com",
+    "ymg.ru",
+    "zackmdavis.net",
+    "zworg.com"
+  ],
+  "maxFalsePositives": 5,
+  "maxRate": 0.0001
+}

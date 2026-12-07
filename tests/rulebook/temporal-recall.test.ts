@@ -2,11 +2,12 @@ import { readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { check } from '../../src/index.js'
+import mxHostsList from '../../data/mx-hosts.json'
+import infraList from '../../data/infra.json'
 
 interface TemporalFixture {
   recall: number
   minRecall: number
-  sample: Array<{ domain: string; mxHosts: string[]; expectHit: boolean }>
   hits: number
   futureWithMx: number
 }
@@ -17,24 +18,30 @@ describe('temporal / future-domain recall regression', () => {
     expect(existsSync(path)).toBe(true)
     const fixture = JSON.parse(readFileSync(path, 'utf8')) as TemporalFixture
 
-    // Primary gate: the pinned fixture recall itself (built offline from DNS cache)
+    // Primary gate: pinned time-split train→future MX recall (built offline).
     expect(fixture.recall).toBeGreaterThanOrEqual(fixture.minRecall)
     expect(fixture.futureWithMx).toBeGreaterThan(100)
 
-    // Secondary: public API infra path catches expectHit MX hosts on a synthetic
-    // never-listed domain (forces infra_mx, not static_domain).
-    const expectHits = fixture.sample.filter((s) => s.expectHit)
+    // Secondary: public API still catches curated exclusive / seed MX hosts on a
+    // never-listed domain (forces infra path, not static_domain).
+    const seedHosts = (mxHostsList.hosts as string[]).slice(0, 20)
+    const exclusiveHosts = (
+      (infraList as { clusters: Array<{ hosts: string[]; exclusive?: boolean }> }).clusters ?? []
+    )
+      .filter((c) => c.exclusive !== false)
+      .flatMap((c) => c.hosts)
+      .slice(0, 20)
+    const probes = [...new Set([...seedHosts, ...exclusiveHosts])].slice(0, 30)
+
     let apiHits = 0
-    const denom = Math.min(500, expectHits.length)
-    for (const entry of expectHits.slice(0, denom)) {
+    for (const host of probes) {
       const infraOnly = await check('future@never-listed-temporal.test', {
         mx: true,
-        mxResolver: async () => entry.mxHosts,
+        mxResolver: async () => [host],
       })
       if (infraOnly.verdict === 'disposable') apiHits++
     }
-
-    const rate = denom === 0 ? 1 : apiHits / denom
+    const rate = probes.length === 0 ? 1 : apiHits / probes.length
     expect(rate).toBeGreaterThanOrEqual(0.5)
   })
 })

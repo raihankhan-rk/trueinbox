@@ -100,6 +100,7 @@ export type SignalId =
   | 'infra_mx'
   | 'infra_ip'
   | 'tld_prior'
+  | 'lexical'
   | 'mail_auth'
   | 'rdap_age'
   | 'feed'
@@ -126,11 +127,12 @@ export type Evidence =
   | {
       signal: 'infra_mx'
       leaning: 'disposable'
-      strength: 'strong'
+      strength: 'strong' | 'moderate'
       mxHost: string
       matched: string
       cluster: string
       seen: number
+      exclusive?: boolean
     }
   | {
       signal: 'infra_ip'
@@ -148,7 +150,7 @@ export type Evidence =
       ageDays: number
     }
   | {
-      signal: 'tld_prior' | 'mail_auth'
+      signal: 'tld_prior' | 'lexical' | 'mail_auth'
       leaning: 'disposable'
       strength: 'weak'
       detail: string

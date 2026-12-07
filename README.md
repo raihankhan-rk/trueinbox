@@ -52,10 +52,10 @@ Reason codes of note:
 
 1. **Allowlist precedence** — Gmail, Outlook, Yahoo, iCloud, Proton, Zoho, Fastmail, Tuta, major ISPs/regionals, privacy providers (Posteo, mailbox.org, cock.li, …), plus `edu` / `gov` / `mil` can never be flagged disposable.
 2. **Shared-infrastructure denylist** — FreeDNS/No-IP/DuckDNS/free-hosting/free-subdomain _parents_ (e.g. `mooo.com`, `usa.cc`) are never listed; only specific burner children may be.
-3. **Exact disposable match by default** — parent/registrable walk applies only to `wildcard-disposable.json` (services that mint subdomains). Stops FPs like `basil.nowhere.org`.
+3. **Parent disposable matching** — listed disposable parents match children again (0.1.0 / 0.3.1), but shared-infrastructure parents never do, and allowlist always wins first.
 4. **CI collision guards** — disposable entries are checked against allowlist, relays, shared parents, and a pinned Tranco top-10k snapshot. Collisions fail CI unless justified in `data/exceptions.json`.
-5. **Independent FP scan** — `pnpm eval:fp` covers Tranco 100k + universities + real-address corpora (kernel/Enron-seed/SpamAssassin-seed) + a pinned Tranco 1M sample. Untriaged hits fail CI.
-6. **Live + holdout eval** — harvest recall, holdout precision, and gated multi-source holdout recall.
+5. **Independent FP scan** — `pnpm eval:fp` covers Tranco 100k + universities + real-address corpora + Tranco 1M sample. Untriaged hits fail CI. MX layer also has a pinned out-of-sample regression gate (`pnpm eval:fp-mx`).
+6. **Live + holdout eval** — harvest recall, holdout precision, gated multi-source holdout recall, subdomain parent-walk recall.
 7. **No SMTP probing** — we never talk to recipient servers.
 
 Wrongly flagged? Open an issue with the [wrongly flagged domain](.github/ISSUE_TEMPLATE/wrongly-flagged-domain.md) template.
@@ -96,9 +96,9 @@ await checkDoh('x@brand-new.xyz', { mx: true })
 
 ## Detection layers
 
-1. **Offline signals** — normalize → allowlist → relay → typo → static disposable (exact + wildcard parents).
-2. **Network signals** (`mx: true`) — resolve MX (and A of MX) under a time budget; match `data/infra.json` fingerprint minus `shared-mx` exclusions. Fail-open on DNS errors.
-3. **Optional weak heuristics** — never disposable alone; may yield `suspicious`.
+1. **Offline signals** — normalize → allowlist → relay → typo → static disposable (exact + parent/registrable walk; shared-infrastructure parents skipped).
+2. **Network signals** (`mx: true`) — relay MX infrastructure first (SimpleLogin / addy.io custom domains → `relay`), then exclusive MX host/IP fingerprint under a time budget. Fail-open on DNS errors. A lookups are parallel; DNS answers use a process-wide TTL cache by default.
+3. **Optional weak heuristics** (`tld_prior` + `lexical`) — never disposable alone; may yield `suspicious`.
 4. **Combiner** — deterministic evidence → verdict (see Confidence above).
 
 ## Data
@@ -109,8 +109,9 @@ await checkDoh('x@brand-new.xyz', { mx: true })
 | `data/relay.json`                 | Privacy relay domains + provider labels            |
 | `data/allowlist.json`             | Never-flag domains / suffixes                      |
 | `data/mx-hosts.json`              | Seed disposable MX hostnames                       |
-| `data/infra.json`                 | MX-host + MX-IP fingerprint (≥3 burner clusters)   |
-| `data/shared-mx.json`             | Mainstream / forwarding / parking MX exclusions    |
+| `data/infra.json`                 | Exclusive MX-host + MX-IP fingerprint              |
+| `data/shared-mx.json`             | Mainstream / hosting / forwarding MX exclusions    |
+| `data/relay-mx.json`              | Privacy-relay MX hosts (custom-domain → `relay`)   |
 | `data/wildcard-disposable.json`   | Parents whose subdomains are also disposable       |
 | `data/typo-domains.json`          | Provider misspellings (`typo_domain` reason)       |
 | `data/shared-infrastructure.json` | FreeDNS/DDNS/free-subdomain parents never listed   |
