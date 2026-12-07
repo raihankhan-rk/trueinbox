@@ -1,26 +1,30 @@
 {
-  "measuredAt": "2026-12-06T20:06:32.001Z",
+  "measuredAt": "2026-12-06T21:57:05.288Z",
   "bundle": {
     "path": "dist/index.js",
-    "bytes": 248872,
-    "bytesHuman": "243.0 KiB",
-    "gzipBytes": 68313,
-    "gzipHuman": "66.7 KiB",
+    "bytes": 326471,
+    "bytesHuman": "318.8 KiB",
+    "gzipBytes": 79388,
+    "gzipHuman": "77.5 KiB",
     "disposableJsonBytes": 230878,
     "disposableJsonHuman": "225.5 KiB",
     "mxHostsJsonBytes": 2589,
-    "mxHostsJsonHuman": "2.5 KiB"
+    "mxHostsJsonHuman": "2.5 KiB",
+    "infraJsonBytes": 59770,
+    "infraJsonHuman": "58.4 KiB",
+    "sharedMxJsonBytes": 5445,
+    "sharedMxJsonHuman": "5.3 KiB"
   },
   "latency": {
     "isDisposable": {
       "iterations": 50000,
-      "totalMs": 145.7,
-      "avgMicroseconds": 2.914
+      "totalMs": 148.61,
+      "avgMicroseconds": 2.972
     },
     "checkOffline": {
       "iterations": 5000,
-      "totalMs": 15.87,
-      "avgMicroseconds": 3.174
+      "totalMs": 35.51,
+      "avgMicroseconds": 7.102
     },
     "mxNative": {
       "samples": 20,
@@ -36,21 +40,11 @@
         "example.com",
         "kernel.org"
       ],
-      "p50Ms": 0.01,
-      "p95Ms": 8.13,
-      "maxMs": 12.26,
+      "p50Ms": 0.02,
+      "p95Ms": 5.47,
+      "maxMs": 8.15,
       "note": "Native dns.promises.resolveMx from this host; includes cold+warm passes over a fixed 10-domain set. Not comparable to DoH sandbox numbers from the external eval."
     },
-    "method": "Local Node process, performance.now(), warm cache for offline path; mixed allowlist/disposable/unknown samples.",
-    "mxLegitSample": {
-      "n": 200,
-      "concurrency": 10,
-      "mxInducedFlags": 0,
-      "p50Ms": 268.74,
-      "p95Ms": 1391.81,
-      "p99Ms": 2500.95,
-      "maxMs": 2501,
-      "note": "Native resolveMx, concurrency 10, 200 Tranco 100k\u20131M hash-sample domains. mxInducedFlags must stay 0."
-    }
+    "method": "Local Node process, performance.now(), warm cache for offline path; mixed allowlist/disposable/unknown samples."
   }
 }

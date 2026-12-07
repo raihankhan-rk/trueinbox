@@ -152,7 +152,9 @@ describe('check (async offline)', () => {
 
 describe('MX layer', () => {
   it('requires a resolver on the offline entry', async () => {
-    await expect(check('x@brand-new-temp.example', { mx: true })).rejects.toThrow(/mxResolver/)
+    await expect(check('x@brand-new-temp.example', { mx: true })).rejects.toThrow(
+      /mxResolver|network\.dns|trueinbox\/node/,
+    )
   })
 
   it('flags domains whose MX points at known disposable hosts', async () => {

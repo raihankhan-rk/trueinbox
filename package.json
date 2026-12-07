@@ -1,6 +1,6 @@
 {
   "name": "trueinbox",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Detect disposable, temporary and throwaway email addresses with near-zero false positives. Offline-first, explainable verdicts.",
   "license": "MIT",
   "author": "raihan khan",
@@ -37,7 +37,12 @@
       "import": "./dist/node.js",
       "require": "./dist/node.cjs"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./doh": {
+      "types": "./dist/doh.d.ts",
+      "import": "./dist/doh.js",
+      "require": "./dist/doh.cjs"
+    }
   },
   "files": [
     "dist/*.js",
@@ -61,7 +66,9 @@
     "NOTICE",
     "LICENSE",
     "README.md",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "data/infra.json",
+    "data/shared-mx.json"
   ],
   "engines": {
     "node": ">=18"
@@ -86,9 +93,19 @@
     "eval:holdout": "tsx scripts/holdout-eval.ts",
     "eval:holdout-recall": "tsx scripts/holdout-recall.ts",
     "eval:build-real-corpora": "tsx scripts/build-real-corpora.ts",
-    "eval:all": "pnpm eval && pnpm eval:live-recall && pnpm eval:fp && pnpm eval:holdout && pnpm eval:holdout-recall",
+    "eval:all": "pnpm eval && pnpm eval:live-recall && pnpm eval:fp && pnpm eval:fp-dns && pnpm eval:holdout && pnpm eval:holdout-recall",
     "measure": "tsx scripts/measure.ts",
-    "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test && pnpm build && pnpm data:guard && pnpm eval:all"
+    "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test && pnpm build && pnpm data:guard && pnpm eval:all",
+    "data:build-infra": "tsx scripts/build-infra.ts",
+    "eval:build-temporal": "tsx scripts/build-temporal-fixture.ts",
+    "eval:build-dns-snapshot": "tsx scripts/build-dns-snapshot.ts",
+    "eval:fp-dns": "tsx scripts/fp-dns-snapshot.ts",
+    "eval:temporal": "vitest run tests/rulebook/temporal-recall.test.ts",
+    "harvester:harvest": "tsx harvester/scripts/harvest.ts",
+    "harvester:aggregate": "tsx harvester/scripts/aggregate.ts",
+    "harvester:cluster": "tsx harvester/scripts/cluster.ts",
+    "harvester:gate": "tsx harvester/scripts/gate.ts",
+    "harvester:open-pr": "tsx harvester/scripts/open-pr.ts"
   },
   "dependencies": {
     "tldts": "^6.1.86"
