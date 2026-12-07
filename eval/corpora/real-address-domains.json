@@ -1,0 +1,3214 @@
+{
+  "version": 1,
+  "pinnedAt": "2026-12-06",
+  "count": 799,
+  "sources": {
+    "allowlist-mailbox": 104,
+    "spamassassin-rules": 2,
+    "linux-maintainers": 663,
+    "enron-seed": 5,
+    "spamassassin-seed": 5,
+    "linux-kernel-seed": 16,
+    "enron-era-isp": 2,
+    "enron-related": 2
+  },
+  "notes": "Pinned real-address domain snapshot for CI FP scanning. Domains only (no messages). Built from public MAINTAINERS / seeds / allowlist; extend carefully.",
+  "domains": [
+    {
+      "domain": "126.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "12inch.com",
+      "source": "spamassassin-rules"
+    },
+    {
+      "domain": "139.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "163.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "1wt.eu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "3mdeb.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "8bytes.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "9elements.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "aaathats3as.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "acm.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "advantech.com.tw",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "aep.com",
+      "source": "enron-seed"
+    },
+    {
+      "domain": "agner.ch",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "airmail.cc",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "airoha.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "akamai.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "alarsen.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "alibaba.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "alien8.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "alliedtelesis.co.nz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "alsa-project.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "altera.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "amacapital.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "amarulasolutions.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "amazon.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "amd.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "amlogic.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "amperecomputing.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "analog.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "andestech.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "android.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "animalcreek.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "antheas.dev",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "antmicro.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "anw.at",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "anyfinetworks.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "aol.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "aosc.io",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "apache.org",
+      "source": "spamassassin-seed"
+    },
+    {
+      "domain": "apana.org.au",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "apparmor.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "arctic.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "arinc9.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "arm.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "armlinux.org.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "arndb.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "arri.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "artecdesign.ee",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "asem.it",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "aspeedtech.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "asseily.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "assembler.cz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "atomide.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "atomlin.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "att.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "attotech.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "aurel32.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "auristor.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "axiado.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "axis.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "b4.vu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "badula.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "barco.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "baylibre.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "benettiengineering.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "benyossef.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "berkeley.edu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bewilderbeest.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bigpond.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "bitmath.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bitmer.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bk.ru",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "blackwall.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "blaize.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bluecherrydvr.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bluewin.ch",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "bme.hu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bobcopeland.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bobrowski.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bol.com.br",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "bootc.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bootlin.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bracecomputerlab.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "brainfault.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "brauner.io",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "broadcom.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "brown.name",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "brownhat.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bsbernd.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bst.ai",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bstai.top",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "btinternet.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "bues.ch",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bufferbloat.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "buserror.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "buzzard.org.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "bytedance.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cadence.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cambridgegreys.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "canonical.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "capellamicro.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "carnegierobotics.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "carsten-spiess.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "castello.eng.br",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "catcrafts.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cern.ch",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "chaosmail.tech",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "charter.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "chelsio.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "chenxiaosong.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "chipsnmedia.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "chrisdown.name",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "chrisli.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "chromium.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cipht.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cirrus.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cisco.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cixtech.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cjdns.fr",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cloudflare.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "clyso.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cmpxchg.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cmu.edu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cock.li",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "cock.lu",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "codeconstruct.com.au",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "codethink.co.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "codeweavers.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "codewreck.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cogentembedded.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "colino.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "collabora.co.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "collabora.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "colorfullife.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "comcast.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "consultant.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "cooldavid.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "coraid.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "corigine.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cornelisnetworks.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "countermail.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "couthit.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cox.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "cqplus1.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "crapouillou.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "crashing.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "crudebyte.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ctemplar.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "cuni.cz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cutebit.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cvut.cz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cwi.nl",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "cyber.gouv.fr",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "dabbelt.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "datenfreihafen.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "daum.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "davemloft.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "davidgow.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "debian.or.jp",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "debian.org",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "dell.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "deltatee.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "denx.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "devzero.co.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "dh-electronics.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "diasemi.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "didiglobal.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "digikod.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "digiteqautomotive.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "digriz.org.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "dilger.ca",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "dimonoff.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "disroot.org",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "distanz.ch",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "distech-controls.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "dlrobertson.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "docomo.ne.jp",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "dolcini.it",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "dominikbrodowski.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "donnellan.id.au",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "dotat.at",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "dowhile0.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "dubeyko.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "dujemihanovic.xyz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "e-mail.com",
+      "source": "enron-seed"
+    },
+    {
+      "domain": "eaglescrag.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "earthlink.net",
+      "source": "enron-era-isp"
+    },
+    {
+      "domain": "eckelmann.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "edgeble.ai",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "efficios.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "einfochips.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ellerman.id.au",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "elopez.com.ar",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "email.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "emerson.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "emfend.at",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ems-wuensche.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "endrift.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "enneenne.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "enpas.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "enron.com",
+      "source": "enron-seed"
+    },
+    {
+      "domain": "ens-lyon.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "epam.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "equiv.tech",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "esd.eu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "eslack.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "esmil.dk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "essensium.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "est.tech",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "eswincomputing.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "etsalapatis.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ettus.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "evilplan.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ezweb.ne.jp",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "f-seidel.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "f2s.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fairview5.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "farsite.co.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fasheh.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fastmail.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fastmail.fm",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "fb.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fe80.eu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ffwll.ch",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fintek.com.tw",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "firemail.cc",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "flatcap.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "flex.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fluff.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fluxnic.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "flygoat.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fomichev.me",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "foursemi.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "foxido.dev",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "franken.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "free.fr",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "freedesktop.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "freenet.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fromorbit.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "frontier.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fu-berlin.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fujitsu.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fungible.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "fygo.io",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gaisler.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "garyguo.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gateworks.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gawab.com",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "gehealthcare.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gentoo.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gentwo.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gerhold.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ghiti.fr",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ghoul.dev",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "glider.be",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gmail.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gmx.at",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "gmx.ch",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "gmx.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "gmx.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gmx.fr",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "gmx.li",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gmx.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gnu.org",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "gnumonks.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gocontroll.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gompa.dev",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gonehiking.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "goodmis.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "google.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "googlegroups.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "googlemail.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gourry.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gov.uk",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "greyhouse.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "grimberg.me",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "groves.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "gtucker.io",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "h-partners.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "haas.berkeley.edu",
+      "source": "enron-related"
+    },
+    {
+      "domain": "hadess.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hallyn.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hanmail.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "hansenpartnership.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "haproxy.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "harbaum.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hardeman.nu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hartkopp.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "harvard.edu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hauke-m.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "heusel.eu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hey.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "hiddenengine.co.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "highpoint-tech.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hisilicon.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hmh.eng.br",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "holoscopio.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "holtmann.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hotmail.co.uk",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "hotmail.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "hotmail.de",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "hotmail.fr",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "hotpop.com",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "hp.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hpe.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "huawei.com",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "huaweicloud.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hushmail.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "hust.edu.cn",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "hygon.cn",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ibm.com",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "icloud.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "ideasonboard.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ietf.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ig.com.br",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "igalia.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "iitb.ac.in",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "iki.fi",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "imag.fr",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "imgtec.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "in-advantage.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "in-berlin.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "in-ulm.de",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "inbox.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "inbox.ru",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "indiatimes.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "infineon.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "infradead.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "inria.fr",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "intel.com",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "interlog.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "intworks.biz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "iodev.co.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "iogearbox.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ionkov.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ionos.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "iotwrt.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "irondevice.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "iscas.ac.cn",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "isely.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "it-klinger.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ite.com.tw",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "iwanders.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ixit.cz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "jackdoan.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "jannau.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "jmondi.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "jms.id.au",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "joshtriplett.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "joshuagrisham.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "jsfamily.in",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "jtan.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "juniper.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "jurai.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "just42.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "jvosburgh.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "kaod.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "katalix.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "keemail.me",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "keithp.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "kemnade.info",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "kernel.dk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "kernel.org",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "kodeit.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "koesling.info",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "kolabnow.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "konsulko.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "korsgaard.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "kroah.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "kudzu.us",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "kumba.dev",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "kvack.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "kylinos.cn",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ladisch.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lankhorst.se",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "laposte.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "launchpad.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lazybastard.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "leap-io-kernel.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lechnology.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "leemhuis.info",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "leopardimaging.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lge.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "libc.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "libero.it",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "linaro.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linbit.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linutronix.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linux-foundation.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linux-m68k.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linux-speakup.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linux-vserver.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linux-watchdog.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linux.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linux.dev",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "linux.it",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linux.org.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linux.win",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linuxfoundation.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "linuxtv.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "list.ru",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "liu.se",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "live.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "live.fr",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "ljones.dev",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "loongson.cn",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lst.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lucaceresoli.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lug-owl.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lunn.ch",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lwn.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lyndeno.ca",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "lynxeye.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mac.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "magewell.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "maidavale.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mail.by",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "mail.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "mail.ru",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "mail.toshiba",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mailbox.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mailfence.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "mailshell.com",
+      "source": "spamassassin-seed"
+    },
+    {
+      "domain": "mainlining.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "makarenk.ooo",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "makrotopia.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mandelbit.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "manguebit.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "manifault.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "manjaro.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "maquefel.me",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mariuszachmann.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "marmottus.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "marvell.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "matfyz.cz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "maxlinear.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "maxwelld.cc",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "me.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "mediatek.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "melexis.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "men.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mendozajonas.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mess.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "meta.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "metafoo.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "metrocast.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "metux.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mev.co.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "microchip.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "micron.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "microsemi.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "microsoft.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "milecki.pl",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "minoris.se",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "minyard.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mips.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mit.edu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mleia.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mobileye.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mojatatu.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "monolithicpower.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "monstr.eu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "mork.no",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "morsemicro.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "motor-comm.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "msn.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "mucse.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "myself.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "nabladev.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "namei.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "narfation.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nautel.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "naver.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "nbd.name",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nebula-matrix.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "net-swift.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "netfilter.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "netmails.com",
+      "source": "enron-seed"
+    },
+    {
+      "domain": "networkplumber.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "neukum.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "newflow.co.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "newterm.pl",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nexthop.ai",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nexus-software.ie",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nexvision.fr",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nod.at",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nongnu.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "noorman.info",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "norbit.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "notsyncing.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "novatek.com.tw",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nowhere.org",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "ntt.co.jp",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nttdata.co.jp",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nucleusys.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nuvoton.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nvidia.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nwl.cc",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "nxp.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "olimex.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "omnibond.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "one-eyed-alien.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "onet.pl",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "onurozkan.dev",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "open-mesh.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "opensynergy.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "openvpn.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "openvswitch.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "openwrt.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "optonline.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "optusnet.com.au",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "oracle.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "orange.fr",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "orangefs.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "orcam.me.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "osandov.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "osmocom.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ossman.eu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "osuosl.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "outlook.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "outlook.it",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ovn.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ozlabs.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "pacbell.net",
+      "source": "enron-era-isp"
+    },
+    {
+      "domain": "paragon-software.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "parknet.co.jp",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "pasemi.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "paul-moore.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "pbarker.dev",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "pengutronix.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "perches.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "perex.cz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "philpotter.co.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "phrozen.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "piap.pl",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "pigmoral.tech",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "piie.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "pixelcluster.dev",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "plexity.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "plugable.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "pm.me",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "pm.waw.pl",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "pobox.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "poorly.run",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "portwell.com.tw",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "posteo.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "posteo.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "prodrive-technologies.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "projectacrn.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "protocubo.io",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "proton.me",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "protonic.nl",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "protonmail.ch",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "protonmail.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "punkass.com",
+      "source": "spamassassin-seed"
+    },
+    {
+      "domain": "purelifi.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "puri.sm",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "pwsan.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "qlogic.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "qmqm.pl",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "qq.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "qualcomm.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "quantatw.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "quantenna.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "queasysnail.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "quicinc.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ragnatech.se",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "rambler.ru",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "raptorengineering.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "rasmusvillemoes.dk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "raspberrypi.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "reactivated.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "readahead.eu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "realtek.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "redhat.com",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "rediff.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "rediffmail.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "reisers.ca",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "rendec.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "renesas.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "resnulli.us",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "reznichenko.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "rice.edu",
+      "source": "enron-related"
+    },
+    {
+      "domain": "riseup.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "rock-chips.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "rocketmail.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "roeck-us.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "rogers.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "rong.moe",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "rothemail.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "rulez.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "runbox.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "sakamocchi.jp",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sakura.ne.jp",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "samba.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sammy.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "samsung.com",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "sancloud.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sang-engineering.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sartura.hr",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "saunalahti.fi",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sbcglobal.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "schaufler-ca.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "schnwalter.eu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sci.fi",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "scram.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "secunet.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "seibold.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "selenic.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "senarytech.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "seznam.cz",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "sfgoth.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sgi.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "shaw.ca",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "shawell.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "shazbot.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "shmanahar.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sholland.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "siemens-energy.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "siemens.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sifive.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sigma-star.at",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sigxcpu.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "silabs.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "siliconmotion.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "siliconsignals.io",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "simonwunderlich.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sina.cn",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "sina.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "sipsolutions.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sk.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "skidata.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "skiff.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "skole.hr",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sky.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "slashdot.org",
+      "source": "spamassassin-seed"
+    },
+    {
+      "domain": "sntech.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "socionext.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "soleen.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "solid-run.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "somainline.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sony.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sourceforge.jp",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sourceforge.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "southpole.se",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "spacecubics.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "spacemit.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "spamcon.org",
+      "source": "spamassassin-seed"
+    },
+    {
+      "domain": "spectrum.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "spiteful.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "squashfs.org.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "squebb.ca",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ssi.bg",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "st.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "stanford.edu",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "starfivetech.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "starlabs.systems",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "startmail.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "stgolabs.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "stormreply.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "strlen.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "subdimension.ro",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "summations.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sunsite.dk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "surriel.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "suse.com",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "suse.cz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "suse.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "suug.ch",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "svanheule.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "svgalib.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "synopsys.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "sys-base.io",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "systec-electronic.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "system76.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "szeredi.hu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "t-online.de",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "talpey.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "taprogge.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tdk.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tdt.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tencent.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tenstorrent.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "terra.com.br",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "tesla.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tfwno.gf",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "the-brannons.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "thedillows.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "themaw.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "thingy.jp",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ti.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tibbo.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "timesys.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "timmermann.space",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tipi-net.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tkos.co.il",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tngtech.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "toke.dk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tomeuvizoso.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "toxicpanda.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tq-group.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tremplin-utc.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "trustedfirmware.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "trustnetic.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tsukuba.ac.jp",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tudelft.nl",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tukaani.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tuta.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "tuta.io",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "tutamail.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "tutanota.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "tutanota.de",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "tux.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tuxdriver.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tuxedocomputers.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tuxon.dev",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tweaklogic.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "twibble.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tycho.pizza",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "tyhicks.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ubuntu.com",
+      "source": "linux-kernel-seed"
+    },
+    {
+      "domain": "ucam.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ucl.ac.uk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ucw.cz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ukr.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "ultrarisc.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "umich.edu",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "uniontech.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "uniroma2.it",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "unset.unset",
+      "source": "spamassassin-rules"
+    },
+    {
+      "domain": "uol.com.br",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "upb.ro",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ursulin.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "usa.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "v3.sk",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "vaga.pv.it",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "vahedi.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "vaisala.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "vanguardiasur.com.ar",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ventanamicro.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "verge.net.au",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "verizon.net",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "virginmedia.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "virtuozzo.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "visionengravers.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "vivo.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "volny.cz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "wacom.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "waldekranz.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "wanadoo.fr",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "wantstofly.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "wdc.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "web.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "weissschuh.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "windriver.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "winehq.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "winischhofer.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "wiwynn.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "wolfvision.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "wp.pl",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "wunner.de",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "wyuan.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "xen.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "xen0n.name",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "xenproject.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "xes-inc.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "xff.cz",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "xfusion.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "xry111.site",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "xs4all.nl",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ya.ru",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yahoo.co.in",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yahoo.co.jp",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yahoo.co.uk",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yahoo.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "yahoo.com.br",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yandex.by",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yandex.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yandex.kz",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yandex.ru",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yandex.ua",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yandex.uz",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "yeah.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "yoseli.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zago.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zankel.net",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zenithal.me",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zh-kernel.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zhaoxin.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ziepe.ca",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "ziyao.cc",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zoho.com",
+      "source": "allowlist-mailbox"
+    },
+    {
+      "domain": "zohomail.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zonque.org",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zoreil.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zte.com.cn",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zx2c4.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zytor.com",
+      "source": "linux-maintainers"
+    },
+    {
+      "domain": "zzz.com",
+      "source": "enron-seed"
+    }
+  ]
+}

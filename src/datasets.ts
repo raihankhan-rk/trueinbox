@@ -2,10 +2,35 @@ import disposableList from '../data/disposable.json'
 import relayList from '../data/relay.json'
 import allowlistList from '../data/allowlist.json'
 import mxHostsList from '../data/mx-hosts.json'
+import wildcardList from '../data/wildcard-disposable.json'
+import typoList from '../data/typo-domains.json'
 
 export const disposableDomains: ReadonlySet<string> = new Set(disposableList.domains as string[])
 
 export const allowlistDomains: ReadonlySet<string> = new Set(allowlistList.domains as string[])
+
+/**
+ * Disposable parents for which any subdomain is also disposable
+ * (mailinator.com, yopmail.com, …). Other disposable entries match exactly only,
+ * so legit subdomains of a wrongly-listed parent are not flagged.
+ */
+export const wildcardDisposableParents: ReadonlySet<string> = new Set(
+  (wildcardList.domains as string[]).map((d) => d.toLowerCase()),
+)
+
+export interface TypoEntry {
+  domain: string
+  suggests?: string
+}
+
+const typoEntries = (typoList.domains as TypoEntry[]).map((e) => ({
+  domain: e.domain.toLowerCase(),
+  suggests: e.suggests?.toLowerCase(),
+}))
+
+export const typoDomains: ReadonlyMap<string, string | undefined> = new Map(
+  typoEntries.map((e) => [e.domain, e.suggests]),
+)
 
 export interface RelayEntry {
   domain: string
@@ -25,6 +50,31 @@ export const disposableMxHosts: ReadonlySet<string> = new Set(
 export function matchDomainSet(candidates: string[], set: ReadonlySet<string>): string | null {
   for (const c of candidates) {
     if (set.has(c)) return c
+  }
+  return null
+}
+
+/**
+ * Disposable match: exact hostname always; parent/registrable walk only when the
+ * matched parent is in `wildcard-disposable.json` (services that mint subdomains).
+ */
+export function matchDisposable(domain: string, candidates: string[]): string | null {
+  const host = domain.toLowerCase()
+  if (disposableDomains.has(host)) return host
+
+  for (const c of candidates) {
+    if (c === host) continue
+    if (wildcardDisposableParents.has(c) && disposableDomains.has(c)) return c
+  }
+  return null
+}
+
+export function matchTypo(domain: string, candidates: string[]): TypoEntry | null {
+  for (const c of candidates) {
+    if (typoDomains.has(c)) {
+      const suggests = typoDomains.get(c)
+      return suggests ? { domain: c, suggests } : { domain: c }
+    }
   }
   return null
 }

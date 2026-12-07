@@ -56,6 +56,9 @@ jobs:
       - name: Holdout eval
         run: pnpm eval:holdout
 
+      - name: Holdout recall (gated multi-source / brands)
+        run: pnpm eval:holdout-recall
+
       - name: Measure (informational)
         if: matrix.node == 22
         run: pnpm measure

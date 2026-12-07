@@ -13,9 +13,45 @@ https://creativecommons.org/publicdomain/zero/1.0/
 The disposable domain blocklist is dedicated to the public domain under CC0.
 ---------------------------------------------------------------------------
 
+7c/fakefilter
+https://github.com/7c/fakefilter
+
+License: MIT
+Used as a curated secondary source; domains are gated (multi-source agreement /
+manual review) before inclusion.
+---------------------------------------------------------------------------
+
+unkn0w/disposable-email-domain-list
+https://github.com/unkn0w/disposable-email-domain-list
+
+License: MIT
+Curated secondary source; gated before inclusion.
+---------------------------------------------------------------------------
+
+MattKetmo/EmailChecker (throwaway_domains.txt)
+https://github.com/MattKetmo/EmailChecker
+
+License: MIT
+Curated secondary source; gated before inclusion.
+---------------------------------------------------------------------------
+
+castle/disposable-email-domains
+https://github.com/castle/disposable-email-domains
+
+License: MIT
+Curated secondary source; gated before inclusion.
+---------------------------------------------------------------------------
+
+GeroldSetz/emailondeck.com-domains
+https://github.com/GeroldSetz/emailondeck.com-domains
+
+Domain list derived from emailondeck.com / bdea.cc listings.
+Curated secondary source; gated before inclusion.
+---------------------------------------------------------------------------
+
 Tranco List (CI false-positive guard snapshot)
 https://tranco-list.eu/
 
-Used only as a pinned top-domain snapshot for CI collision checks; not
-redistributed as a detection signal inside the library runtime.
+Used only as a pinned top-domain snapshot for CI collision checks and FP
+scanning; not redistributed as a detection signal inside the library runtime.
 ---------------------------------------------------------------------------

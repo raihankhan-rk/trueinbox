@@ -1,6 +1,6 @@
 {
   "name": "trueinbox",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Detect disposable, temporary and throwaway email addresses with near-zero false positives. Offline-first, explainable verdicts.",
   "license": "MIT",
   "author": "raihan khan",
@@ -56,9 +56,12 @@
     "data/shared-infrastructure.json",
     "data/force-remove.json",
     "data/fp-triage.json",
+    "data/wildcard-disposable.json",
+    "data/typo-domains.json",
     "NOTICE",
     "LICENSE",
-    "README.md"
+    "README.md",
+    "CHANGELOG.md"
   ],
   "engines": {
     "node": ">=18"
@@ -81,7 +84,9 @@
     "eval:fp": "tsx scripts/fp-scan.ts",
     "eval:live-recall": "tsx scripts/live-recall.ts",
     "eval:holdout": "tsx scripts/holdout-eval.ts",
-    "eval:all": "pnpm eval && pnpm eval:live-recall && pnpm eval:fp && pnpm eval:holdout",
+    "eval:holdout-recall": "tsx scripts/holdout-recall.ts",
+    "eval:build-real-corpora": "tsx scripts/build-real-corpora.ts",
+    "eval:all": "pnpm eval && pnpm eval:live-recall && pnpm eval:fp && pnpm eval:holdout && pnpm eval:holdout-recall",
     "measure": "tsx scripts/measure.ts",
     "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test && pnpm build && pnpm data:guard && pnpm eval:all"
   },

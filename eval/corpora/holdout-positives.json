@@ -1,0 +1,1288 @@
+{
+  "version": 1,
+  "pinnedAt": "2026-12-06",
+  "description": "Pinned holdout positives: verified missed brands + multi-source curated domains not in the primary upstream list. Used by eval:holdout-recall.",
+  "domains": [
+    {
+      "domain": "temp-mail.io",
+      "sources": ["trueinbox-manual"],
+      "note": "verified brand"
+    },
+    {
+      "domain": "firstmail.ltd",
+      "sources": ["trueinbox-manual"],
+      "note": "verified brand"
+    },
+    {
+      "domain": "tempm.com",
+      "sources": ["trueinbox-manual"],
+      "note": "verified brand"
+    },
+    {
+      "domain": "freedomainmail.com",
+      "sources": ["trueinbox-manual"],
+      "note": "verified brand"
+    },
+    {
+      "domain": "temp-mail.net",
+      "sources": ["trueinbox-manual"],
+      "note": "verified brand"
+    },
+    {
+      "domain": "getnada.net",
+      "sources": ["trueinbox-manual"],
+      "note": "verified brand"
+    },
+    {
+      "domain": "altaddress.org",
+      "sources": ["trueinbox-manual"],
+      "note": "verified brand"
+    },
+    {
+      "domain": "tempinbox.xyz",
+      "sources": ["trueinbox-manual"],
+      "note": "verified brand"
+    },
+    {
+      "domain": "temporary-email.org",
+      "sources": ["trueinbox-manual"],
+      "note": "verified brand"
+    },
+    {
+      "domain": "emailtemporario.xyz",
+      "sources": ["trueinbox-manual"],
+      "note": "verified brand"
+    },
+    {
+      "domain": "xxi2.com",
+      "sources": ["trueinbox-manual"],
+      "note": "add5000 family"
+    },
+    {
+      "domain": "emailnator.com",
+      "sources": ["trueinbox-manual"],
+      "note": "manual brand"
+    },
+    {
+      "domain": "throwaway.email",
+      "sources": ["trueinbox-manual"],
+      "note": "manual brand"
+    },
+    {
+      "domain": "tempmailo.com",
+      "sources": ["trueinbox-manual"],
+      "note": "manual brand"
+    },
+    {
+      "domain": "0815.ry",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "33mail.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "50mb.ml",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "5nek.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "a41odgz7jh.com",
+      "sources": ["emailondeck", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "acentri.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "adadad.uk",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "agogmail.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "agp.edu.pl",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "airsi.de",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "alf5.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "aluminico.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "amerilinkmail.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "aqweeks.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "arugy.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "astegol.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "autdent.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "bankours.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "basketth.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "baxomale.ht.cx",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "bdiversemd.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "bialode.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "blueportalmail.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "broothi.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "brrval.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "bundlesjd.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "c2.hu",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "cablegateast.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "card.zp.ua",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "careney.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "cazlq.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "cazlv.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "cc.liamria",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "ch.tc",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "cingularpvn.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "clothance.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "compservmail.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "cool.fr.nf",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "coregridx.website",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "correo.blogos.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "culondir.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "cwmxc.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "cyberlinkhub.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "dailypolicywatch.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "datamzone.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "dbz5mchild.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "deposin.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "devlug.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "dfgh.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "doesnment.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "dollicons.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "dronetz.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "duoley.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "e-mailbox.ga",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "eastriveramail.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "ebyjeans.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "edu.email.edu.pl",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "elifart.net",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "ellbit.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "email.cbes.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "emailnox.live",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "emailx.at.hm",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "embassybase.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "emil.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "eqvox.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "ereirqu.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "etlgr.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "eubonus.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "exemetr.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "extemer.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "feanzier.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "feelingity.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "fiberzonewest.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "figureance.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "forims.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "fundingajc.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "furusato.tokyo",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gaggle.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gearstag.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "getfinders.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gotti.otherinbox.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gxuzi.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gynzy.at",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gynzy.es",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gynzy.eu",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gynzy.gr",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gynzy.info",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gynzy.lt",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gynzy.mobi",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gynzy.pl",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gynzy.ro",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "gynzy.sk",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "hg8n415.com",
+      "sources": ["emailondeck", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "hitzcart.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "homuno.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "hondsemi.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "hotbird.giize.com",
+      "sources": ["fakefilter", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "howovur.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "hrathletesd.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "hublinestream.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "humn.ws.gy",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "ifcoat.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "iirport.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "imail.edu.pl",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "inboxes.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "initwag.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "ip6.li",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "iwi.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "iwundar.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "javnoi.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "justnapa.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "juvintagew.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "kennedy808.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "kennyet.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "kir.ch.tc",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "kudimi.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "kweekendci.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "lcedaresf.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "letmeinonthis.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "librthly.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "lol.ovpn.to",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "lopl.co.cc",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "lrgrahamj.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "lubrorein.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mahmul.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mail.mezimages.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mail.zp.ua",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mail4-us.org",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "maildim.com",
+      "sources": ["fakefilter", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mailpwr.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mailzilla.orgmbx.cc",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "manybrain.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "materael.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "maximail.vip",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mcuma.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mega.zik.dj",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "megaradical.com",
+      "sources": ["fakefilter", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "membermail.net",
+      "sources": ["fakefilter", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "memoryence.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mimimail.me",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "modulesdsh.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mohemil.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "monugur.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "mtupu.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "nanana.uk",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "naqulu.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "ncordlessz.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "neclipspui.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "netcombase.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "neverbox.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "newtrea.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "niepodam.pl",
+      "sources": ["fakefilter", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "nigge.rs",
+      "sources": ["mattketmo", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "njxsquiltz.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "nmappingqk.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "nomail.xl.cx",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "nospam.ze.tc",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "nowni.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "nycemore.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "oabibleh.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "okayion.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "olive.edu.pl",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "omeie.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "openlinemail.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "otona.uk",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "pangtiin.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "phugruphy.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "pickmemail.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "ployerem.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "pngk.uk",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "privacylock.net",
+      "sources": ["fakefilter", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "pyjgoingtd.com",
+      "sources": ["emailondeck", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "qlillness.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "qperformsrx.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "quantyti.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "queuem.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "r8r4p0cb.com",
+      "sources": ["emailondeck", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "rainence.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "rapidletter.net",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "recursor.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "rescueence.com",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "rohoza.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "rpaymentov.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "ruffrey.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "seabakery.icu",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "semar.edu.pl",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sfxeur.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "shitware.nl",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sloveniakm.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "spambox.irishspringrealty.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "spamgourmet.com",
+      "sources": ["fakefilter", "unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "speed.1s.fr",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "spoofmail.es",
+      "sources": ["fakefilter", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "spoofmail.fr",
+      "sources": ["fakefilter", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sudolife.me",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sudolife.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sudomail.biz",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sudomail.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sudoverse.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sudoverse.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sudoweb.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sudoworld.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "sudoworld.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "syslinknet.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "tachnuqia.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "tasteofriver.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "temporarmail.edu.pl",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "tm2mail.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "tmailbox.site",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "tormails.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "townpostmail.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "trailtoppest.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "ugimail.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "usdatapoint.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "vfemail.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "viperace.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "w9y9640c.com",
+      "sources": ["emailondeck", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "wasteland.rfc822.org",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "webmail.igg.biz",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "webxio.pro",
+      "sources": ["fakefilter", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "wefjo.grn.cc",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "whanuvur.com",
+      "sources": ["fakefilter", "emailondeck"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "wisnick.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "x5a9m8ugq.com",
+      "sources": ["emailondeck", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "xmail.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "xrho.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "xwaretech.com",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "xwaretech.info",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "xwaretech.net",
+      "sources": ["unkn0w", "mattketmo"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "yalhethun.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "yevme.com",
+      "sources": ["fakefilter", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "zamaneta.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "zbock.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "zpapersek.com",
+      "sources": ["emailondeck", "unkn0w"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "zslsz.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "zwoho.com",
+      "sources": ["unkn0w", "castle"],
+      "note": "multi-source-curated"
+    },
+    {
+      "domain": "never-seen-rotator.example",
+      "sources": [],
+      "note": "mx-fixture-only"
+    }
+  ],
+  "mxFixtures": [
+    {
+      "domain": "dsmspaces.com",
+      "mxHosts": ["mail.wabblywabble.com"]
+    },
+    {
+      "domain": "10host.top",
+      "mxHosts": ["aero4.unstablemail.com"]
+    },
+    {
+      "domain": "36gmail.com",
+      "mxHosts": ["mx37.mb5p.com"]
+    },
+    {
+      "domain": "tatatutu.site",
+      "mxHosts": ["mx.add5000.com"]
+    },
+    {
+      "domain": "110mail.net",
+      "mxHosts": ["mx.powered.name"]
+    },
+    {
+      "domain": "never-seen-rotator.example",
+      "mxHosts": ["mx.add5000.com"]
+    }
+  ]
+}

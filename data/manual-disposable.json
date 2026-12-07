@@ -1,18 +1,33 @@
 {
-  "version": 2,
+  "version": 3,
   "description": "Hand-curated disposable domains that supplement (or temporarily patch gaps in) upstream lists. Kept small and reviewable. Each entry has provenance in data/manual-disposable-provenance.json.",
   "domains": [
+    "1sec-mail.com",
     "adb3s.com",
+    "altaddress.org",
     "emailnator.com",
     "emailnox.live",
+    "emailtemporario.xyz",
+    "firstmail.ltd",
+    "freedomainmail.com",
+    "getnada.net",
     "guerrillamail.info",
     "lebab.nl",
+    "mail1.io",
     "mailtiktoknew.us",
     "minuteinbox.com",
     "spamgourmet.com",
+    "temp-mail.io",
+    "temp-mail.net",
+    "tempinbox.xyz",
+    "tempm.com",
     "tempmail.com",
+    "tempmail.quest",
     "tempmailaddress.com",
     "tempmailo.com",
-    "throwaway.email"
+    "temporary-email.org",
+    "temprmail.com",
+    "throwaway.email",
+    "xxi2.com"
   ]
 }

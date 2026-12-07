@@ -17,6 +17,8 @@ const required = [
   'shared-infrastructure.json',
   'force-remove.json',
   'exceptions.json',
+  'wildcard-disposable.json',
+  'typo-domains.json',
 ] as const
 
 for (const file of required) {

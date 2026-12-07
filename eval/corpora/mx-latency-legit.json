@@ -1,0 +1,10 @@
+{
+  "n": 200,
+  "concurrency": 10,
+  "mxInducedFlags": 0,
+  "p50Ms": 268.74,
+  "p95Ms": 1391.81,
+  "p99Ms": 2500.95,
+  "maxMs": 2501,
+  "note": "Native resolveMx, concurrency 10, 200 Tranco 100k–1M hash-sample domains. mxInducedFlags must stay 0."
+}

@@ -3,7 +3,7 @@
   "harvestedAt": "2026-12-06",
   "positives": 29,
   "negatives": 20000,
-  "negativesPool": 107823,
+  "negativesPool": 107821,
   "tp": 29,
   "fp": 0,
   "tn": 20000,

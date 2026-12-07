@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "description": "Domains that must never be flagged disposable. Exact/parent match plus suffix entries (edu/gov/mil).",
   "domains": [
     "126.com",
@@ -32,6 +32,7 @@
     "fastmail.fm",
     "firemail.cc",
     "free.fr",
+    "gawab.com",
     "gmail.com",
     "gmx.at",
     "gmx.ch",
@@ -49,6 +50,7 @@
     "hotmail.com",
     "hotmail.de",
     "hotmail.fr",
+    "hotpop.com",
     "hushmail.com",
     "icloud.com",
     "ig.com.br",
@@ -63,6 +65,7 @@
     "live.com",
     "live.fr",
     "mac.com",
+    "mail.by",
     "mail.com",
     "mail.ru",
     "mailbox.org",
