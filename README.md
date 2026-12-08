@@ -97,7 +97,7 @@ await checkDoh('x@brand-new.xyz', { mx: true })
 ## Detection layers
 
 1. **Offline signals** — normalize → allowlist → relay → typo → static disposable (exact + parent/registrable walk; shared-infrastructure parents skipped).
-2. **Network signals** (`mx: true`) — relay MX infrastructure first (SimpleLogin / addy.io custom domains → `relay`), then exclusive MX host/IP fingerprint under a time budget. Fail-open on DNS errors. A lookups are parallel; DNS answers use a process-wide TTL cache by default.
+2. **Network signals** (`mx: true`) — relay MX infrastructure first (SimpleLogin / addy.io custom domains → `relay`), then exclusive MX host/IP fingerprint under a time budget. Curated MX seeds are **strong** only when they are the primary (lowest-preference) MX — a backup seed behind Google / Microsoft 365 / Zoho / Fastmail / Proton / iCloud / Yahoo is moderate and cannot disposable alone. Fail-open on DNS errors. A lookups are parallel; DNS answers use a process-wide TTL cache by default (~5 min for negative answers).
 3. **Optional weak heuristics** (`tld_prior` + `lexical`) — never disposable alone; may yield `suspicious`.
 4. **Combiner** — deterministic evidence → verdict (see Confidence above).
 
@@ -128,11 +128,13 @@ pnpm data:build-infra      # rebuild MX host/IP fingerprint
 pnpm data:guard            # CI collision checks
 pnpm eval:harvest          # pull live temp-mail domains (network)
 pnpm eval:fp-dns           # pinned DNS-snapshot FP gate
+pnpm eval:fp-mx            # in-sample 716 Tranco MX FP regression
+pnpm eval:fp-mx-live       # rotating date-seeded Tranco 100k–1M live DoH gate
 pnpm eval:temporal         # future-domain recall ≥ 50%
 pnpm eval:all              # curated + live + FP + holdout + DNS FP
 ```
 
-A weekly GitHub Action runs `data:update` and opens a PR (never auto-merges). The **harvester** daily workflow (see `harvester/`) scrapes / aggregates candidates and opens a **data review PR only** — it never publishes to npm. Harvester code is not part of the published package.
+A weekly GitHub Action runs `data:update` and opens a PR (never auto-merges). The **harvester** daily workflow (see `harvester/`) scrapes / aggregates candidates and opens a **data review PR only** — it never publishes to npm. Harvester code is not part of the published package. The **MX FP live** workflow (`.github/workflows/fp-mx-live.yml`) runs on PRs / main / daily schedule and is required for release confidence.
 
 ### Sources & licenses
 
@@ -168,6 +170,18 @@ CI fails on untriaged hits across:
 ### Bundle & latency
 
 Measured with `pnpm measure` after build. Core runtime dependency: **tldts** only (PSL + IDN).
+
+Independent DoH re-benchmark (2026-12-07, Cloudflare/Google, default 1.5 s budget, 400 never-queried Tranco domains):
+
+| Case                             | p50    | p95            | Notes                                                                        |
+| -------------------------------- | ------ | -------------- | ---------------------------------------------------------------------------- |
+| Cold legit (c=1)                 | ~72 ms | **~0.8–0.9 s** | Resolver-bound; budget clips the tail                                        |
+| Same domains repeated in-process | ~12 ms | ~187 ms        | Mixed; NODATA/no-MX were only cached 30 s before 0.3.1’s ~5 min negative TTL |
+| Cache hits only                  | —      | **&lt;1 ms**   | Warm process cache                                                           |
+
+Do **not** treat a tiny same-host sample (~88 ms p95) as the cold-path number — cold p95 on unseen domains is ~0.8–0.9 s.
+
+Published pack ships `dist/` only; JSON data is embedded once in the shared chunk (`index` / `doh` / `node` share it).
 
 ## Contributing
 

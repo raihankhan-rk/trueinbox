@@ -163,4 +163,6 @@ harvester/out/
 eval/corpora/dns-snapshots/infra-build-cache.json
 eval/corpora/dns-snapshots/fp-dns-report.json
 eval/corpora/dns-snapshots/fpmx-regression-report.json
+eval/corpora/dns-snapshots/fpmx-live-report.json
+eval/corpora/tranco-top-1m.csv
 

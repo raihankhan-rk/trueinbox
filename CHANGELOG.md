@@ -2,11 +2,13 @@
 
 ## 0.3.1 — 2026-12-07
 
-Fixes from an independent 0.3.0 benchmark (MX false positives, subdomain regression, unreachable `suspicious`, latency, pack size).
+Fixes from independent 0.3.0 / 0.3.1 re-benchmarks (MX false positives, subdomain regression, unreachable `suspicious`, latency docs, pack size).
 
 ### Detection
 
 - **Stricter MX fingerprint**: clusters must be exclusive vs a pinned legit MX snapshot; shared hosting / spam gateways / registrar mail excluded via expanded `shared-mx.json`. Non-exclusive host matches are moderate (and omitted from shipped `infra.json`).
+- **Primary-MX seed rule**: curated `mx-hosts` seeds are `strong` only when they are among the lowest-preference MX records (or no mainstream provider is primary). A burner seed that appears only as a backup behind Google / Microsoft 365 / Zoho / Fastmail / Proton / iCloud / Yahoo is `moderate` and cannot disposable alone. Regression: `pnm.ac.id`.
+- **Restored exclusive burner infra** (0 legit flags across ~475k in the re-benchmark): `mail.donthateanyone.com`, IPs `87.98.164.155` / `159.195.62.192`, `mail.annnekkk.com`, `email-fake.com`, `mx.smtp.dev`, `mx.trashmailr.com` (also matches `mx.trashmailr.com.<domain>`).
 - **Reserved IPs rejected** structurally (loopback / private / link-local / CGNAT / multicast) in builder + runtime — fixes `127.0.0.1` fingerprint hits.
 - **Parent-domain matching restored** against the static disposable list (0.1.0 behaviour), with allowlist still winning and shared-infrastructure parents never matching.
 - **Relay MX infrastructure**: SimpleLogin / addy.io custom domains classify as `relay` (`data/relay-mx.json`), not disposable.
@@ -15,13 +17,15 @@ Fixes from an independent 0.3.0 benchmark (MX false positives, subdomain regress
 
 ### Performance / pack
 
-- Parallel MX-host A lookups; process-wide DNS cache with positive + negative TTL (default, no caller wiring).
+- Parallel MX-host A lookups; process-wide DNS cache with positive TTL and **~5 min negative TTL** (NODATA / NXDOMAIN / error; respects SOA minimum when DoH provides it).
 - DoH maps SERVFAIL to `error` (fail-open), not `nodata`.
-- Compact `infra.json`; npm `files` trimmed to runtime data only; tsup code-splitting for shared chunks.
+- Cold DoH p95 on unseen legit domains is about **0.8–0.9 s** under the 1.5 s budget (resolver-bound); warm repeats in-process are typically **&lt;1 ms** when cached. Mixed-run p95 around **187 ms** reflected the previous 30 s negative-cache window.
+- Compact `infra.json`; npm `files` ships `dist/` only (data embedded once via tsup splitting across `index` / `doh` / `node`).
 
 ### CI
 
-- New out-of-sample MX FP regression gate (`pnpm eval:fp-mx`, 716 Tranco benchmark FPs).
+- In-sample MX FP regression gate (`pnpm eval:fp-mx`, 716 Tranco benchmark FPs).
+- **Rotating out-of-sample gate** (`pnpm eval:fp-mx-live` / `.github/workflows/fp-mx-live.yml`): date-seeded Tranco ranks 100k–1M slice resolved live via DoH.
 - Subdomain parent-walk recall fixture (≥95% of sampled 0.1.0 hits).
 
 ## 0.3.0 — 2026-12-06

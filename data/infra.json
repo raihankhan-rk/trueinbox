@@ -1,11 +1,11 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-07",
-  "description": "Burner MX host/IP fingerprint (≥3 listed domains/host, shared-mx excluded, reserved IPs rejected, exclusive vs legit MX snapshot). Built by scripts/build-infra.ts.",
+  "version": 3,
+  "updatedAt": "2026-12-08",
+  "description": "Burner MX host/IP fingerprint (\u22653 listed domains/host, shared-mx excluded, reserved IPs rejected, exclusive vs legit MX snapshot). Built by scripts/build-infra.ts.",
   "minSeen": 3,
-  "clusterCount": 29,
-  "hostCount": 29,
-  "ipCount": 20,
+  "clusterCount": 36,
+  "hostCount": 34,
+  "ipCount": 22,
   "clusters": [
     {
       "id": "215.im",
@@ -46,6 +46,16 @@
       "reviewed": true,
       "exclusive": true,
       "provenance": "mx-hosts-seed"
+    },
+    {
+      "id": "email-fake.com",
+      "hosts": ["email-fake.com"],
+      "suffixes": ["email-fake.com"],
+      "ips": [],
+      "seen": 10,
+      "reviewed": true,
+      "exclusive": true,
+      "provenance": "benchmark-restore-0.3.1: emailfake family MX; 0 legit flags"
     },
     {
       "id": "email.xgmail.bond",
@@ -106,6 +116,46 @@
       "reviewed": true,
       "exclusive": true,
       "provenance": "list+dns"
+    },
+    {
+      "id": "ip:159.195.62.192",
+      "hosts": [],
+      "suffixes": [],
+      "ips": ["159.195.62.192"],
+      "seen": 16,
+      "reviewed": true,
+      "exclusive": true,
+      "provenance": "benchmark-restore-0.3.1: exclusive burner IP; 0 legit flags"
+    },
+    {
+      "id": "ip:87.98.164.155",
+      "hosts": [],
+      "suffixes": [],
+      "ips": ["87.98.164.155"],
+      "seen": 19,
+      "reviewed": true,
+      "exclusive": true,
+      "provenance": "benchmark-restore-0.3.1: exclusive burner IP; 0 legit flags"
+    },
+    {
+      "id": "mail.annnekkk.com",
+      "hosts": ["mail.annnekkk.com"],
+      "suffixes": ["annnekkk.com", "mail.annnekkk.com"],
+      "ips": [],
+      "seen": 15,
+      "reviewed": true,
+      "exclusive": true,
+      "provenance": "benchmark-restore-0.3.1: 0 legit flags across ~475k"
+    },
+    {
+      "id": "mail.donthateanyone.com",
+      "hosts": ["mail.donthateanyone.com"],
+      "suffixes": ["donthateanyone.com", "mail.donthateanyone.com"],
+      "ips": [],
+      "seen": 21,
+      "reviewed": true,
+      "exclusive": true,
+      "provenance": "benchmark-restore-0.3.1: boomlify; 0 legit flags across ~475k"
     },
     {
       "id": "mail.duckmail.sbs",
@@ -176,6 +226,26 @@
       "reviewed": true,
       "exclusive": true,
       "provenance": "list+dns"
+    },
+    {
+      "id": "mx.smtp.dev",
+      "hosts": ["mx.smtp.dev"],
+      "suffixes": ["smtp.dev", "mx.smtp.dev"],
+      "ips": [],
+      "seen": 10,
+      "reviewed": true,
+      "exclusive": true,
+      "provenance": "benchmark-restore-0.3.1: mail.tm/mail.gw; \u22641 ambiguous legit across 475k"
+    },
+    {
+      "id": "mx.trashmailr.com",
+      "hosts": ["mx.trashmailr.com"],
+      "suffixes": ["trashmailr.com", "mx.trashmailr.com"],
+      "ips": [],
+      "seen": 9,
+      "reviewed": true,
+      "exclusive": true,
+      "provenance": "benchmark-restore-0.3.1: tempr.email custom domains; also matched via *.mx.trashmailr.com.* infix"
     },
     {
       "id": "mx.unblock.news",

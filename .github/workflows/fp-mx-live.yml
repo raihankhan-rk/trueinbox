@@ -1,0 +1,50 @@
+name: MX FP live (out-of-sample)
+
+# Required for release confidence. Uses live DoH against a date-seeded Tranco
+# slice (ranks 100k–1M). Does NOT publish to npm. Failures are loud.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '27 5 * * *'
+  workflow_dispatch:
+
+jobs:
+  fp-mx-live:
+    name: Rotating Tranco MX FP gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm build
+
+      - name: Live out-of-sample MX FP gate
+        env:
+          FP_MX_LIVE_SAMPLE: '2000'
+          FP_MX_LIVE_MAX_FP: '2'
+          FP_MX_LIVE_MAX_RATE: '0.0001'
+          FP_MX_LIVE_TIMEOUT_MS: '2000'
+          FP_MX_LIVE_CONCURRENCY: '20'
+        run: pnpm eval:fp-mx-live
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fpmx-live-report
+          path: eval/corpora/dns-snapshots/fpmx-live-report.json
+          retention-days: 14

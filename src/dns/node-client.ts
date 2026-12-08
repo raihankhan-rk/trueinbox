@@ -38,11 +38,11 @@ export function createNodeDnsClient(): DnsClient {
     async mx(domain: string, signal?: AbortSignal): Promise<DnsMxResult> {
       try {
         const records = await withAbort(resolver.resolveMx(domain), signal)
-        const hosts = records
-          .sort((a, b) => a.priority - b.priority)
-          .map((r) => r.exchange.replace(/\.$/, '').toLowerCase())
+        const sorted = [...records].sort((a, b) => a.priority - b.priority)
+        const hosts = sorted.map((r) => r.exchange.replace(/\.$/, '').toLowerCase())
+        const priorities = sorted.map((r) => r.priority)
         if (!hosts.length) return { status: 'nodata', hosts: [] }
-        return { status: 'ok', hosts }
+        return { status: 'ok', hosts, priorities }
       } catch (err) {
         const code =
           err && typeof err === 'object' && 'code' in err

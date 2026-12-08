@@ -193,9 +193,14 @@ export type DnsMxStatus = 'ok' | 'nodata' | 'nxdomain' | 'error'
 
 export interface DnsMxResult {
   status: DnsMxStatus
+  /** MX exchange hosts, sorted by ascending preference (primary first). */
   hosts: string[]
+  /** Parallel preference values for `hosts` when known (same order). */
+  priorities?: number[]
   ttl?: number
   detail?: string
+  /** SOA minimum / negative TTL hint in seconds when the resolver provides one. */
+  negativeTtl?: number
 }
 
 export interface DnsAResult {
@@ -203,6 +208,8 @@ export interface DnsAResult {
   ips: string[]
   ttl?: number
   detail?: string
+  /** SOA minimum / negative TTL hint in seconds when the resolver provides one. */
+  negativeTtl?: number
 }
 
 /**

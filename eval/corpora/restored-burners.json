@@ -1,0 +1,46 @@
+{
+  "description": "Recall fixtures for exclusive burner MX/IP restored in 0.3.1 after over-pruning. Provenance: independent re-benchmark (0 legit flags across ~475k; ~100 known-burner catches recovered).",
+  "updatedAt": "2026-12-08",
+  "hosts": [
+    {
+      "mx": "mail.donthateanyone.com",
+      "family": "boomlify",
+      "provenance": "benchmark-restore-0.3.1; 0 legit flags"
+    },
+    {
+      "mx": "mail.annnekkk.com",
+      "family": "annnekkk",
+      "provenance": "benchmark-restore-0.3.1; 0 legit flags"
+    },
+    {
+      "mx": "email-fake.com",
+      "family": "emailfake",
+      "provenance": "benchmark-restore-0.3.1; 0 legit flags"
+    },
+    {
+      "mx": "mx.smtp.dev",
+      "family": "mail.tm / mail.gw",
+      "provenance": "benchmark-restore-0.3.1; ≤1 ambiguous legit"
+    },
+    {
+      "mx": "mx.trashmailr.com",
+      "family": "tempr.email",
+      "provenance": "benchmark-restore-0.3.1; also mx.trashmailr.com.<domain>"
+    },
+    {
+      "mx": "mx.trashmailr.com.example-customer.test",
+      "family": "tempr.email custom infix",
+      "provenance": "suffix/infix form used by tempr.email custom domains"
+    }
+  ],
+  "ips": [
+    {
+      "ip": "87.98.164.155",
+      "provenance": "benchmark-restore-0.3.1; exclusive burner IP; 0 legit flags"
+    },
+    {
+      "ip": "159.195.62.192",
+      "provenance": "benchmark-restore-0.3.1; exclusive burner IP; 0 legit flags"
+    }
+  ]
+}

@@ -37,7 +37,13 @@ export function adaptMxResolver(resolver: MxResolver): DnsClient {
       try {
         const hosts = await withAbort(resolver(domain), signal)
         if (!hosts.length) return { status: 'nodata', hosts: [] }
-        return { status: 'ok', hosts: hosts.map((h) => h.replace(/\.$/, '').toLowerCase()) }
+        const normalized = hosts.map((h) => h.replace(/\.$/, '').toLowerCase())
+        // Legacy resolvers return preference order; synthesize ascending priorities.
+        return {
+          status: 'ok',
+          hosts: normalized,
+          priorities: normalized.map((_, i) => i),
+        }
       } catch (err) {
         const code =
           err && typeof err === 'object' && 'code' in err

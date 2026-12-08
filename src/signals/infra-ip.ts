@@ -40,11 +40,11 @@ export const infraIpSignal: Signal = {
           const ttlMs =
             result.status === 'ok'
               ? Math.min(300_000, Math.max(5_000, (result.ttl ?? 60) * 1000))
-              : 30_000
+              : 300_000 // negative cache ~5 min
           void ctx.cache.set(cacheKey, { ips, status: result.status }, ttlMs)
           return ips
         } catch {
-          void ctx.cache.set(cacheKey, { ips: [], status: 'error' }, 15_000)
+          void ctx.cache.set(cacheKey, { ips: [], status: 'error' }, 300_000)
           return []
         }
       }),
