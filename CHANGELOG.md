@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.4.0 — 2026-12-08
+
+Accuracy and docs polish from independent re-benchmarks of 0.3.1 / main and PR #7.
+
+### Detection
+
+- **`mx.smtp.dev` demoted**: smtp.dev sells custom-domain hosting, so the host is not exclusive. Matching `smtp.dev` / `mx.smtp.dev` is **moderate at most** (cannot return `disposable` alone) unless the checked domain is the provider’s own `smtp.dev` / `*.smtp.dev` or the MX uses an `mx.smtp.dev.<domain>` infix. Regression: `whiteinet.click` (confirmed FP in Tranco 220k), `kompot69.ru`, `a3software.com` → not disposable. Known mail.tm / mail.gw burners remain on the static list.
+- **`mail.akses.email` demoted** (same rule): akses.email Premium offers custom/private domains (MX + TXT). Bare `mail.akses.email` is moderate-only. Public temp-mail domains from the address menu / `/api/domains/search` are on the static list (`data/akses-domains.json`, ~164 domains); refresh with `pnpm data:harvest-akses`. Cloudflare email routing stays unfingerprinted.
+- **`mb1p.com` / `m1bp.com`**: kept as intentional seeds. Documented: in a **130,374**-domain real-world pass, **11** flags were parked / suspended / unverifiable.
+
+### Docs / API
+
+- README quick start leads with `trueinbox/doh` + `{ mx: true }` (Node + edge); offline/list-only is second. Notes that `/doh` and `/node` need **≥ 0.4.0**.
+- Main-entry `{ mx: true }` without DNS throws an actionable error naming `trueinbox/doh` / `trueinbox/node`.
+- [BENCHMARKS.md](./BENCHMARKS.md) holds measured tables (sample sizes, latency). Latency: cold DoH p95 ~0.75 s; repeat-in-process p95 ~120 ms; &lt;1 ms only for cache hits with no DNS lookup.
+
+### CI
+
+- Rulebook coverage for smtp.dev / akses moderate-only (incl. hypothetical custom domain), static akses menu domains, main-entry MX error text, Cloudflare non-fingerprint.
+
 ## 0.3.1 — 2026-12-07
 
 Fixes from independent 0.3.0 / 0.3.1 re-benchmarks (MX false positives, subdomain regression, unreachable `suspicious`, latency docs, pack size).

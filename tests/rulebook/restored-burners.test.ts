@@ -6,7 +6,6 @@ describe('restored exclusive burner MX / IP (0.3.1)', () => {
     { label: 'boomlify', hosts: ['mail.donthateanyone.com'] },
     { label: 'annnekkk', hosts: ['mail.annnekkk.com'] },
     { label: 'email-fake', hosts: ['email-fake.com'] },
-    { label: 'mail.tm smtp.dev', hosts: ['mx.smtp.dev'] },
     { label: 'tempr.email trashmailr', hosts: ['mx.trashmailr.com'] },
     {
       label: 'tempr.email custom infix',
@@ -24,6 +23,16 @@ describe('restored exclusive burner MX / IP (0.3.1)', () => {
       expect(r.confidence).toBe('likely')
     })
   }
+
+  it('smtp.dev MX alone is no longer exclusive (see smtp-dev-moderate tests)', async () => {
+    // Unique domain: process DNS cache keys on domain, so reuse of
+    // never-listed-restored.test would still see the earlier boomlify MX answer.
+    const r = await check('u@never-listed-smtp-demote.test', {
+      mx: true,
+      mxResolver: async () => ['mx.smtp.dev'],
+    })
+    expect(r.verdict).not.toBe('disposable')
+  })
 
   it('catches restored exclusive IP 159.195.62.192', async () => {
     const r = await check('u@never-listed-ip.test', {

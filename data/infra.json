@@ -1,11 +1,11 @@
 {
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-12-08",
-  "description": "Burner MX host/IP fingerprint (\u22653 listed domains/host, shared-mx excluded, reserved IPs rejected, exclusive vs legit MX snapshot). Built by scripts/build-infra.ts.",
+  "description": "Burner MX host/IP fingerprint (≥3 listed domains/host, shared-mx excluded, reserved IPs rejected, exclusive vs legit MX snapshot). Built by scripts/build-infra.ts.",
   "minSeen": 3,
-  "clusterCount": 36,
-  "hostCount": 34,
-  "ipCount": 22,
+  "clusterCount": 37,
+  "hostCount": 35,
+  "ipCount": 18,
   "clusters": [
     {
       "id": "215.im",
@@ -138,6 +138,16 @@
       "provenance": "benchmark-restore-0.3.1: exclusive burner IP; 0 legit flags"
     },
     {
+      "id": "mail.akses.email",
+      "hosts": ["mail.akses.email"],
+      "suffixes": ["mail.akses.email"],
+      "ips": [],
+      "seen": 142,
+      "reviewed": true,
+      "exclusive": false,
+      "provenance": "0.4.0: akses.email Premium offers custom/private domains (MX+TXT verify). mail.akses.email alone is moderate — cannot disposable without corroboration. Public temp-mail domains shipped in data/akses-domains.json / disposable.json. Parent akses.email uses Cloudflare email routing (not fingerprinted)."
+    },
+    {
       "id": "mail.annnekkk.com",
       "hosts": ["mail.annnekkk.com"],
       "suffixes": ["annnekkk.com", "mail.annnekkk.com"],
@@ -234,8 +244,8 @@
       "ips": [],
       "seen": 10,
       "reviewed": true,
-      "exclusive": true,
-      "provenance": "benchmark-restore-0.3.1: mail.tm/mail.gw; \u22641 ambiguous legit across 475k"
+      "exclusive": false,
+      "provenance": "0.4.0: smtp.dev sells custom-domain hosting — mx.smtp.dev alone is moderate (cannot disposable without corroboration). Strong only for provider-own domain smtp.dev or mx.smtp.dev.<domain> infix. Known mail.tm/mail.gw burners stay on the static list. FP examples: whiteinet.click (live VPN), kompot69.ru, a3software.com."
     },
     {
       "id": "mx.trashmailr.com",

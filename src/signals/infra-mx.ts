@@ -63,7 +63,8 @@ export const infraMxSignal: Signal = {
 
     // Seed / pattern match against the *full* preference-ordered host list
     // (before shared filtering) so a Google primary + burner backup is visible.
-    const legacy = matchLegacyMxHost(mx.hosts, mx.priorities)
+    const matchOpts = { emailDomain: ctx.domain }
+    const legacy = matchLegacyMxHost(mx.hosts, mx.priorities, matchOpts)
     if (legacy) {
       return [
         {
@@ -79,7 +80,7 @@ export const infraMxSignal: Signal = {
       ]
     }
 
-    const clustered = matchInfraMx(mx.hosts, mx.priorities)
+    const clustered = matchInfraMx(mx.hosts, mx.priorities, matchOpts)
     if (clustered) {
       return [
         {

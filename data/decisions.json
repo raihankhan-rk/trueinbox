@@ -56,19 +56,19 @@
     },
     {
       "domain": "mail-tester.com",
-      "reason": "Spam/deliverability testing product \u2014 not disposable mail. force-remove."
+      "reason": "Spam/deliverability testing product — not disposable mail. force-remove."
     },
     {
       "domain": "webhook.site",
-      "reason": "HTTP webhook debugging tool \u2014 not disposable mail. force-remove."
+      "reason": "HTTP webhook debugging tool — not disposable mail. force-remove."
     },
     {
       "domain": "yourdomain.com",
-      "reason": "Placeholder domain with Google MX \u2014 not disposable mail. force-remove."
+      "reason": "Placeholder domain with Google MX — not disposable mail. force-remove."
     },
     {
       "domain": "bugmenot.com",
-      "reason": "Shared-password cheat site \u2014 not disposable mail. force-remove."
+      "reason": "Shared-password cheat site — not disposable mail. force-remove."
     },
     {
       "domain": "vpn64.de",
@@ -76,99 +76,99 @@
     },
     {
       "domain": "mail.by",
-      "reason": "Major Belarusian freemail \u2014 allowlisted (kernel corpus FP)."
+      "reason": "Major Belarusian freemail — allowlisted (kernel corpus FP)."
     },
     {
       "domain": "gawab.com",
-      "reason": "Defunct real freemail \u2014 allowlisted (kernel corpus FP)."
+      "reason": "Defunct real freemail — allowlisted (kernel corpus FP)."
     },
     {
       "domain": "hotpop.com",
-      "reason": "Defunct real freemail \u2014 allowlisted (Enron/kernel FP)."
+      "reason": "Defunct real freemail — allowlisted (Enron/kernel FP)."
     },
     {
       "domain": "express.net.ua",
-      "reason": "Ukrainian ISP \u2014 force-remove (Tranco 1M FP)."
+      "reason": "Ukrainian ISP — force-remove (Tranco 1M FP)."
     },
     {
       "domain": "infocom.zp.ua",
-      "reason": "Ukrainian ISP \u2014 force-remove (Tranco 1M FP)."
+      "reason": "Ukrainian ISP — force-remove (Tranco 1M FP)."
     },
     {
       "domain": "kd2.org",
-      "reason": "Real association site \u2014 force-remove (Tranco 1M FP)."
+      "reason": "Real association site — force-remove (Tranco 1M FP)."
     },
     {
       "domain": "punkass.com",
-      "reason": "Real freemail family \u2014 force-remove (SpamAssassin ham FP)."
+      "reason": "Real freemail family — force-remove (SpamAssassin ham FP)."
     },
     {
       "domain": "in-ulm.de",
-      "reason": "Local mail host; parent-match FP on manchmal.in-ulm.de \u2014 force-remove."
+      "reason": "Local mail host; parent-match FP on manchmal.in-ulm.de — force-remove."
     },
     {
       "domain": "nowhere.org",
-      "reason": "Parent-match FP on basil.nowhere.org \u2014 force-remove."
+      "reason": "Parent-match FP on basil.nowhere.org — force-remove."
     },
     {
       "domain": "e-mail.com",
-      "reason": "Parent-match FP on aep.e-mail.com (Enron) \u2014 force-remove."
+      "reason": "Parent-match FP on aep.e-mail.com (Enron) — force-remove."
     },
     {
       "domain": "usa.cc",
-      "reason": "Free-subdomain parent \u2192 shared-infrastructure."
+      "reason": "Free-subdomain parent → shared-infrastructure."
     },
     {
       "domain": "cu.cc",
-      "reason": "Free-subdomain parent \u2192 shared-infrastructure."
+      "reason": "Free-subdomain parent → shared-infrastructure."
     },
     {
       "domain": "flu.cc",
-      "reason": "Free-subdomain parent \u2192 shared-infrastructure."
+      "reason": "Free-subdomain parent → shared-infrastructure."
     },
     {
       "domain": "biz.st",
-      "reason": "Free-subdomain parent \u2192 shared-infrastructure."
+      "reason": "Free-subdomain parent → shared-infrastructure."
     },
     {
       "domain": "pe.hu",
-      "reason": "Free-subdomain parent \u2192 shared-infrastructure."
+      "reason": "Free-subdomain parent → shared-infrastructure."
     },
     {
       "domain": "bot.cd",
-      "reason": "Free-subdomain parent \u2192 shared-infrastructure."
+      "reason": "Free-subdomain parent → shared-infrastructure."
     },
     {
       "domain": "fr.cr",
-      "reason": "Free-subdomain parent \u2192 shared-infrastructure."
+      "reason": "Free-subdomain parent → shared-infrastructure."
     },
     {
       "domain": "bbroot.com",
-      "reason": "Free-subdomain parent \u2192 shared-infrastructure."
+      "reason": "Free-subdomain parent → shared-infrastructure."
     },
     {
       "domain": "gmial.com",
-      "reason": "Typosquat \u2192 typo-domains.json."
+      "reason": "Typosquat → typo-domains.json."
     },
     {
       "domain": "hotmial.com",
-      "reason": "Typosquat \u2192 typo-domains.json."
+      "reason": "Typosquat → typo-domains.json."
     },
     {
       "domain": "mailshell.com",
-      "reason": "Appears in SpamAssassin ham; Mailshell filter/alias product \u2014 not a public temp-mail signup service. force-remove to avoid corpus FP."
+      "reason": "Appears in SpamAssassin ham; Mailshell filter/alias product — not a public temp-mail signup service. force-remove to avoid corpus FP."
     },
     {
       "domain": "netmails.com",
-      "reason": "Appears in Enron corpus; free-mail style domain \u2014 ambiguous but treated as FP risk. force-remove."
+      "reason": "Appears in Enron corpus; free-mail style domain — ambiguous but treated as FP risk. force-remove."
     },
     {
       "domain": "spamcon.org",
-      "reason": "Appears in SpamAssassin ham with own MX; org mailing-list domain \u2014 force-remove."
+      "reason": "Appears in SpamAssassin ham with own MX; org mailing-list domain — force-remove."
     },
     {
       "domain": "zzz.com",
-      "reason": "Appears in Enron corpus as a real 2001 mailbox; personal/Hostinger today \u2014 force-remove."
+      "reason": "Appears in Enron corpus as a real 2001 mailbox; personal/Hostinger today — force-remove."
     }
   ],
   "kept_specific_subdomains": [
@@ -250,7 +250,7 @@
   "mx_fingerprint_additions": [
     {
       "hosts": ["generator.email", "emailfake.com", "fex.plus", "mx.fex.plus", "mailto.plus"],
-      "reason": "Browser harvest 2026-12-06: rotating domains khamu.me / quinz.me / mailto.plus point MX at these shared burner hosts \u2014 catches brand-new rotations before the domain list updates."
+      "reason": "Browser harvest 2026-12-06: rotating domains khamu.me / quinz.me / mailto.plus point MX at these shared burner hosts — catches brand-new rotations before the domain list updates."
     }
   ],
   "browser_blind_2026_12_06": {
@@ -263,15 +263,15 @@
     "manual_additions_after_blind": [
       {
         "domain": "mailtiktoknew.us",
-        "reason": "Blind list miss; MX\u2192emailfake.com"
+        "reason": "Blind list miss; MX→emailfake.com"
       },
       {
         "domain": "lebab.nl",
-        "reason": "Blind list miss; MX\u2192generator.email"
+        "reason": "Blind list miss; MX→generator.email"
       },
       {
         "domain": "adb3s.com",
-        "reason": "Blind list miss; MX\u2192generator.email"
+        "reason": "Blind list miss; MX→generator.email"
       },
       {
         "domain": "emailnox.live",
@@ -293,7 +293,7 @@
   "allowlist_additions_round2": [
     {
       "group": "privacy_long_lived",
-      "reason": "Long-lived mailbox / privacy providers \u2014 never disposable."
+      "reason": "Long-lived mailbox / privacy providers — never disposable."
     },
     {
       "group": "regional_consumer_isp",
@@ -309,7 +309,7 @@
   "v0_2_0": {
     "parent_matching": "Disposable parent/registrable walk restricted to wildcard-disposable.json; exact hostname match otherwise.",
     "mx_hosts_verified": "add5000.com + 40+ burner MX hosts verified via live DNS against holdout clusters (0 Tranco MX hits).",
-    "sources": "Added gated curated sources: 7c/fakefilter, emailondeck, unkn0w, MattKetmo, castle. Multi-source \u22652 agreement; Tranco-100k gated.",
+    "sources": "Added gated curated sources: 7c/fakefilter, emailondeck, unkn0w, MattKetmo, castle. Multi-source ≥2 agreement; Tranco-100k gated.",
     "typo_reason": "New reason code typo_domain for provider misspellings.",
     "mx_api": "mxTimeoutMs (default 2500); reasons nxdomain / mx_lookup_failed; unmatched MX confidence demoted to likely."
   },
@@ -327,5 +327,21 @@
     ],
     "relay_added": ["33mail.com"],
     "notes": "33mail.com classified as relay (alias-forwarding), not disposable. Ambiguous Tranco keep-disposable entries removed pending evidence they are throwaway."
+  },
+  "v0_4_0": {
+    "summary": "smtp.dev + mail.akses.email moderate-only (custom-domain hosting); akses public menu on static list; docs/API polish.",
+    "smtp_dev": "mx.smtp.dev cannot disposable alone. Strong only for provider-own smtp.dev or mx.smtp.dev.<domain> infix. Fixes whiteinet.click FP.",
+    "akses_email": {
+      "seed": "mail.akses.email",
+      "decision": "moderate-only (not exclusive)",
+      "why": "Premium custom/private domains verified by MX+TXT on akses.email docs/terms.",
+      "static": "data/akses-domains.json harvested from public menu + /api/domains/search; merge via pnpm data:harvest-akses --merge",
+      "cloudflare": "Parent akses.email uses Cloudflare email routing — never fingerprinted"
+    },
+    "mb1p_m1bp": {
+      "seeds": ["mb1p.com", "m1bp.com"],
+      "decision": "keep",
+      "why": "130,374 real-world domains → 11 flags, all parked/suspended/unverifiable"
+    }
   }
 }

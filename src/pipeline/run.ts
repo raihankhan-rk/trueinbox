@@ -73,7 +73,7 @@ export async function runPipeline(
   if (options.mx && !dns) {
     if (timer) clearTimeout(timer)
     throw new Error(
-      'MX checks require network.dns, options.mxResolver, or import check from "trueinbox/node" / "trueinbox/doh"',
+      'check(..., { mx: true }) needs a DNS client. Import check from "trueinbox/doh" (Node + edge) or "trueinbox/node" (Node OS resolver), or pass network.dns / mxResolver. The main "trueinbox" entry is offline/list-only unless you inject DNS. Requires trueinbox@0.4.0+ for /doh and /node exports.',
     )
   }
 

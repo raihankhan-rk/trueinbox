@@ -266,7 +266,61 @@ export function matchBurnerMxPattern(host: string): string | null {
   if (h === 'mx.trashmailr.com' || h.endsWith('.mx.trashmailr.com')) return 'mx.trashmailr.com'
   // Infix form: mx.trashmailr.com.example.com
   if (h.includes('.trashmailr.com.') || h.startsWith('trashmailr.com.')) return 'trashmailr.com'
+  // smtp.dev custom-domain infix (when used): mx.smtp.dev.<customer-domain>
+  if (h.startsWith('mx.smtp.dev.') && h !== 'mx.smtp.dev') return 'mx.smtp.dev'
+  if (h.includes('.smtp.dev.') && !h.endsWith('.smtp.dev')) return 'smtp.dev'
   return null
+}
+
+/**
+ * Custom-domain mailbox hosts: the MX is offered to third-party domains, so a
+ * bare seed match is moderate unless the email is on the provider's own domain
+ * or the MX uses a provider-specific infix form.
+ */
+const CUSTOM_DOMAIN_MX_SEEDS = new Set(['smtp.dev', 'mx.smtp.dev', 'mail.akses.email'])
+
+export function isCustomDomainMxSeed(matched: string): boolean {
+  return CUSTOM_DOMAIN_MX_SEEDS.has(matched.toLowerCase())
+}
+
+/** @deprecated Use isCustomDomainMxSeed */
+export function isSmtpDevSeed(matched: string): boolean {
+  const m = matched.toLowerCase()
+  return m === 'smtp.dev' || m === 'mx.smtp.dev'
+}
+
+export function isSmtpDevProviderDomain(domain: string | null | undefined): boolean {
+  if (!domain) return false
+  const d = domain.replace(/\.$/, '').toLowerCase()
+  return d === 'smtp.dev' || d.endsWith('.smtp.dev')
+}
+
+export function isAksesProviderDomain(domain: string | null | undefined): boolean {
+  if (!domain) return false
+  const d = domain.replace(/\.$/, '').toLowerCase()
+  return d === 'akses.email' || d.endsWith('.akses.email')
+}
+
+export function isSmtpDevInfixHost(host: string): boolean {
+  const h = host.replace(/\.$/, '').toLowerCase()
+  if (!h || h === 'mx.smtp.dev' || h === 'smtp.dev') return false
+  return h.startsWith('mx.smtp.dev.') || (h.includes('.smtp.dev.') && !h.endsWith('.smtp.dev'))
+}
+
+function customDomainSeedAllowsStrong(
+  matched: string,
+  host: string,
+  emailDomain?: string | null,
+): boolean {
+  const m = matched.toLowerCase()
+  if (m === 'smtp.dev' || m === 'mx.smtp.dev') {
+    return isSmtpDevInfixHost(host) || isSmtpDevProviderDomain(emailDomain)
+  }
+  if (m === 'mail.akses.email') {
+    // No infix form; Premium custom domains use the customer's own name.
+    return isAksesProviderDomain(emailDomain)
+  }
+  return false
 }
 
 function seedMatchForHost(host: string): string | null {
@@ -277,7 +331,9 @@ function seedMatchForHost(host: string): string | null {
     patterned &&
     (disposableMxHosts.has(patterned) ||
       patterned === 'trashmailr.com' ||
-      patterned === 'mx.trashmailr.com')
+      patterned === 'mx.trashmailr.com' ||
+      patterned === 'smtp.dev' ||
+      patterned === 'mx.smtp.dev')
   ) {
     return patterned
   }
@@ -298,13 +354,24 @@ export interface LegacyMxMatch {
   strength: 'strong' | 'moderate'
 }
 
+export interface MxMatchOptions {
+  /** Email domain under check — needed for provider-own-domain seed exceptions. */
+  emailDomain?: string | null
+}
+
 /**
  * Curated mx-hosts.json match.
  * Strong only when the matched seed is among the primary (lowest-preference) MX
  * records, or when no mainstream provider is primary. A seed that appears only
  * as a backup behind Google/Microsoft/… is moderate (cannot disposable alone).
+ * Custom-domain hosts (`smtp.dev`, `mail.akses.email`) are moderate-only unless
+ * the email is on the provider's own domain or (smtp.dev) uses an infix MX.
  */
-export function matchLegacyMxHost(hosts: string[], priorities?: number[]): LegacyMxMatch | null {
+export function matchLegacyMxHost(
+  hosts: string[],
+  priorities?: number[],
+  opts?: MxMatchOptions,
+): LegacyMxMatch | null {
   if (!hosts.length) return null
   const normalized = hosts.map((h) => h.replace(/\.$/, '').toLowerCase())
   const pris =
@@ -326,7 +393,14 @@ export function matchLegacyMxHost(hosts: string[], priorities?: number[]): Legac
     })
     // Also treat as primary if this host itself has min preference.
     const thisIsPrimary = pris[i] === minPri
-    const strong = thisIsPrimary || seedIsPrimary || !primaryIsMainstream
+    let strong = thisIsPrimary || seedIsPrimary || !primaryIsMainstream
+    if (
+      strong &&
+      isCustomDomainMxSeed(matched) &&
+      !customDomainSeedAllowsStrong(matched, host, opts?.emailDomain)
+    ) {
+      strong = false
+    }
     return {
       mxHost: host,
       matched,
@@ -345,6 +419,7 @@ export function matchMxHost(hosts: string[]): { mxHost: string; matched: string 
 export function matchInfraMx(
   hosts: string[],
   priorities?: number[],
+  opts?: MxMatchOptions,
 ): {
   mxHost: string
   matched: string
@@ -364,24 +439,37 @@ export function matchInfraMx(
   for (let i = 0; i < normalized.length; i++) {
     const host = normalized[i]!
     if (!host || isSharedMx(host)) {
-      // Still allow trashmailr infix even if somehow shared
+      // Still allow trashmailr / smtp.dev infix even if somehow shared
       const patterned = matchBurnerMxPattern(host)
       if (!patterned) continue
     }
-    // Pattern match (tempr.email custom MX)
+    // Pattern match (tempr.email / smtp.dev custom MX infix)
     const patterned = matchBurnerMxPattern(host)
     if (patterned) {
       const cluster =
-        infraHostIndex.get('mx.trashmailr.com') || infraHostIndex.get('trashmailr.com')
+        infraHostIndex.get(patterned) ||
+        infraHostIndex.get('mx.trashmailr.com') ||
+        infraHostIndex.get('trashmailr.com') ||
+        infraHostIndex.get('mx.smtp.dev') ||
+        infraHostIndex.get('smtp.dev')
       if (cluster && cluster.reviewed) {
         const thisIsPrimary = pris[i] === minPri
+        let strength: 'strong' | 'moderate' =
+          thisIsPrimary || !primaryIsMainstream ? 'strong' : 'moderate'
+        if (
+          strength === 'strong' &&
+          isCustomDomainMxSeed(patterned) &&
+          !customDomainSeedAllowsStrong(patterned, host, opts?.emailDomain)
+        ) {
+          strength = 'moderate'
+        }
         return {
           mxHost: host,
           matched: patterned,
           cluster: cluster.id,
           seen: cluster.seen,
-          exclusive: true,
-          strength: thisIsPrimary || !primaryIsMainstream ? 'strong' : 'moderate',
+          exclusive: strength === 'strong',
+          strength,
         }
       }
     }
@@ -392,14 +480,21 @@ export function matchInfraMx(
       if (cluster && cluster.reviewed && cluster.seen >= 3) {
         const thisIsPrimary = pris[i] === minPri
         const exclusive = cluster.exclusive !== false
-        const strength: 'strong' | 'moderate' =
+        let strength: 'strong' | 'moderate' =
           exclusive && (thisIsPrimary || !primaryIsMainstream) ? 'strong' : 'moderate'
+        if (
+          strength === 'strong' &&
+          isCustomDomainMxSeed(current) &&
+          !customDomainSeedAllowsStrong(current, host, opts?.emailDomain)
+        ) {
+          strength = 'moderate'
+        }
         return {
           mxHost: host,
           matched: current,
           cluster: cluster.id,
           seen: cluster.seen,
-          exclusive,
+          exclusive: exclusive && strength === 'strong',
           strength,
         }
       }

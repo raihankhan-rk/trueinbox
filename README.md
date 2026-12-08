@@ -1,200 +1,130 @@
 # trueinbox
 
-Detect disposable, temporary and throwaway email addresses with **near-zero false positives**. Offline-first, explainable verdicts — never a bare boolean as the primary API.
+Disposable / temporary / throwaway email detection. Very lightweight, near-zero false alarms, one-line install, two or three lines to use.
 
 ```bash
-pnpm add trueinbox
-# or: npm i trueinbox / bun add trueinbox
+npm i trueinbox@^0.4.0
+# or: pnpm add trueinbox@^0.4.0 / bun add trueinbox@^0.4.0
 ```
 
+**Use 0.4.0 or later.** npm may still resolve older tags until 0.4.0 is published; `trueinbox/doh` and `trueinbox/node` require **≥ 0.4.0**.
+
+### Recommended (catches new burners)
+
+DNS-over-HTTPS works on **Node and edge/browsers**. Enable MX fingerprints so brand-new domains on known temp-mail infrastructure are caught:
+
 ```ts
-import { isDisposable, check } from 'trueinbox'
+import { check } from 'trueinbox/doh'
 
-isDisposable('x@10minutemail.com') // true — sync, offline, **list-only**
-
-const r = await check('x@new-temp.xyz', { mx: true })
-// r.verdict: 'disposable' | 'relay' | 'invalid' | 'suspicious' | 'ok'
+const r = await check('user@mailinator.com', { mx: true })
+// r.verdict === 'disposable'
+// r.verdict: 'ok' | 'disposable' | 'relay' | 'suspicious' | 'invalid'
 // r.confidence: 'certain' | 'likely'
 // r.reasons: structured evidence
 ```
 
-Works in Node, Bun, Deno and edge runtimes for the offline path. Optional MX / infra checks use `trueinbox/node`, `trueinbox/doh`, or an injected DNS client.
+On Node you can use the OS resolver instead: `import { check } from 'trueinbox/node'`.
 
-**Signup flows should prefer `check()` with MX enabled.** `isDisposable` is intentionally list-only (fast, edge-safe). Services like generator.email / emailfake.com rotate short-lived domains onto shared burner MX faster than any static list can track — the infrastructure fingerprint is what catches those.
+### Offline / list-only
+
+The main entry is **list-only** (no DNS unless you inject `network.dns`). Fast, but it will miss brand-new hostnames that are not yet on the static list:
+
+```ts
+import { check, isDisposable } from 'trueinbox'
+
+isDisposable('x@10minutemail.com') // true — sync, offline, list-only
+const r = await check('x@10minutemail.com') // disposable/certain from the static list
+```
+
+`check(..., { mx: true })` from the main entry throws with guidance to import `trueinbox/doh` or `trueinbox/node` (or pass `network.dns`).
 
 ## Verdicts
 
 | Verdict      | Meaning                                                                |
 | ------------ | ---------------------------------------------------------------------- |
-| `disposable` | Domain (or burner MX fingerprint) matched throwaway infrastructure     |
-| `relay`      | Privacy relay (Apple HME, Firefox Relay, SimpleLogin, addy.io, DDG, …) |
-| `suspicious` | Weak corroborating signals only — challenge, don’t hard-block (0.3.0+) |
-| `invalid`    | Input failed pragmatic syntax / hostname checks                        |
 | `ok`         | Allowlisted or unknown — not flagged                                   |
+| `disposable` | Domain or exclusive burner MX/IP matched throwaway infrastructure      |
+| `relay`      | Privacy relay (Apple HME, Firefox Relay, SimpleLogin, addy.io, DDG, …) |
+| `suspicious` | Weak corroborating signals only — challenge, don’t hard-block          |
+| `invalid`    | Input failed pragmatic syntax / hostname checks                        |
 
-**Privacy relays are not disposable.** Someone using Hide My Email or Firefox Relay is protecting their inbox, not burning a signup. They get verdict `relay` so you can set policy separately (e.g. allow relays, block throwaways).
+**Privacy relays are not disposable.** Someone using Hide My Email is protecting their inbox, not burning a signup. Use `relay` for separate policy.
 
 Confidence:
 
-- `certain` — curated domain / relay / allowlist / typo / syntax hit only
-- `likely` — infrastructure MX/IP fingerprint match (or degraded DNS). Never `certain` from network alone.
+- `certain` — curated domain / relay / allowlist / typo / syntax only
+- `likely` — infrastructure MX/IP fingerprint (or degraded DNS). Never `certain` from network alone
 
-Combiner rules (0.3.0): allowlist always wins; `disposable`/`certain` only from the static list; `disposable`/`likely` needs one strong signal (MX fingerprint) or two moderate signals from different families; weak heuristics alone → `suspicious`; DNS errors fail open.
+Combiner (hard guarantees): allowlist / relay / syntax short-circuit; `disposable` + `certain` only from the static / typo list; `disposable` + `likely` needs ≥1 **strong** signal or ≥2 **moderate** signals from different families; a single moderate signal alone stays `ok`; weak heuristics alone yield at most `suspicious`; DNS errors fail open.
 
-Reason codes of note:
+## False-alarm guarantees (measured)
 
-- `typo_domain` — provider misspelling (`gmial.com`); verdict stays `disposable`
-- `disposable_mx` / `disposable_mx_ip` — fingerprint hits (host or IP cluster)
-- `suspicious_signals` — weak-only evidence
-- `nxdomain` / `no_mx` / `mx_lookup_failed` — distinct MX-layer outcomes (fail-open)
+Numbers below are from [BENCHMARKS.md](./BENCHMARKS.md) (independent re-benchmark of 0.3.1 / 0.4.0 and in-repo CI gates):
 
-## Why false positives are hard to create
+| Gate / study                                     | Sample                                | Result                                                                       |
+| ------------------------------------------------ | ------------------------------------- | ---------------------------------------------------------------------------- |
+| Fresh Tranco MX-only (0.3.1)                     | **220k**                              | **1** confirmed FP: `whiteinet.click` via `mx.smtp.dev` — **fixed in 0.4.0** |
+| Fresh real-world MX flags                        | **130,374**                           | **11** flags, all parked / suspended / unverifiable                          |
+| In-sample MX FP regression (`pnpm eval:fp-mx`)   | **716**                               | Cap **≤5** / **≤0.01%**                                                      |
+| Rotating live Tranco MX (`pnpm eval:fp-mx-live`) | ranks **100k–1M**, default **n=2000** | Cap **≤2** / **≤0.01%**                                                      |
 
-1. **Allowlist precedence** — Gmail, Outlook, Yahoo, iCloud, Proton, Zoho, Fastmail, Tuta, major ISPs/regionals, privacy providers (Posteo, mailbox.org, cock.li, …), plus `edu` / `gov` / `mil` can never be flagged disposable.
-2. **Shared-infrastructure denylist** — FreeDNS/No-IP/DuckDNS/free-hosting/free-subdomain _parents_ (e.g. `mooo.com`, `usa.cc`) are never listed; only specific burner children may be.
-3. **Parent disposable matching** — listed disposable parents match children again (0.1.0 / 0.3.1), but shared-infrastructure parents never do, and allowlist always wins first.
-4. **CI collision guards** — disposable entries are checked against allowlist, relays, shared parents, and a pinned Tranco top-10k snapshot. Collisions fail CI unless justified in `data/exceptions.json`.
-5. **Independent FP scan** — `pnpm eval:fp` covers Tranco 100k + universities + real-address corpora + Tranco 1M sample. Untriaged hits fail CI. MX layer also has a pinned out-of-sample regression gate (`pnpm eval:fp-mx`).
-6. **Live + holdout eval** — harvest recall, holdout precision, gated multi-source holdout recall, subdomain parent-walk recall.
-7. **No SMTP probing** — we never talk to recipient servers.
+0.4.0 demotes custom-domain hosts (`mx.smtp.dev`, `mail.akses.email`) so they cannot return `disposable` alone. Public akses.email temp domains are on the static list (`data/akses-domains.json`); refresh with `pnpm data:harvest-akses`.
 
 Wrongly flagged? Open an issue with the [wrongly flagged domain](.github/ISSUE_TEMPLATE/wrongly-flagged-domain.md) template.
 
-## API
+## Offline vs DNS modes
 
-### `isDisposable(email): boolean`
+| Mode                | Import           | Network        | What it catches                                  |
+| ------------------- | ---------------- | -------------- | ------------------------------------------------ |
+| Offline / list-only | `trueinbox`      | none           | Static disposable list, typos, relays, allowlist |
+| DoH (Node + edge)   | `trueinbox/doh`  | DNS-over-HTTPS | + burner MX host / MX IP fingerprints            |
+| Node DNS            | `trueinbox/node` | OS resolver    | same fingerprints via `dns.promises`             |
 
-Sync convenience over the **offline disposable domain set** (plus typo list). Relays, allowlisted domains, invalid input, and unknowns all return `false`. It does **not** resolve MX. Use it for coarse filters and edge runtimes; do not treat it as complete coverage against rotating burner domains.
+Options of note: `mx`, `network.dns`, `network.timeoutMs` (default **1500**), `cache`, `heuristics`.
 
-### `check(email, options?): Promise<CheckResult>`
+## Latency
 
-Full verdict with evidence. Discriminated union — illegal states are unrepresentable in TypeScript. An MX-only hit returns `verdict: 'disposable'` with `confidence: 'likely'` (never `certain`).
+| Case                                  | p95          | Notes                                 |
+| ------------------------------------- | ------------ | ------------------------------------- |
+| Cold DoH, never-queried legit domains | **~0.75 s**  | Resolver-bound under the 1.5 s budget |
+| Repeat in-process                     | **~120 ms**  | Mixed cached / uncached answers       |
+| Cache hits with **no** DNS lookup     | **&lt;1 ms** | Warm process answer cache only        |
 
-```ts
-const r = await check('alias@mozmail.com')
-if (r.verdict === 'relay') {
-  console.log(r.reasons[0].provider) // "Firefox Relay"
-}
-```
+Offline list-only `check` / `isDisposable` is microseconds on a warm V8 isolate.
 
-Options:
+## Package size & dependencies
 
-- `mx?: boolean` — enable infrastructure (MX host / MX IP) signals
-- `network?: { dns?, timeoutMs? }` — injectable `DnsClient` + total budget (default **1500ms**)
-- `cache?: CacheStore` — optional DNS answer cache across checks
-- `heuristics?: boolean` — weak signals only (at most `suspicious`)
-- `mxResolver` / `mxTimeoutMs` — deprecated aliases still accepted
+- Published pack **~180 KB** (`npm pack`).
+- Runtime dependency: **tldts** only (PSL / IDN).
 
-```ts
-import { check } from 'trueinbox/node'
-await check('x@brand-new.xyz', { mx: true })
+## FAQ
 
-// Optional DoH (edge / custom resolvers)
-import { check as checkDoh } from 'trueinbox/doh'
-await checkDoh('x@brand-new.xyz', { mx: true })
-```
+**Should signup forms use `isDisposable` or `check`?**  
+Import `check` from `trueinbox/doh` (or `/node`) with `{ mx: true }`. List-only mode misses brand-new hostnames on known burner MX.
 
-## Detection layers
+**Why did a domain with `mx.smtp.dev` or `mail.akses.email` not get blocked?**  
+Both sell custom-domain hosting. Those MX hosts are **moderate** alone. Provider brands and public temp domains stay on the static list; smtp.dev also allows strong matches for `mx.smtp.dev.<domain>` infix.
 
-1. **Offline signals** — normalize → allowlist → relay → typo → static disposable (exact + parent/registrable walk; shared-infrastructure parents skipped).
-2. **Network signals** (`mx: true`) — relay MX infrastructure first (SimpleLogin / addy.io custom domains → `relay`), then exclusive MX host/IP fingerprint under a time budget. Curated MX seeds are **strong** only when they are the primary (lowest-preference) MX — a backup seed behind Google / Microsoft 365 / Zoho / Fastmail / Proton / iCloud / Yahoo is moderate and cannot disposable alone. Fail-open on DNS errors. A lookups are parallel; DNS answers use a process-wide TTL cache by default (~5 min for negative answers).
-3. **Optional weak heuristics** (`tld_prior` + `lexical`) — never disposable alone; may yield `suspicious`.
-4. **Combiner** — deterministic evidence → verdict (see Confidence above).
+**What about Cloudflare Email Routing?**  
+Never fingerprinted (`*.mx.cloudflare.net` is on the shared-MX denylist).
 
-## Data
+**Are parked domains on `mb1p.com` / `m1bp.com` a problem?**  
+Intentional burner seeds. In the **130,374**-domain real-world pass, the **11** flags were parked / suspended / unverifiable — not confirmed live mailboxes.
 
-| File                              | Role                                               |
-| --------------------------------- | -------------------------------------------------- |
-| `data/disposable.json`            | Curated throwaway domains                          |
-| `data/relay.json`                 | Privacy relay domains + provider labels            |
-| `data/allowlist.json`             | Never-flag domains / suffixes                      |
-| `data/mx-hosts.json`              | Seed disposable MX hostnames                       |
-| `data/infra.json`                 | Exclusive MX-host + MX-IP fingerprint              |
-| `data/shared-mx.json`             | Mainstream / hosting / forwarding MX exclusions    |
-| `data/relay-mx.json`              | Privacy-relay MX hosts (custom-domain → `relay`)   |
-| `data/wildcard-disposable.json`   | Parents whose subdomains are also disposable       |
-| `data/typo-domains.json`          | Provider misspellings (`typo_domain` reason)       |
-| `data/shared-infrastructure.json` | FreeDNS/DDNS/free-subdomain parents never listed   |
-| `data/force-remove.json`          | Wrong classifications stripped from upstream       |
-| `data/exceptions.json`            | Justified Tranco collisions (real temp-mail sites) |
-| `data/decisions.json`             | Audit log of removals/additions                    |
-| `data/tranco-top.json`            | Pinned Tranco top-10k for CI guards                |
-
-Refresh / evaluate:
-
-```bash
-pnpm data:update           # fetch gated sources, dedupe, sorted output
-pnpm data:build-infra      # rebuild MX host/IP fingerprint
-pnpm data:guard            # CI collision checks
-pnpm eval:harvest          # pull live temp-mail domains (network)
-pnpm eval:fp-dns           # pinned DNS-snapshot FP gate
-pnpm eval:fp-mx            # in-sample 716 Tranco MX FP regression
-pnpm eval:fp-mx-live       # rotating date-seeded Tranco 100k–1M live DoH gate
-pnpm eval:temporal         # future-domain recall ≥ 50%
-pnpm eval:all              # curated + live + FP + holdout + DNS FP
-```
-
-A weekly GitHub Action runs `data:update` and opens a PR (never auto-merges). The **harvester** daily workflow (see `harvester/`) scrapes / aggregates candidates and opens a **data review PR only** — it never publishes to npm. Harvester code is not part of the published package. The **MX FP live** workflow (`.github/workflows/fp-mx-live.yml`) runs on PRs / main / daily schedule and is required for release confidence.
-
-### Sources & licenses
-
-- [disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains) — **CC0-1.0** (primary)
-- Curated secondaries (gated, not wholesale): [7c/fakefilter](https://github.com/7c/fakefilter), emailondeck, unkn0w, MattKetmo, castle — see [NOTICE](./NOTICE)
-- Tranco top list — pinned CI snapshot only (not a runtime signal)
-
-Domain counts and provenance live in `data/provenance.json`. See [CHANGELOG.md](./CHANGELOG.md) for 0.2.0 measurement notes in PRs.
-
-## Measured accuracy
-
-Numbers below are real measurements from this repo’s eval harness (dates noted). Prefer these over marketing claims. Re-run `pnpm eval:all` / `pnpm measure` after data changes; PRs for 0.2.0 / 0.3.0 report holdout recall, temporal MX recall, FP counts (incl. DNS snapshot), package size, and MX latency with denominators.
-
-### Blind fresh-domain check (2026-12-06, before list additions)
-
-Reporter harvested live addresses from temp-mail sites and checked them against the branch **before** the four misses were added to `manual-disposable`. MX via `dns.google`.
-
-| Metric                | Result                                                           |
-| --------------------- | ---------------------------------------------------------------- |
-| Distinct live domains | **21**                                                           |
-| List-only recall      | **17/21 = 81%**                                                  |
-| List + MX recall      | **20/21 = 95%**                                                  |
-| Total miss            | `emailnox.live` (mohmal.com) — self-hosted `mx1–5.emailnox.live` |
-
-### Independent FP scan
-
-CI fails on untriaged hits across:
-
-- Tranco top 100k + Hipo universities + mailbox providers
-- Pinned real-address domains (kernel MAINTAINERS / Enron-seed / SpamAssassin-seed)
-- Pinned Tranco 1M sample (eval-flagged domains + deterministic hash sample)
-
-### Bundle & latency
-
-Measured with `pnpm measure` after build. Core runtime dependency: **tldts** only (PSL + IDN).
-
-Independent DoH re-benchmark (2026-12-07, Cloudflare/Google, default 1.5 s budget, 400 never-queried Tranco domains):
-
-| Case                             | p50    | p95            | Notes                                                                        |
-| -------------------------------- | ------ | -------------- | ---------------------------------------------------------------------------- |
-| Cold legit (c=1)                 | ~72 ms | **~0.8–0.9 s** | Resolver-bound; budget clips the tail                                        |
-| Same domains repeated in-process | ~12 ms | ~187 ms        | Mixed; NODATA/no-MX were only cached 30 s before 0.3.1’s ~5 min negative TTL |
-| Cache hits only                  | —      | **&lt;1 ms**   | Warm process cache                                                           |
-
-Do **not** treat a tiny same-host sample (~88 ms p95) as the cold-path number — cold p95 on unseen domains is ~0.8–0.9 s.
-
-Published pack ships `dist/` only; JSON data is embedded once in the shared chunk (`index` / `doh` / `node` share it).
-
-## Contributing
+## Contributing / report a false alarm
 
 ```bash
 pnpm install
 pnpm test
-pnpm check
+pnpm check          # typecheck, lint, format, tests, build, data guard, eval suite
+pnpm data:harvest-akses --merge   # refresh akses.email public menu into disposable data
 ```
 
 - Prefer fixing false positives over chasing recall.
-- Keep data files sorted and deterministic.
-- Add eval cases when you change classification behavior.
-- Python clients may read the same `data/*.json` files later; keep schemas stable.
+- Add a rulebook test under `tests/rulebook/` for every behaviour change.
+- Keep data files sorted; document MX seed policy in `data/infra.json` / `data/decisions.json`.
+- **False alarm:** [wrongly flagged domain](.github/ISSUE_TEMPLATE/wrongly-flagged-domain.md).
+- **Missed burner:** open an issue with the domain + MX.
 
 ## License
 
