@@ -67,6 +67,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "data:update": "tsx scripts/update-data.ts",
+    "data:harvest-akses": "tsx scripts/harvest-akses-domains.ts",
     "data:guard": "tsx scripts/guard-data.ts",
     "eval": "tsx scripts/eval.ts",
     "eval:harvest": "tsx eval/harvest/harvest-live.ts",

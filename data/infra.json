@@ -144,8 +144,8 @@
       "ips": [],
       "seen": 142,
       "reviewed": true,
-      "exclusive": true,
-      "provenance": "0.4.0: Indonesian temp-mail MX (142/278 never-seen burners in fresh main benchmark). Exact host only — parent akses.email uses Cloudflare email routing and must not be fingerprinted. Exclusivity: 0 hits in legit-mx (2906), fpmx-regression (716), Tranco top-100k / legit-corpus domain sets; 0 live MX hits across Tranco 50k–100k sample (800), real-address corpus (799), and Tranco-1M sample (1500)."
+      "exclusive": false,
+      "provenance": "0.4.0: akses.email Premium offers custom/private domains (MX+TXT verify). mail.akses.email alone is moderate — cannot disposable without corroboration. Public temp-mail domains shipped in data/akses-domains.json / disposable.json. Parent akses.email uses Cloudflare email routing (not fingerprinted)."
     },
     {
       "id": "mail.annnekkk.com",

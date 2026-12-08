@@ -329,18 +329,19 @@
     "notes": "33mail.com classified as relay (alias-forwarding), not disposable. Ambiguous Tranco keep-disposable entries removed pending evidence they are throwaway."
   },
   "v0_4_0": {
-    "summary": "smtp.dev demoted to moderate-only; mail.akses.email exclusive seed; mb1p/m1bp exclusivity documented; docs/API polish.",
-    "smtp_dev": "mx.smtp.dev cannot disposable alone (custom-domain hosting). Strong only for provider-own smtp.dev or mx.smtp.dev.<domain> infix. Regression domains: whiteinet.click, kompot69.ru, a3software.com.",
+    "summary": "smtp.dev + mail.akses.email moderate-only (custom-domain hosting); akses public menu on static list; docs/API polish.",
+    "smtp_dev": "mx.smtp.dev cannot disposable alone. Strong only for provider-own smtp.dev or mx.smtp.dev.<domain> infix. Fixes whiteinet.click FP.",
     "akses_email": {
       "seed": "mail.akses.email",
-      "decision": "added",
-      "why": "142/278 never-seen burners in fresh main benchmark; Indonesian temp-mail.",
-      "exclusivity": "0 hits in legit-mx (2906), fpmx-regression, Tranco top-100k/legit-corpus; 0 live MX hits in Tranco 50k-100k (800), real-address (799), Tranco-1M sample (1500). Exact host only — akses.email parent uses Cloudflare email routing (not fingerprinted)."
+      "decision": "moderate-only (not exclusive)",
+      "why": "Premium custom/private domains verified by MX+TXT on akses.email docs/terms.",
+      "static": "data/akses-domains.json harvested from public menu + /api/domains/search; merge via pnpm data:harvest-akses --merge",
+      "cloudflare": "Parent akses.email uses Cloudflare email routing — never fingerprinted"
     },
     "mb1p_m1bp": {
       "seeds": ["mb1p.com", "m1bp.com"],
       "decision": "keep",
-      "why": "Intentional burner seeds also listed in shared-mx (infra builder skips; legacy seed path still matches). 0 hits in pinned legit-mx and live Tranco/real-address samples. Independent benchmark: 11 flags in ~130k real-world set, all parked/for-sale — acceptable, not live mailbox FPs."
+      "why": "130,374 real-world domains → 11 flags, all parked/suspended/unverifiable"
     }
   }
 }

@@ -1,72 +1,12 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "entries": [
     {
-      "domain": "throwaway.email",
+      "domain": "1sec-mail.com",
       "added": "2026-12-06",
-      "source": "trueinbox-manual",
-      "reason": "Well-known disposable service missing from upstream at seed time."
-    },
-    {
-      "domain": "tempmail.com",
-      "added": "2026-12-06",
-      "source": "trueinbox-manual",
-      "reason": "Well-known disposable service missing from upstream at seed time."
-    },
-    {
-      "domain": "tempmailo.com",
-      "added": "2026-12-06",
-      "source": "trueinbox-manual",
-      "reason": "tempmailo.com disposable service."
-    },
-    {
-      "domain": "tempmailaddress.com",
-      "added": "2026-12-06",
-      "source": "trueinbox-manual",
-      "reason": "Disposable service gap-fill."
-    },
-    {
-      "domain": "minuteinbox.com",
-      "added": "2026-12-06",
-      "source": "trueinbox-manual",
-      "reason": "minuteinbox.com disposable front-end."
-    },
-    {
-      "domain": "emailnator.com",
-      "added": "2026-12-06",
-      "source": "trueinbox-manual",
-      "reason": "emailnator disposable service."
-    },
-    {
-      "domain": "guerrillamail.info",
-      "added": "2026-12-06",
-      "source": "trueinbox-manual",
-      "reason": "Guerrilla Mail family domain."
-    },
-    {
-      "domain": "spamgourmet.com",
-      "added": "2026-12-06",
-      "source": "trueinbox-manual",
-      "reason": "Disposable/forwarding throwaway service."
-    },
-    {
-      "domain": "mailtiktoknew.us",
-      "added": "2026-12-06",
-      "source": "browser-blind-2026-12-06",
-      "site": "generator.email",
-      "sampleEmail": "kazutti@mailtiktoknew.us",
-      "mx": "emailfake.com",
-      "reason": "Blind list miss (caught by MX\u2192emailfake.com). Added after recording 17/21 list-only recall."
-    },
-    {
-      "domain": "lebab.nl",
-      "added": "2026-12-06",
-      "source": "browser-blind-2026-12-06",
-      "site": "generator.email",
-      "sampleEmail": "ivanngombo@lebab.nl",
-      "mx": "generator.email",
-      "reason": "Blind list miss (caught by MX\u2192generator.email). Added after recording blind result."
+      "source": "external-accuracy-eval-2026-12-06",
+      "reason": "Missed fakefilter provider site."
     },
     {
       "domain": "adb3s.com",
@@ -76,6 +16,24 @@
       "sampleEmail": "jlmason76@adb3s.com",
       "mx": "generator.email",
       "reason": "Blind list miss (caught by MX\u2192generator.email). Added after recording blind result."
+    },
+    {
+      "domain": "akses.email",
+      "added": "2026-12-08",
+      "source": "akses.email-public-menu",
+      "reason": "Provider brand + public temp-mail domains listed in data/akses-domains.json (menu + /api/domains/search). mail.akses.email MX is moderate-only (Premium custom domains); static entries preserve recall."
+    },
+    {
+      "domain": "altaddress.org",
+      "added": "2026-12-06",
+      "source": "external-accuracy-eval-2026-12-06",
+      "reason": "AltAddress temp-mail provider; 0/15 caught in fakefilter audit."
+    },
+    {
+      "domain": "emailnator.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "emailnator disposable service."
     },
     {
       "domain": "emailnox.live",
@@ -93,10 +51,10 @@
       "reason": "Blind miss on both list and MX (self-hosted mxN.emailnox.live). Only total miss in 21-domain blind set."
     },
     {
-      "domain": "temp-mail.io",
+      "domain": "emailtemporario.xyz",
       "added": "2026-12-06",
       "source": "external-accuracy-eval-2026-12-06",
-      "reason": "Verified missed temp-mail brand (Tranco #64592, multi-list)."
+      "reason": "Live temp-mail site from holdout triage sample."
     },
     {
       "domain": "firstmail.ltd",
@@ -105,28 +63,10 @@
       "reason": "Verified missed temp-mail brand (Tranco #37986)."
     },
     {
-      "domain": "tempm.com",
-      "added": "2026-12-06",
-      "source": "external-accuracy-eval-2026-12-06",
-      "reason": "Temp-mail brand; MX mx.add5000.com."
-    },
-    {
       "domain": "freedomainmail.com",
       "added": "2026-12-06",
       "source": "external-accuracy-eval-2026-12-06",
       "reason": "Live temp-mail site missed by static+MX in eval triage."
-    },
-    {
-      "domain": "temp-mail.net",
-      "added": "2026-12-06",
-      "source": "external-accuracy-eval-2026-12-06",
-      "reason": "Live temp-mail brand missed in holdout triage."
-    },
-    {
-      "domain": "emailtemporario.xyz",
-      "added": "2026-12-06",
-      "source": "external-accuracy-eval-2026-12-06",
-      "reason": "Live temp-mail site from holdout triage sample."
     },
     {
       "domain": "getnada.net",
@@ -135,22 +75,19 @@
       "reason": "GetNada family domains; 0/39 caught in fakefilter provider audit."
     },
     {
-      "domain": "altaddress.org",
+      "domain": "guerrillamail.info",
       "added": "2026-12-06",
-      "source": "external-accuracy-eval-2026-12-06",
-      "reason": "AltAddress temp-mail provider; 0/15 caught in fakefilter audit."
+      "source": "trueinbox-manual",
+      "reason": "Guerrilla Mail family domain."
     },
     {
-      "domain": "tempinbox.xyz",
+      "domain": "lebab.nl",
       "added": "2026-12-06",
-      "source": "external-accuracy-eval-2026-12-06",
-      "reason": "Missed fakefilter provider site."
-    },
-    {
-      "domain": "temporary-email.org",
-      "added": "2026-12-06",
-      "source": "external-accuracy-eval-2026-12-06",
-      "reason": "Missed fakefilter provider site."
+      "source": "browser-blind-2026-12-06",
+      "site": "generator.email",
+      "sampleEmail": "ivanngombo@lebab.nl",
+      "mx": "generator.email",
+      "reason": "Blind list miss (caught by MX\u2192generator.email). Added after recording blind result."
     },
     {
       "domain": "mail1.io",
@@ -159,13 +96,76 @@
       "reason": "Missed fakefilter provider site (mail1.io)."
     },
     {
+      "domain": "mailtiktoknew.us",
+      "added": "2026-12-06",
+      "source": "browser-blind-2026-12-06",
+      "site": "generator.email",
+      "sampleEmail": "kazutti@mailtiktoknew.us",
+      "mx": "emailfake.com",
+      "reason": "Blind list miss (caught by MX\u2192emailfake.com). Added after recording 17/21 list-only recall."
+    },
+    {
+      "domain": "minuteinbox.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "minuteinbox.com disposable front-end."
+    },
+    {
+      "domain": "spamgourmet.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "Disposable/forwarding throwaway service."
+    },
+    {
+      "domain": "temp-mail.io",
+      "added": "2026-12-06",
+      "source": "external-accuracy-eval-2026-12-06",
+      "reason": "Verified missed temp-mail brand (Tranco #64592, multi-list)."
+    },
+    {
+      "domain": "temp-mail.net",
+      "added": "2026-12-06",
+      "source": "external-accuracy-eval-2026-12-06",
+      "reason": "Live temp-mail brand missed in holdout triage."
+    },
+    {
+      "domain": "tempinbox.xyz",
+      "added": "2026-12-06",
+      "source": "external-accuracy-eval-2026-12-06",
+      "reason": "Missed fakefilter provider site."
+    },
+    {
+      "domain": "tempm.com",
+      "added": "2026-12-06",
+      "source": "external-accuracy-eval-2026-12-06",
+      "reason": "Temp-mail brand; MX mx.add5000.com."
+    },
+    {
+      "domain": "tempmail.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "Well-known disposable service missing from upstream at seed time."
+    },
+    {
       "domain": "tempmail.quest",
       "added": "2026-12-06",
       "source": "external-accuracy-eval-2026-12-06",
       "reason": "Missed fakefilter provider site."
     },
     {
-      "domain": "1sec-mail.com",
+      "domain": "tempmailaddress.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "Disposable service gap-fill."
+    },
+    {
+      "domain": "tempmailo.com",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "tempmailo.com disposable service."
+    },
+    {
+      "domain": "temporary-email.org",
       "added": "2026-12-06",
       "source": "external-accuracy-eval-2026-12-06",
       "reason": "Missed fakefilter provider site."
@@ -175,6 +175,12 @@
       "added": "2026-12-06",
       "source": "external-accuracy-eval-2026-12-06",
       "reason": "Missed fakefilter provider site."
+    },
+    {
+      "domain": "throwaway.email",
+      "added": "2026-12-06",
+      "source": "trueinbox-manual",
+      "reason": "Well-known disposable service missing from upstream at seed time."
     },
     {
       "domain": "xxi2.com",
