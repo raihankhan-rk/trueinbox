@@ -1,30 +1,30 @@
 {
-  "measuredAt": "2026-12-07T11:13:03.428Z",
+  "measuredAt": "2026-12-08T11:49:46.262Z",
   "bundle": {
     "path": "dist/index.js",
     "bytes": 172,
     "bytesHuman": "172 B",
-    "gzipBytes": 165,
-    "gzipHuman": "165 B",
+    "gzipBytes": 164,
+    "gzipHuman": "164 B",
     "disposableJsonBytes": 237374,
     "disposableJsonHuman": "231.8 KiB",
-    "mxHostsJsonBytes": 2589,
-    "mxHostsJsonHuman": "2.5 KiB",
-    "infraJsonBytes": 7537,
-    "infraJsonHuman": "7.4 KiB",
+    "mxHostsJsonBytes": 3244,
+    "mxHostsJsonHuman": "3.2 KiB",
+    "infraJsonBytes": 10512,
+    "infraJsonHuman": "10.3 KiB",
     "sharedMxJsonBytes": 7243,
     "sharedMxJsonHuman": "7.1 KiB"
   },
   "latency": {
     "isDisposable": {
       "iterations": 50000,
-      "totalMs": 147.64,
-      "avgMicroseconds": 2.953
+      "totalMs": 166.4,
+      "avgMicroseconds": 3.328
     },
     "checkOffline": {
       "iterations": 5000,
-      "totalMs": 35.7,
-      "avgMicroseconds": 7.141
+      "totalMs": 37.73,
+      "avgMicroseconds": 7.546
     },
     "mxNative": {
       "samples": 20,
@@ -40,9 +40,9 @@
         "example.com",
         "kernel.org"
       ],
-      "p50Ms": 0.01,
-      "p95Ms": 3.33,
-      "maxMs": 6.27,
+      "p50Ms": 0.02,
+      "p95Ms": 24.83,
+      "maxMs": 36.54,
       "note": "Native dns.promises.resolveMx from this host; includes cold+warm passes over a fixed 10-domain set. Not comparable to DoH sandbox numbers from the external eval."
     },
     "method": "Local Node process, performance.now(), warm cache for offline path; mixed allowlist/disposable/unknown samples."

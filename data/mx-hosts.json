@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "description": "Known disposable mail-server hostnames / parent domains. Used by the optional MX layer to catch brand-new rotating domains on known burner infrastructure. 0.3.1 restores exclusive zero-FP clusters (boomlify/donthateanyone, smtp.dev/mail.tm, trashmailr/tempr.email, annnekkk, email-fake) with provenance in infra.json.",
+  "version": 6,
+  "description": "Known disposable mail-server hostnames / parent domains. Used by the optional MX layer to catch brand-new rotating domains on known burner infrastructure. Exclusive clusters documented in infra.json. Notes: (1) smtp.dev / mx.smtp.dev are moderate-only at runtime (custom-domain hosting) unless provider-own or mx.smtp.dev.<domain> infix; (2) mail.akses.email is exclusive Indonesian temp-mail MX — exact host only, never Cloudflare routing; (3) mb1p.com / m1bp.com remain intentional seeds (also listed in shared-mx so infra builder skips them): 0 hits in pinned legit-mx / live Tranco samples; the 11 domains they flagged in a ~130k real-world set were parked/for-sale, not live mailboxes.",
   "hosts": [
     "10minutemail.com",
     "215.im",
@@ -48,6 +48,7 @@
     "guerrillamailblock.com",
     "hubblehost.com",
     "m1bp.com",
+    "mail.akses.email",
     "mail.annnekkk.com",
     "mail.donthateanyone.com",
     "mail.guerrillamail.com",

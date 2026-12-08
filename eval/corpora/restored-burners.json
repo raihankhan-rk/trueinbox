@@ -1,5 +1,5 @@
 {
-  "description": "Recall fixtures for exclusive burner MX/IP restored in 0.3.1 after over-pruning. Provenance: independent re-benchmark (0 legit flags across ~475k; ~100 known-burner catches recovered).",
+  "description": "Recall fixtures for exclusive burner MX/IP restored in 0.3.1 after over-pruning. 0.4.0: mx.smtp.dev demoted to moderate-only (custom-domain hosting); kept here for documentation only.",
   "updatedAt": "2026-12-08",
   "hosts": [
     {
@@ -20,7 +20,8 @@
     {
       "mx": "mx.smtp.dev",
       "family": "mail.tm / mail.gw",
-      "provenance": "benchmark-restore-0.3.1; ≤1 ambiguous legit"
+      "provenance": "0.4.0 demoted: smtp.dev custom-domain hosting — moderate only; known mail.tm/mail.gw burners remain on static list",
+      "expectDisposable": false
     },
     {
       "mx": "mx.trashmailr.com",

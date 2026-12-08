@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.4.0 — 2026-12-08
+
+Accuracy and docs polish from an independent fresh benchmark of 0.3.1 / main.
+
+### Detection
+
+- **`mx.smtp.dev` demoted**: smtp.dev sells custom-domain hosting, so the host is not exclusive. Matching `smtp.dev` / `mx.smtp.dev` is **moderate at most** (cannot return `disposable` alone) unless the checked domain is the provider’s own `smtp.dev` / `*.smtp.dev` or the MX uses an `mx.smtp.dev.<domain>` infix. Regression: `whiteinet.click` (live VPN), `kompot69.ru`, `a3software.com` → not disposable. Known mail.tm / mail.gw burners remain on the static list.
+- **`mail.akses.email` seed**: Indonesian temp-mail MX covering **142/278** never-seen burners in the fresh benchmark. Exact host only (parent `akses.email` uses Cloudflare email routing — not fingerprinted). Exclusivity: **0** hits in pinned `legit-mx` (2906), `eval:fp-mx` fixture, Tranco top-100k / legit-corpus domain sets; **0** live MX hits across Tranco 50k–100k (800), real-address (799), and Tranco-1M sample (1500).
+- **`mb1p.com` / `m1bp.com`**: kept as intentional seeds (also in `shared-mx` so the infra builder skips them; legacy seed path still matches). Documented exclusivity: 0 pinned-legit / live-sample hits; **11** flags in a ~130k real-world set were all parked/for-sale.
+
+### Docs / API
+
+- README rewritten: quick start, verdict meanings, false-alarm table with measured denominators, offline vs DNS / DoH, latency (cold p95 ~0.75 s DoH, warm &lt;1 ms), FAQ, contributing / report-a-false-alarm.
+- Public API stays minimal: `check` / `isDisposable` (+ `trueinbox/node`, `trueinbox/doh`).
+
+### CI
+
+- Rulebook coverage for smtp.dev moderate-only, akses seed, Cloudflare non-fingerprint, and static-list mail.tm / mail.gw.
+
 ## 0.3.1 — 2026-12-07
 
 Fixes from independent 0.3.0 / 0.3.1 re-benchmarks (MX false positives, subdomain regression, unreachable `suspicious`, latency docs, pack size).
