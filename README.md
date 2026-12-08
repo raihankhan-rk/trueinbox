@@ -3,24 +3,27 @@
 Disposable / temporary / throwaway email detection. Very lightweight, near-zero false alarms, one-line install, two or three lines to use.
 
 ```bash
-npm i trueinbox@^0.4.0
-# or: pnpm add trueinbox@^0.4.0 / bun add trueinbox@^0.4.0
+npm i trueinbox
+# or: pnpm add trueinbox / bun add trueinbox
 ```
 
-**Use 0.4.0 or later.** npm may still resolve older tags until 0.4.0 is published; `trueinbox/doh` and `trueinbox/node` require **≥ 0.4.0**.
+**0.4.0 is not on npm yet** (this release is merged on `main` only). Until it is published, install from git or wait for the npm release. After publish, the line above installs 0.4.0+. The `trueinbox/doh` and `trueinbox/node` entry points require **≥ 0.4.0**.
 
 ### Recommended (catches new burners)
 
-DNS-over-HTTPS works on **Node and edge/browsers**. Enable MX fingerprints so brand-new domains on known temp-mail infrastructure are caught:
+DNS-over-HTTPS works on **Node and edge/browsers**. Enable MX fingerprints so brand-new domains on known temp-mail infrastructure are caught — including hostnames that are **not** on the static list yet:
 
 ```ts
 import { check } from 'trueinbox/doh'
 
-const r = await check('user@mailinator.com', { mx: true })
+const r = await check('user@airmailable.click', { mx: true })
 // r.verdict === 'disposable'
-// r.verdict: 'ok' | 'disposable' | 'relay' | 'suspicious' | 'invalid'
-// r.confidence: 'certain' | 'likely'
-// r.reasons: structured evidence
+// r.confidence === 'likely'          // MX fingerprint (mailnesia.com), not the static list
+// r.reasons[0].code === 'disposable_mx'
+
+// Well-known listed burner (static list; confidence certain even with mx:true):
+const listed = await check('user@mailinator.com', { mx: true })
+// listed.verdict === 'disposable', listed.confidence === 'certain'
 ```
 
 On Node you can use the OS resolver instead: `import { check } from 'trueinbox/node'`.
@@ -61,12 +64,12 @@ Combiner (hard guarantees): allowlist / relay / syntax short-circuit; `disposabl
 
 Numbers below are from [BENCHMARKS.md](./BENCHMARKS.md) (independent re-benchmark of 0.3.1 / 0.4.0 and in-repo CI gates):
 
-| Gate / study                                     | Sample                                | Result                                                                       |
-| ------------------------------------------------ | ------------------------------------- | ---------------------------------------------------------------------------- |
-| Fresh Tranco MX-only (0.3.1)                     | **220k**                              | **1** confirmed FP: `whiteinet.click` via `mx.smtp.dev` — **fixed in 0.4.0** |
-| Fresh real-world MX flags                        | **130,374**                           | **11** flags, all parked / suspended / unverifiable                          |
-| In-sample MX FP regression (`pnpm eval:fp-mx`)   | **716**                               | Cap **≤5** / **≤0.01%**                                                      |
-| Rotating live Tranco MX (`pnpm eval:fp-mx-live`) | ranks **100k–1M**, default **n=2000** | Cap **≤2** / **≤0.01%**                                                      |
+| Gate / study                                     | Sample                                | Result                                                                                    |
+| ------------------------------------------------ | ------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Fresh Tranco MX-only (0.3.1)                     | **220k**                              | **1 confirmed** (`whiteinet.click`) + **1 probable** (`kompot69.ru`), both fixed in 0.4.0 |
+| Fresh real-world MX flags                        | **130,374**                           | **11** flags, all parked / suspended / unverifiable                                       |
+| In-sample MX FP regression (`pnpm eval:fp-mx`)   | **716**                               | Cap **≤5** / **≤0.01%**                                                                   |
+| Rotating live Tranco MX (`pnpm eval:fp-mx-live`) | ranks **100k–1M**, default **n=2000** | Cap **≤2** / **≤0.01%**                                                                   |
 
 0.4.0 demotes custom-domain hosts (`mx.smtp.dev`, `mail.akses.email`) so they cannot return `disposable` alone. Public akses.email temp domains are on the static list (`data/akses-domains.json`); refresh with `pnpm data:harvest-akses`.
 
