@@ -6,6 +6,9 @@ import wildcardList from '../data/wildcard-disposable.json'
 import typoList from '../data/typo-domains.json'
 import infraList from '../data/infra.json'
 import sharedMxList from '../data/shared-mx.json'
+import relayMxList from '../data/relay-mx.json'
+import sharedInfraList from '../data/shared-infrastructure.json'
+import { isReservedIp } from './net/ip.js'
 
 export const DATA_VERSION = `disposable@${(disposableList as { updatedAt?: string }).updatedAt ?? 'unknown'}+infra@${(infraList as { version?: number }).version ?? 0}`
 
@@ -14,9 +17,17 @@ export const disposableDomains: ReadonlySet<string> = new Set(disposableList.dom
 export const allowlistDomains: ReadonlySet<string> = new Set(allowlistList.domains as string[])
 
 /**
- * Disposable parents for which any subdomain is also disposable
- * (mailinator.com, yopmail.com, …). Other disposable entries match exactly only,
- * so legit subdomains of a wrongly-listed parent are not flagged.
+ * FreeDNS / free-subdomain parents that must never parent-match as disposable.
+ * Specific burner children may still be listed exactly.
+ */
+export const sharedInfrastructureParents: ReadonlySet<string> = new Set(
+  ((sharedInfraList as { domains?: string[] }).domains ?? []).map((d) => d.toLowerCase()),
+)
+
+/**
+ * Disposable parents known to mint mailbox subdomains. Kept for documentation /
+ * preferential matching; parent walk also matches any disposable parent that is
+ * not a shared-infrastructure parent (0.1.0 behaviour restored in 0.3.1).
  */
 export const wildcardDisposableParents: ReadonlySet<string> = new Set(
   (wildcardList.domains as string[]).map((d) => d.toLowerCase()),
@@ -51,6 +62,28 @@ export const disposableMxHosts: ReadonlySet<string> = new Set(
   (mxHostsList.hosts as string[]).map((h) => h.toLowerCase()),
 )
 
+/* ---- relay MX infrastructure -------------------------------------------- */
+
+const relayMxByHost = new Map<string, string>()
+for (const entry of (relayMxList as { hosts: Array<{ host: string; provider: string }> }).hosts) {
+  relayMxByHost.set(entry.host.toLowerCase(), entry.provider)
+}
+
+export function matchRelayMx(hosts: string[]): { matched: string; provider: string } | null {
+  for (const host of hosts) {
+    const normalized = host.replace(/\.$/, '').toLowerCase()
+    let current = normalized
+    while (true) {
+      const provider = relayMxByHost.get(current)
+      if (provider) return { matched: current, provider }
+      const dot = current.indexOf('.')
+      if (dot === -1) break
+      current = current.slice(dot + 1)
+    }
+  }
+  return null
+}
+
 /* ---- infra fingerprint --------------------------------------------------- */
 
 export interface InfraCluster {
@@ -60,6 +93,8 @@ export interface InfraCluster {
   ips: string[]
   seen: number
   reviewed: boolean
+  /** True when the host/IP is essentially exclusive to listed burners. */
+  exclusive?: boolean
 }
 
 interface InfraFile {
@@ -75,7 +110,9 @@ const infraIpIndex = new Map<string, InfraCluster>()
 for (const cluster of infra.clusters ?? []) {
   for (const h of cluster.hosts) infraHostIndex.set(h.toLowerCase(), cluster)
   for (const s of cluster.suffixes ?? []) infraHostIndex.set(s.toLowerCase(), cluster)
-  for (const ip of cluster.ips ?? []) infraIpIndex.set(ip, cluster)
+  for (const ip of cluster.ips ?? []) {
+    if (!isReservedIp(ip)) infraIpIndex.set(ip, cluster)
+  }
 }
 
 /* ---- shared MX exclusion ------------------------------------------------- */
@@ -116,12 +153,15 @@ export function isSharedMx(host: string): boolean {
 }
 
 export function isSharedIp(ip: string): boolean {
+  if (isReservedIp(ip)) return true
   if (sharedIps.has(ip)) return true
   for (const cidr of sharedCidrs) {
     if (ipInCidr(ip, cidr)) return true
   }
   return false
 }
+
+export { isReservedIp }
 
 export function matchDomainSet(candidates: string[], set: ReadonlySet<string>): string | null {
   for (const c of candidates) {
@@ -131,8 +171,10 @@ export function matchDomainSet(candidates: string[], set: ReadonlySet<string>): 
 }
 
 /**
- * Disposable match: exact hostname always; parent/registrable walk only when the
- * matched parent is in `wildcard-disposable.json` (services that mint subdomains).
+ * Disposable match: exact hostname, then parent / registrable walk against the
+ * static list (0.1.0 behaviour). Shared-infrastructure parents never match so
+ * free-subdomain children stay unflagged unless listed exactly. Allowlist is
+ * checked earlier in the pipeline and always wins.
  */
 export function matchDisposable(domain: string, candidates: string[]): string | null {
   const host = domain.toLowerCase()
@@ -140,7 +182,8 @@ export function matchDisposable(domain: string, candidates: string[]): string | 
 
   for (const c of candidates) {
     if (c === host) continue
-    if (wildcardDisposableParents.has(c) && disposableDomains.has(c)) return c
+    if (sharedInfrastructureParents.has(c)) continue
+    if (disposableDomains.has(c)) return c
   }
   return null
 }
@@ -179,19 +222,115 @@ export function matchRelay(candidates: string[]): { matched: string; provider: s
   return null
 }
 
-/** Legacy curated mx-hosts.json match (0.2.0 behaviour). */
-export function matchLegacyMxHost(hosts: string[]): { mxHost: string; matched: string } | null {
-  for (const host of hosts) {
-    const normalized = host.replace(/\.$/, '').toLowerCase()
-    if (!normalized || isSharedMx(normalized)) continue
-    let current = normalized
-    while (true) {
-      if (disposableMxHosts.has(current)) {
-        return { mxHost: normalized, matched: current }
-      }
-      const dot = current.indexOf('.')
-      if (dot === -1) break
-      current = current.slice(dot + 1)
+/**
+ * Major mailbox providers. When one of these is the *primary* MX (lowest
+ * preference), a curated burner seed that appears only as a backup MX is
+ * downgraded to moderate so it cannot alone yield disposable.
+ */
+const MAINSTREAM_MX_SUFFIXES = [
+  'google.com',
+  'googlemail.com',
+  'outlook.com',
+  'office365.com',
+  'microsoft.com',
+  'protection.outlook.com',
+  'zoho.com',
+  'zoho.eu',
+  'zoho.in',
+  'messagingengine.com', // Fastmail
+  'fastmail.com',
+  'protonmail.ch',
+  'proton.me',
+  'icloud.com',
+  'me.com',
+  'yahoo.com',
+  'yahoodns.net',
+  'yandex.net',
+  'yandex.ru',
+  'aol.com',
+  'gmx.net',
+  'mail.com',
+]
+
+export function isMainstreamMx(host: string): boolean {
+  const h = host.replace(/\.$/, '').toLowerCase()
+  for (const s of MAINSTREAM_MX_SUFFIXES) {
+    if (h === s || h.endsWith(`.${s}`)) return true
+  }
+  return false
+}
+
+/** tempr.email custom domains publish MX like `mx.trashmailr.com.<customer-domain>`. */
+export function matchBurnerMxPattern(host: string): string | null {
+  const h = host.replace(/\.$/, '').toLowerCase()
+  if (h === 'mx.trashmailr.com' || h.endsWith('.mx.trashmailr.com')) return 'mx.trashmailr.com'
+  // Infix form: mx.trashmailr.com.example.com
+  if (h.includes('.trashmailr.com.') || h.startsWith('trashmailr.com.')) return 'trashmailr.com'
+  return null
+}
+
+function seedMatchForHost(host: string): string | null {
+  const normalized = host.replace(/\.$/, '').toLowerCase()
+  if (!normalized) return null
+  const patterned = matchBurnerMxPattern(normalized)
+  if (
+    patterned &&
+    (disposableMxHosts.has(patterned) ||
+      patterned === 'trashmailr.com' ||
+      patterned === 'mx.trashmailr.com')
+  ) {
+    return patterned
+  }
+  let current = normalized
+  while (true) {
+    if (disposableMxHosts.has(current)) return current
+    const dot = current.indexOf('.')
+    if (dot === -1) break
+    current = current.slice(dot + 1)
+  }
+  return null
+}
+
+export interface LegacyMxMatch {
+  mxHost: string
+  matched: string
+  /** strong when seed is primary (or no mainstream primary); moderate when backup-only. */
+  strength: 'strong' | 'moderate'
+}
+
+/**
+ * Curated mx-hosts.json match.
+ * Strong only when the matched seed is among the primary (lowest-preference) MX
+ * records, or when no mainstream provider is primary. A seed that appears only
+ * as a backup behind Google/Microsoft/… is moderate (cannot disposable alone).
+ */
+export function matchLegacyMxHost(hosts: string[], priorities?: number[]): LegacyMxMatch | null {
+  if (!hosts.length) return null
+  const normalized = hosts.map((h) => h.replace(/\.$/, '').toLowerCase())
+  const pris =
+    priorities && priorities.length === normalized.length ? priorities : normalized.map((_, i) => i) // assume already sorted primary-first
+
+  const minPri = Math.min(...pris)
+  const primaryIdx = pris.map((p, i) => (p === minPri ? i : -1)).filter((i) => i >= 0)
+  const primaryHosts = primaryIdx.map((i) => normalized[i]!)
+  const primaryIsMainstream = primaryHosts.some((h) => isMainstreamMx(h))
+
+  for (let i = 0; i < normalized.length; i++) {
+    const host = normalized[i]!
+    if (isSharedMx(host) && !seedMatchForHost(host)) continue
+    const matched = seedMatchForHost(host)
+    if (!matched) continue
+    const seedIsPrimary = primaryIdx.some((pi) => {
+      const ph = normalized[pi]!
+      return seedMatchForHost(ph) === matched || ph === host
+    })
+    // Also treat as primary if this host itself has min preference.
+    const thisIsPrimary = pris[i] === minPri
+    const strong = thisIsPrimary || seedIsPrimary || !primaryIsMainstream
+    return {
+      mxHost: host,
+      matched,
+      strength: strong ? 'strong' : 'moderate',
     }
   }
   return null
@@ -199,24 +338,69 @@ export function matchLegacyMxHost(hosts: string[]): { mxHost: string; matched: s
 
 /** @deprecated Use matchLegacyMxHost; kept for older tests. */
 export function matchMxHost(hosts: string[]): { mxHost: string; matched: string } | null {
-  return matchLegacyMxHost(hosts)
+  const hit = matchLegacyMxHost(hosts)
+  return hit ? { mxHost: hit.mxHost, matched: hit.matched } : null
 }
 
 export function matchInfraMx(
   hosts: string[],
-): { mxHost: string; matched: string; cluster: string; seen: number } | null {
-  for (const host of hosts) {
-    const normalized = host.replace(/\.$/, '').toLowerCase()
-    if (!normalized || isSharedMx(normalized)) continue
-    let current = normalized
+  priorities?: number[],
+): {
+  mxHost: string
+  matched: string
+  cluster: string
+  seen: number
+  exclusive: boolean
+  strength: 'strong' | 'moderate'
+} | null {
+  if (!hosts.length) return null
+  const normalized = hosts.map((h) => h.replace(/\.$/, '').toLowerCase())
+  const pris =
+    priorities && priorities.length === normalized.length ? priorities : normalized.map((_, i) => i)
+  const minPri = Math.min(...pris)
+  const primaryHosts = normalized.filter((_, i) => pris[i] === minPri)
+  const primaryIsMainstream = primaryHosts.some((h) => isMainstreamMx(h))
+
+  for (let i = 0; i < normalized.length; i++) {
+    const host = normalized[i]!
+    if (!host || isSharedMx(host)) {
+      // Still allow trashmailr infix even if somehow shared
+      const patterned = matchBurnerMxPattern(host)
+      if (!patterned) continue
+    }
+    // Pattern match (tempr.email custom MX)
+    const patterned = matchBurnerMxPattern(host)
+    if (patterned) {
+      const cluster =
+        infraHostIndex.get('mx.trashmailr.com') || infraHostIndex.get('trashmailr.com')
+      if (cluster && cluster.reviewed) {
+        const thisIsPrimary = pris[i] === minPri
+        return {
+          mxHost: host,
+          matched: patterned,
+          cluster: cluster.id,
+          seen: cluster.seen,
+          exclusive: true,
+          strength: thisIsPrimary || !primaryIsMainstream ? 'strong' : 'moderate',
+        }
+      }
+    }
+
+    let current = host
     while (true) {
       const cluster = infraHostIndex.get(current)
       if (cluster && cluster.reviewed && cluster.seen >= 3) {
+        const thisIsPrimary = pris[i] === minPri
+        const exclusive = cluster.exclusive !== false
+        const strength: 'strong' | 'moderate' =
+          exclusive && (thisIsPrimary || !primaryIsMainstream) ? 'strong' : 'moderate'
         return {
-          mxHost: normalized,
+          mxHost: host,
           matched: current,
           cluster: cluster.id,
           seen: cluster.seen,
+          exclusive,
+          strength,
         }
       }
       const dot = current.indexOf('.')
@@ -227,10 +411,14 @@ export function matchInfraMx(
   return null
 }
 
-export function matchInfraIp(
-  ip: string,
-): { matched: string; cluster: string; seen: number; reviewed: boolean } | null {
-  if (isSharedIp(ip)) return null
+export function matchInfraIp(ip: string): {
+  matched: string
+  cluster: string
+  seen: number
+  reviewed: boolean
+  exclusive: boolean
+} | null {
+  if (isReservedIp(ip) || isSharedIp(ip)) return null
   const cluster = infraIpIndex.get(ip)
   if (!cluster || cluster.seen < 3) return null
   return {
@@ -238,5 +426,6 @@ export function matchInfraIp(
     cluster: cluster.id,
     seen: cluster.seen,
     reviewed: cluster.reviewed,
+    exclusive: cluster.exclusive !== false,
   }
 }

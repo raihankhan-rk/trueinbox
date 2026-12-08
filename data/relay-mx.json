@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "description": "MX hosts that identify privacy-relay custom domains (SimpleLogin, addy.io, …). Domains whose MX lands here are verdict relay, never disposable.",
+  "hosts": [
+    { "host": "mx1.simplelogin.co", "provider": "SimpleLogin" },
+    { "host": "mx2.simplelogin.co", "provider": "SimpleLogin" },
+    { "host": "mx1.simplelogin.com", "provider": "SimpleLogin" },
+    { "host": "mx2.simplelogin.com", "provider": "SimpleLogin" },
+    { "host": "mail.anonaddy.me", "provider": "addy.io" },
+    { "host": "mail.anonaddy.com", "provider": "addy.io" },
+    { "host": "mx1.anonaddy.me", "provider": "addy.io" },
+    { "host": "mx2.anonaddy.me", "provider": "addy.io" },
+    { "host": "reply.addy.io", "provider": "addy.io" }
+  ]
+}

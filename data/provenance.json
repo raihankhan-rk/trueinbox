@@ -1,30 +1,30 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "sources": [
     {
       "source": "disposable-email-domains",
       "license": "CC0-1.0",
       "homepage": "https://github.com/disposable-email-domains/disposable-email-domains",
-      "fetchedAt": "2026-12-06",
-      "rawCount": 10520,
-      "acceptedCount": 10474,
+      "fetchedAt": "2026-12-07",
+      "rawCount": 10829,
+      "acceptedCount": 10760,
       "kind": "primary"
     },
     {
       "source": "7c-fakefilter",
       "license": "MIT",
       "homepage": "https://github.com/7c/fakefilter",
-      "fetchedAt": "2026-12-06",
-      "rawCount": 4082,
-      "acceptedCount": 1758,
+      "fetchedAt": "2026-12-07",
+      "rawCount": 4076,
+      "acceptedCount": 1784,
       "kind": "curated"
     },
     {
       "source": "emailondeck",
       "license": "UNKNOWN",
       "homepage": "https://github.com/GeroldSetz/emailondeck.com-domains",
-      "fetchedAt": "2026-12-06",
+      "fetchedAt": "2026-12-07",
       "rawCount": 1121,
       "acceptedCount": 142,
       "kind": "curated"
@@ -33,34 +33,34 @@
       "source": "unkn0w",
       "license": "MIT",
       "homepage": "https://github.com/unkn0w/disposable-email-domain-list",
-      "fetchedAt": "2026-12-06",
+      "fetchedAt": "2026-12-07",
       "rawCount": 3616,
-      "acceptedCount": 3105,
+      "acceptedCount": 3078,
       "kind": "curated"
     },
     {
       "source": "mattketmo",
       "license": "MIT",
       "homepage": "https://github.com/MattKetmo/EmailChecker",
-      "fetchedAt": "2026-12-06",
+      "fetchedAt": "2026-12-07",
       "rawCount": 2516,
-      "acceptedCount": 2260,
+      "acceptedCount": 2237,
       "kind": "curated"
     },
     {
       "source": "castle",
       "license": "MIT",
       "homepage": "https://github.com/castle/disposable-email-domains",
-      "fetchedAt": "2026-12-06",
+      "fetchedAt": "2026-12-07",
       "rawCount": 1000,
-      "acceptedCount": 573,
+      "acceptedCount": 609,
       "kind": "curated"
     },
     {
       "source": "trueinbox-manual",
       "license": "MIT",
       "homepage": "https://github.com/raihankhan-rk/trueinbox/blob/main/data/manual-disposable.json",
-      "fetchedAt": "2026-12-06",
+      "fetchedAt": "2026-12-07",
       "rawCount": 27,
       "acceptedCount": 27,
       "kind": "primary"

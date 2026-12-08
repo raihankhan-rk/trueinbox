@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "pinnedAt": "2026-12-06",
+  "pinnedAt": "2026-12-07",
   "method": "Time-split proxy: sha256 bucket <0.7 = train domains for fingerprint; ≥0.7 = future. Fingerprint = MX hosts/providers with ≥3 train domains, minus shared-mx. Recall = future domains with MX whose MX matches train fingerprint.",
-  "trainDomains": 7455,
-  "futureDomains": 3275,
-  "futureWithMx": 2241,
-  "trainHostCount": 244,
-  "hits": 1402,
-  "recall": 0.6256135653726015,
+  "trainDomains": 7669,
+  "futureDomains": 3345,
+  "futureWithMx": 2315,
+  "trainHostCount": 214,
+  "hits": 1435,
+  "recall": 0.6198704103671706,
   "minRecall": 0.5,
   "sample": [
     {
@@ -49,11 +49,6 @@
       "domain": "0n0ff.net",
       "mxHosts": ["mail1.mailcore.email", "mail2.mailcore.email"],
       "expectHit": true
-    },
-    {
-      "domain": "0rg.fr",
-      "mxHosts": ["mx1.mail.ovh.net", "mx2.mail.ovh.net", "mx3.mail.ovh.net"],
-      "expectHit": false
     },
     {
       "domain": "0w.ro",
@@ -239,11 +234,6 @@
       "expectHit": true
     },
     {
-      "domain": "33mail.com",
-      "mxHosts": ["aspmx.l.google.com", "alt1.aspmx.l.google.com", "alt2.aspmx.l.google.com"],
-      "expectHit": false
-    },
-    {
       "domain": "38yz.help",
       "mxHosts": [
         "route1.mx.cloudflare.net",
@@ -290,11 +280,6 @@
     {
       "domain": "51baidu.tech",
       "mxHosts": ["email.gravityengine.cc"],
-      "expectHit": true
-    },
-    {
-      "domain": "5nek.com",
-      "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
       "expectHit": true
     },
     {
@@ -475,6 +460,11 @@
       "expectHit": true
     },
     {
+      "domain": "acmail.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "acrossgracealley.com",
       "mxHosts": ["mx4.catchservers.net", "em4.catchservers.com"],
       "expectHit": true
@@ -567,7 +557,7 @@
     {
       "domain": "adsd.org",
       "mxHosts": ["mx.trouble-free.net"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "advantagewe.us",
@@ -816,11 +806,6 @@
       "expectHit": true
     },
     {
-      "domain": "alf5.com",
-      "mxHosts": ["mail.wallywatts.com", "mail.wabblywabble.com"],
-      "expectHit": true
-    },
-    {
       "domain": "alfaceti.com",
       "mxHosts": ["mail.wallywatts.com", "mail.wabblywabble.com"],
       "expectHit": true
@@ -900,6 +885,16 @@
       "expectHit": true
     },
     {
+      "domain": "alpineisle.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "alpinevine.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "alpinewe.us",
       "mxHosts": ["mail.casadorock.com"],
       "expectHit": true
@@ -912,7 +907,7 @@
     {
       "domain": "altrans.fr.nf",
       "mxHosts": ["altrans.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "aluminico.com",
@@ -922,7 +917,7 @@
     {
       "domain": "ama-trade.de",
       "mxHosts": ["mx.generic-isp.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "amberheadline.buzz",
@@ -1032,7 +1027,7 @@
     {
       "domain": "andalanglobal.app",
       "mxHosts": ["mail.pickelhost.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "ankiclub.space",
@@ -1456,6 +1451,11 @@
     {
       "domain": "azeqsd.fr.nf",
       "mxHosts": ["azeqsd.fr.nf"],
+      "expectHit": false
+    },
+    {
+      "domain": "azuremarsh.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -1723,6 +1723,11 @@
       "expectHit": true
     },
     {
+      "domain": "bodndhiro.cfd",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "boerakemail.com",
       "mxHosts": ["mx1.darkvilto.biz"],
       "expectHit": true
@@ -1750,6 +1755,11 @@
     {
       "domain": "boom114.ccwu.cc",
       "mxHosts": ["email.gravityengine.cc"],
+      "expectHit": true
+    },
+    {
+      "domain": "borealfern.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -1818,11 +1828,6 @@
       "expectHit": true
     },
     {
-      "domain": "breakthru.com",
-      "mxHosts": ["mx2.friendfinder.com", "mx3.friendfinder.com", "mx1.friendfinder.com"],
-      "expectHit": false
-    },
-    {
       "domain": "breezeamcfix.xyz",
       "mxHosts": ["mail.breezeamcfix.xyz"],
       "expectHit": false
@@ -1849,6 +1854,11 @@
     },
     {
       "domain": "brightfuturescharity.org.uk",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "brightpalm.cyou",
       "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
@@ -1929,7 +1939,7 @@
     {
       "domain": "bund.us",
       "mxHosts": ["mail.h-email.net"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "bunmail.one",
@@ -2001,14 +2011,9 @@
       "expectHit": true
     },
     {
-      "domain": "c2.hu",
-      "mxHosts": ["mail.c2.hu"],
-      "expectHit": false
-    },
-    {
       "domain": "cabiste.fr.nf",
       "mxHosts": ["cabiste.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "cafesui.com",
@@ -2018,11 +2023,21 @@
     {
       "domain": "calendro.fr.nf",
       "mxHosts": ["calendro.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "calirona.com",
       "mxHosts": ["mail.wallywatts.com", "mail.wabblywabble.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "calmisle.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "calmquill.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -2147,7 +2162,7 @@
     {
       "domain": "certexx.fr.nf",
       "mxHosts": ["certexx.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "ch.ma",
@@ -2339,6 +2354,11 @@
       "expectHit": true
     },
     {
+      "domain": "clearoak.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "cleverrepairs.xyz",
       "mxHosts": ["mail.cleverrepairs.xyz"],
       "expectHit": false
@@ -2438,6 +2458,11 @@
     },
     {
       "domain": "cnoilpress.com",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "coastaloak.bond",
       "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
@@ -2571,13 +2596,13 @@
       "expectHit": true
     },
     {
-      "domain": "coregridx.website",
-      "mxHosts": ["emailfake.com"],
+      "domain": "cosdas.com",
+      "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
       "expectHit": true
     },
     {
-      "domain": "cosdas.com",
-      "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
+      "domain": "coswz.com",
+      "mxHosts": ["mail.wallywatts.com", "mail.wabblywabble.com"],
       "expectHit": true
     },
     {
@@ -2598,7 +2623,7 @@
     {
       "domain": "courriel.fr.nf",
       "mxHosts": ["courriel.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "cozilla.pw",
@@ -2632,6 +2657,11 @@
         "route2.mx.cloudflare.net"
       ],
       "expectHit": false
+    },
+    {
+      "domain": "crisppalm.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
     },
     {
       "domain": "crogra.org",
@@ -2738,11 +2768,21 @@
     {
       "domain": "cyber-phone.eu",
       "mxHosts": ["mx.generic-isp.com"],
+      "expectHit": false
+    },
+    {
+      "domain": "cyberline.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
       "domain": "cyberlinkhub.com",
       "mxHosts": ["w4.aerospaceemail.com", "e4.aerospaceemail.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "cyouss.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -2768,11 +2808,6 @@
     {
       "domain": "dailycoolcare.xyz",
       "mxHosts": ["mail.dailycoolcare.xyz"],
-      "expectHit": false
-    },
-    {
-      "domain": "dailypolicywatch.com",
-      "mxHosts": ["mail.dailypolicywatch.com"],
       "expectHit": false
     },
     {
@@ -2887,6 +2922,11 @@
         "eforward1.registrar-servers.com"
       ],
       "expectHit": false
+    },
+    {
+      "domain": "deededll.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
     },
     {
       "domain": "defomail.com",
@@ -3025,12 +3065,12 @@
     {
       "domain": "disign-concept.eu",
       "mxHosts": ["mx.generic-isp.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "dispo.in",
       "mxHosts": ["mail.h-email.net"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "dispose.it",
@@ -3134,7 +3174,7 @@
     {
       "domain": "dotman.de",
       "mxHosts": ["mail.h-email.net"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "dr69.site",
@@ -3318,10 +3358,15 @@
     {
       "domain": "dump-email.info",
       "mxHosts": ["mx.generic-isp.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "dunamispfm.org",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "dunewise.bond",
       "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
@@ -3415,6 +3460,16 @@
       "expectHit": true
     },
     {
+      "domain": "echobright.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "echovivid.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "eckpcin.giize.com",
       "mxHosts": ["vietxf.com"],
       "expectHit": true
@@ -3472,11 +3527,6 @@
       "domain": "elerso.com",
       "mxHosts": ["mail.elerso.com"],
       "expectHit": false
-    },
-    {
-      "domain": "elifart.net",
-      "mxHosts": ["mx4.burnserver.com", "aero4.burnserver.com"],
-      "expectHit": true
     },
     {
       "domain": "elitemaint.xyz",
@@ -3607,6 +3657,11 @@
       "expectHit": true
     },
     {
+      "domain": "emberjuniper.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "emiratesannualuae.xyz",
       "mxHosts": ["mail.emiratesannualuae.xyz"],
       "expectHit": false
@@ -3679,6 +3734,11 @@
         "route3.mx.cloudflare.net"
       ],
       "expectHit": false
+    },
+    {
+      "domain": "esyline.com",
+      "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
+      "expectHit": true
     },
     {
       "domain": "eth2btc.info",
@@ -3876,6 +3936,11 @@
       "expectHit": true
     },
     {
+      "domain": "fahih.com",
+      "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
+      "expectHit": true
+    },
+    {
       "domain": "faizasoft.com",
       "mxHosts": [
         "route2.mx.cloudflare.net",
@@ -3927,7 +3992,7 @@
     {
       "domain": "fansworldwide.de",
       "mxHosts": ["mx.generic-isp.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "fantasy139.icu",
@@ -3996,7 +4061,7 @@
     {
       "domain": "fdsgsd.org",
       "mxHosts": ["mail.eye-mail.net"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "featcore.com",
@@ -4035,6 +4100,16 @@
     {
       "domain": "fenzhuai.top",
       "mxHosts": ["email.gravityengine.cc"],
+      "expectHit": true
+    },
+    {
+      "domain": "fernspring.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "fernumber.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -4206,6 +4281,11 @@
       "expectHit": false
     },
     {
+      "domain": "forgewillow.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "formatbento.me",
       "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
@@ -4257,6 +4337,11 @@
     {
       "domain": "freedompop.us",
       "mxHosts": ["mail.casadorock.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "freeemail.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -4327,6 +4412,11 @@
     {
       "domain": "fuckneo.org",
       "mxHosts": ["email.gravityengine.cc"],
+      "expectHit": true
+    },
+    {
+      "domain": "fulwark.com",
+      "mxHosts": ["mail.wallywatts.com", "mail.wabblywabble.com"],
       "expectHit": true
     },
     {
@@ -4410,7 +4500,7 @@
     {
       "domain": "galaxim.fr.nf",
       "mxHosts": ["galaxim.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "galaxy.tv",
@@ -4625,6 +4715,16 @@
     {
       "domain": "gkyd3vu.loseyourip.com",
       "mxHosts": ["vietxf.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "gladeplume.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "gladevale.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -4871,6 +4971,11 @@
       "expectHit": true
     },
     {
+      "domain": "grandtide.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "graphicdany.site",
       "mxHosts": ["tinyhost.shop"],
       "expectHit": true
@@ -5019,6 +5124,11 @@
       "expectHit": false
     },
     {
+      "domain": "haihic.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "halashao3.us.ci",
       "mxHosts": ["email.gravityengine.cc"],
       "expectHit": true
@@ -5036,6 +5146,11 @@
       "domain": "handrik.com",
       "mxHosts": ["mail.handrik.com"],
       "expectHit": false
+    },
+    {
+      "domain": "haowanyou.site",
+      "mxHosts": ["generator.email"],
+      "expectHit": true
     },
     {
       "domain": "happiseektest.com",
@@ -5065,7 +5180,7 @@
     {
       "domain": "hat-geld.de",
       "mxHosts": ["mx.generic-isp.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "hatespam.org",
@@ -5073,8 +5188,23 @@
       "expectHit": false
     },
     {
+      "domain": "havenjade.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "hawrong.com",
       "mxHosts": ["mail.casadorock.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "hazelkestrel.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "hazellantern.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -5328,11 +5458,6 @@
       "expectHit": true
     },
     {
-      "domain": "hulapla.de",
-      "mxHosts": ["mail.hulapla.de"],
-      "expectHit": false
-    },
-    {
       "domain": "hulkteam.cyou",
       "mxHosts": ["email.chatgpt.org.uk", "email.chatgpt.org.uk"],
       "expectHit": true
@@ -5551,6 +5676,11 @@
       "expectHit": true
     },
     {
+      "domain": "icmails.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "iconmal.com",
       "mxHosts": ["mail.iconmal.com"],
       "expectHit": false
@@ -5619,6 +5749,11 @@
       "domain": "ilyx7j5.theworkpc.com",
       "mxHosts": ["vietxf.com"],
       "expectHit": true
+    },
+    {
+      "domain": "ilyy.org",
+      "mxHosts": ["mail.ilyy.org"],
+      "expectHit": false
     },
     {
       "domain": "im5z.com",
@@ -5708,6 +5843,11 @@
     {
       "domain": "inkiny.com",
       "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "inletrich.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -5830,6 +5970,11 @@
       "expectHit": false
     },
     {
+      "domain": "jadehaven.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "jadenursery.top",
       "mxHosts": [
         "route2.mx.cloudflare.net",
@@ -5837,6 +5982,11 @@
         "route3.mx.cloudflare.net"
       ],
       "expectHit": false
+    },
+    {
+      "domain": "jadeshade.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
     },
     {
       "domain": "jaga.email",
@@ -5908,9 +6058,14 @@
       "expectHit": false
     },
     {
+      "domain": "jinhuo.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "jinva.fr.nf",
       "mxHosts": ["jinva.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "jiooq.com",
@@ -6127,6 +6282,11 @@
       "expectHit": false
     },
     {
+      "domain": "kestrelclear.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "ketimunfam.online",
       "mxHosts": ["generator.email"],
       "expectHit": true
@@ -6252,11 +6412,6 @@
       "expectHit": true
     },
     {
-      "domain": "kudimi.com",
-      "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
-      "expectHit": true
-    },
-    {
       "domain": "kulmeo.com",
       "mxHosts": ["mxb.mailgun.org", "mxa.mailgun.org"],
       "expectHit": false
@@ -6319,7 +6474,7 @@
     {
       "domain": "lacraffe.fr.nf",
       "mxHosts": ["lacraffe.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "lakeground.shop",
@@ -6706,7 +6861,7 @@
     {
       "domain": "mailbox80.biz",
       "mxHosts": ["mx.generic-isp.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "mailbox92.biz",
@@ -6802,6 +6957,11 @@
       "expectHit": false
     },
     {
+      "domain": "mailhotvippro.com",
+      "mxHosts": ["emailfake.com"],
+      "expectHit": true
+    },
+    {
       "domain": "mailinater.com",
       "mxHosts": ["mail.mailinater.com"],
       "expectHit": false
@@ -6809,7 +6969,7 @@
     {
       "domain": "mailinator.info",
       "mxHosts": ["mx.trouble-free.net"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "mailinator5.com",
@@ -6898,7 +7058,7 @@
     {
       "domain": "mailsafe.fr.nf",
       "mxHosts": ["mailsafe.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "mailscrap.com",
@@ -6990,6 +7150,11 @@
       "expectHit": false
     },
     {
+      "domain": "marshkeen.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "martenson-mail.mywire.org",
       "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
@@ -7052,7 +7217,7 @@
     {
       "domain": "mcdomaine.fr.nf",
       "mxHosts": ["mcdomaine.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "mchasd.eu.cc",
@@ -7095,6 +7260,11 @@
       "expectHit": false
     },
     {
+      "domain": "mekuron.com",
+      "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
+      "expectHit": true
+    },
+    {
       "domain": "melorvian.com",
       "mxHosts": ["mail.anonymmail.net"],
       "expectHit": true
@@ -7117,12 +7287,12 @@
     {
       "domain": "mesemails.fr.nf",
       "mxHosts": ["mesemails.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "mess-mails.fr.nf",
       "mxHosts": ["mess-mails.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "messibucu.click",
@@ -7151,6 +7321,11 @@
     {
       "domain": "mfsa.ru",
       "mxHosts": ["void.blackhole.mx"],
+      "expectHit": false
+    },
+    {
+      "domain": "miaoer.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -7259,9 +7434,14 @@
       "expectHit": false
     },
     {
+      "domain": "moneyemail.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "monmail.fr.nf",
       "mxHosts": ["monmail.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "moondyal.com",
@@ -7301,7 +7481,7 @@
     {
       "domain": "mr-email.fr.nf",
       "mxHosts": ["mr-email.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "mr24.co",
@@ -7541,7 +7721,7 @@
     {
       "domain": "musiku.studio",
       "mxHosts": ["mail.pickelhost.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "mycreativeinbox.com",
@@ -7618,6 +7798,11 @@
     {
       "domain": "myself.fr.nf",
       "mxHosts": ["myself.fr.nf"],
+      "expectHit": false
+    },
+    {
+      "domain": "mystores.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -7708,6 +7893,11 @@
     {
       "domain": "nbzmr.com",
       "mxHosts": ["mx4.catchservers.net", "em4.catchservers.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "nctime.com",
+      "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
       "expectHit": true
     },
     {
@@ -7890,6 +8080,16 @@
       "expectHit": false
     },
     {
+      "domain": "nobiulkaka.shop",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "noblevalley.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "nodejs.uk",
       "mxHosts": ["mail.jabmag.com"],
       "expectHit": true
@@ -7913,6 +8113,11 @@
       "expectHit": false
     },
     {
+      "domain": "nomanihiqe.shop",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "noreply.fr",
       "mxHosts": ["smtp.yopmail.com"],
       "expectHit": true
@@ -7920,7 +8125,7 @@
     {
       "domain": "nospamthanks.info",
       "mxHosts": ["mx.generic-isp.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "notipr.com",
@@ -8053,6 +8258,11 @@
       "expectHit": true
     },
     {
+      "domain": "oakdusk.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "ocbxpz3.camdvr.org",
       "mxHosts": ["vietxf.com"],
       "expectHit": true
@@ -8060,6 +8270,11 @@
     {
       "domain": "ochrecoursecapstone.lol",
       "mxHosts": ["mail.ochrecoursecapstone.lol"],
+      "expectHit": false
+    },
+    {
+      "domain": "ochrelean.lol",
+      "mxHosts": ["mail.ochrelean.lol"],
       "expectHit": false
     },
     {
@@ -8197,6 +8412,11 @@
       "expectHit": true
     },
     {
+      "domain": "orchardlotus.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "ordite.com",
       "mxHosts": ["mail.ordite.com"],
       "expectHit": false
@@ -8224,6 +8444,11 @@
     {
       "domain": "otpku.com",
       "mxHosts": ["generator.email"],
+      "expectHit": true
+    },
+    {
+      "domain": "ottertidal.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -8361,6 +8586,11 @@
       "expectHit": false
     },
     {
+      "domain": "pebbleglade.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "pebblepouch.shop",
       "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
@@ -8435,6 +8665,16 @@
       "expectHit": false
     },
     {
+      "domain": "pijan.my",
+      "mxHosts": ["emailfake.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "pinepolar.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "pingddns.net",
       "mxHosts": ["smtp.oneb.net"],
       "expectHit": true
@@ -8466,7 +8706,7 @@
     {
       "domain": "plexolan.de",
       "mxHosts": ["mx.generic-isp.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "plhk.ru",
@@ -8482,6 +8722,11 @@
       "domain": "ploki.fr",
       "mxHosts": ["mail.protonmail.ch", "mailsec.protonmail.ch"],
       "expectHit": false
+    },
+    {
+      "domain": "plumetrue.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
     },
     {
       "domain": "plw.me",
@@ -8515,7 +8760,7 @@
     {
       "domain": "pokemons1.fr.nf",
       "mxHosts": ["pokemons1.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "polaramccare.xyz",
@@ -8540,7 +8785,7 @@
     {
       "domain": "pookmail.com",
       "mxHosts": ["mail.h-email.net"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "popcornfly.com",
@@ -8565,7 +8810,7 @@
     {
       "domain": "poubelle.fr.nf",
       "mxHosts": ["poubelle.fr.nf"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "pox2.com",
@@ -8604,7 +8849,7 @@
     {
       "domain": "premium-mail.fr",
       "mxHosts": ["mx.generic-isp.com"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "pricegh.com",
@@ -8635,6 +8880,11 @@
       "domain": "primemaint.xyz",
       "mxHosts": ["mail.primemaint.xyz"],
       "expectHit": false
+    },
+    {
+      "domain": "primeoak.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
     },
     {
       "domain": "prismballlabyrinth.lol",
@@ -8709,6 +8959,11 @@
       "domain": "puppetmail.de",
       "mxHosts": ["mail1.puppetmail.de"],
       "expectHit": false
+    },
+    {
+      "domain": "puredune.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
     },
     {
       "domain": "purelogistics.org",
@@ -8842,11 +9097,6 @@
       "domain": "qydxproapi.store",
       "mxHosts": ["email.gravityengine.cc"],
       "expectHit": true
-    },
-    {
-      "domain": "qytechs.cn",
-      "mxHosts": ["park-mx.above.com"],
-      "expectHit": false
     },
     {
       "domain": "r4nd0m.de",
@@ -9066,8 +9316,28 @@
       "expectHit": true
     },
     {
+      "domain": "ribbonhalve.lol",
+      "mxHosts": ["mail.ribbonhalve.lol"],
+      "expectHit": false
+    },
+    {
+      "domain": "richisle.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "riddermark.de",
       "mxHosts": ["mail.mailinator.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "ridgezesty.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
+      "domain": "ridgezesty10.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -9116,6 +9386,11 @@
       "expectHit": false
     },
     {
+      "domain": "robinclear.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "roborena.com",
       "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
       "expectHit": true
@@ -9124,11 +9399,6 @@
       "domain": "robot-mail.com",
       "mxHosts": ["mail.robot-mail.com"],
       "expectHit": false
-    },
-    {
-      "domain": "rohoza.com",
-      "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
-      "expectHit": true
     },
     {
       "domain": "rollindo.agency",
@@ -9162,6 +9432,11 @@
     {
       "domain": "royaldoodles.org",
       "mxHosts": ["mail.casadorock.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "royalpalml.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -9236,7 +9511,7 @@
     {
       "domain": "sada-sd.cc",
       "mxHosts": ["mail.eye-mail.net"],
-      "expectHit": true
+      "expectHit": false
     },
     {
       "domain": "sadfg.indevs.in",
@@ -9251,6 +9526,11 @@
     {
       "domain": "safetymail.info",
       "mxHosts": ["mail.mailinator.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "sagewood.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -9338,11 +9618,6 @@
       "expectHit": false
     },
     {
-      "domain": "semar.edu.pl",
-      "mxHosts": ["mail.semar.edu.pl"],
-      "expectHit": false
-    },
-    {
       "domain": "sendapp.uk",
       "mxHosts": ["recv306.erinn.biz", "recv300.erinn.biz", "recv301.erinn.biz"],
       "expectHit": true
@@ -9413,8 +9688,18 @@
       "expectHit": false
     },
     {
+      "domain": "shadeazure.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "sharedmailbox.org",
       "mxHosts": ["ereg4.brushemail.com", "wreg4.brushemail.com"],
+      "expectHit": true
+    },
+    {
+      "domain": "sharpharbor.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -9459,6 +9744,11 @@
     {
       "domain": "shopvipduzk666.shop",
       "mxHosts": ["tinyhost.shop"],
+      "expectHit": true
+    },
+    {
+      "domain": "shoreiris.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -9546,6 +9836,11 @@
       "expectHit": true
     },
     {
+      "domain": "skyglade.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "skyhopenb.shop",
       "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
@@ -9593,6 +9888,11 @@
       "domain": "smartamccare.xyz",
       "mxHosts": ["mail.smartamccare.xyz"],
       "expectHit": false
+    },
+    {
+      "domain": "smartfable.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
     },
     {
       "domain": "smartfixgulf.xyz",
@@ -9688,6 +9988,11 @@
       "expectHit": true
     },
     {
+      "domain": "solidplume.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "songsign.com",
       "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
       "expectHit": true
@@ -9716,11 +10021,6 @@
       "domain": "spam.ceo",
       "mxHosts": ["mx.discard.email"],
       "expectHit": true
-    },
-    {
-      "domain": "spamarrest.com",
-      "mxHosts": ["smtp.spamarrest.com"],
-      "expectHit": false
     },
     {
       "domain": "spambob.net",
@@ -9838,6 +10138,11 @@
       "expectHit": true
     },
     {
+      "domain": "starcalm.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "starmail.net",
       "mxHosts": ["mx.smtp.is"],
       "expectHit": true
@@ -9922,6 +10227,11 @@
       "expectHit": false
     },
     {
+      "domain": "sunmaple.cyou",
+      "mxHosts": ["email.chatgpt.org.uk"],
+      "expectHit": true
+    },
+    {
       "domain": "sunvaultreader.lol",
       "mxHosts": ["mail.sunvaultreader.lol"],
       "expectHit": false
@@ -9959,6 +10269,11 @@
     {
       "domain": "swift-mail.net",
       "mxHosts": ["mx4.beavis99.com", "mx4.beavis99.net"],
+      "expectHit": true
+    },
+    {
+      "domain": "swiftsummit.bond",
+      "mxHosts": ["email.chatgpt.org.uk"],
       "expectHit": true
     },
     {
@@ -10045,6 +10360,11 @@
       "expectHit": false
     },
     {
+      "domain": "tasselbend.xyz",
+      "mxHosts": ["mail.tasselbend.xyz"],
+      "expectHit": false
+    },
+    {
       "domain": "tasselsway.lol",
       "mxHosts": ["mail.tasselsway.lol"],
       "expectHit": false
@@ -10102,354 +10422,6 @@
     {
       "domain": "temp-mail.freeddns.org",
       "mxHosts": ["email.chatgpt.org.uk"],
-      "expectHit": true
-    },
-    {
-      "domain": "temp-mail.gg",
-      "mxHosts": ["mx.zoho.com", "mx2.zoho.com", "mx3.zoho.com"],
-      "expectHit": false
-    },
-    {
-      "domain": "temp-mail.lol",
-      "mxHosts": ["mail-server-1.tronics.dev"],
-      "expectHit": false
-    },
-    {
-      "domain": "temp-mail.pp.ua",
-      "mxHosts": ["lax-us.mx.axel.lotto"],
-      "expectHit": false
-    },
-    {
-      "domain": "temp-mailer.dynv6.net",
-      "mxHosts": ["email.chatgpt.org.uk.temp-mailer.dynv6.net"],
-      "expectHit": true
-    },
-    {
-      "domain": "tempblockchain.com",
-      "mxHosts": ["smtp.oneb.net"],
-      "expectHit": true
-    },
-    {
-      "domain": "tempe-mail.com",
-      "mxHosts": ["mail03.tempe-mail.com", "mail04.tempe-mail.com", "mail01.tempe-mail.com"],
-      "expectHit": false
-    },
-    {
-      "domain": "tempebossok.my.id",
-      "mxHosts": ["emailfake.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "tempemail.nyc.mn",
-      "mxHosts": ["mail.cleantempmail.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "tempfastmail.com",
-      "mxHosts": [
-        "route1.mx.cloudflare.net",
-        "route3.mx.cloudflare.net",
-        "route2.mx.cloudflare.net"
-      ],
-      "expectHit": false
-    },
-    {
-      "domain": "tempinbox.xyz",
-      "mxHosts": ["mail.tempinbox.xyz"],
-      "expectHit": false
-    },
-    {
-      "domain": "tempmail.at",
-      "mxHosts": ["mail.trashmail.de"],
-      "expectHit": true
-    },
-    {
-      "domain": "tempmail.cc",
-      "mxHosts": ["mx.tempmail.cc"],
-      "expectHit": false
-    },
-    {
-      "domain": "tempmail.cn",
-      "mxHosts": ["mail.mailtool.me"],
-      "expectHit": false
-    },
-    {
-      "domain": "tempmail.io.vn",
-      "mxHosts": ["mail.tempmail.io.vn"],
-      "expectHit": false
-    },
-    {
-      "domain": "tempmail.it",
-      "mxHosts": ["mail0001.tempmail.it"],
-      "expectHit": false
-    },
-    {
-      "domain": "tempmail.ninja",
-      "mxHosts": ["aspmx.l.google.com", "alt1.aspmx.l.google.com", "alt2.aspmx.l.google.com"],
-      "expectHit": false
-    },
-    {
-      "domain": "tempmail2.com",
-      "mxHosts": [
-        "eforward1.registrar-servers.com",
-        "eforward2.registrar-servers.com",
-        "eforward3.registrar-servers.com"
-      ],
-      "expectHit": false
-    },
-    {
-      "domain": "tempmailto.com",
-      "mxHosts": ["mail.tempmailto.com"],
-      "expectHit": false
-    },
-    {
-      "domain": "temporarly.com",
-      "mxHosts": ["mail.temporarly.com"],
-      "expectHit": false
-    },
-    {
-      "domain": "temporarmail.edu.pl",
-      "mxHosts": ["mail.temporarmail.edu.pl"],
-      "expectHit": false
-    },
-    {
-      "domain": "temporary-mail.net",
-      "mxHosts": ["mail.temporary-mail.net"],
-      "expectHit": true
-    },
-    {
-      "domain": "temporaryemail.net",
-      "mxHosts": [
-        "route3.mx.cloudflare.net",
-        "route1.mx.cloudflare.net",
-        "route2.mx.cloudflare.net"
-      ],
-      "expectHit": false
-    },
-    {
-      "domain": "tempr.email",
-      "mxHosts": ["mx.discard.email"],
-      "expectHit": true
-    },
-    {
-      "domain": "tenull.com",
-      "mxHosts": ["mail1.mailcore.email", "mail2.mailcore.email"],
-      "expectHit": true
-    },
-    {
-      "domain": "tfbnw.id.vn",
-      "mxHosts": ["tempmail.tw"],
-      "expectHit": true
-    },
-    {
-      "domain": "tfbnw.xyz",
-      "mxHosts": ["tempmail.tw"],
-      "expectHit": true
-    },
-    {
-      "domain": "tffv4a3.kozow.com",
-      "mxHosts": ["vietxf.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "thaihp.net",
-      "mxHosts": ["generator.email"],
-      "expectHit": true
-    },
-    {
-      "domain": "thanhnhontienbao.com",
-      "mxHosts": ["tinyhost.shop"],
-      "expectHit": true
-    },
-    {
-      "domain": "thatim.info",
-      "mxHosts": ["smtp.secureserver.net", "mailstore1.secureserver.net"],
-      "expectHit": false
-    },
-    {
-      "domain": "thebest73.shop",
-      "mxHosts": [
-        "route1.mx.cloudflare.net",
-        "route2.mx.cloudflare.net",
-        "route3.mx.cloudflare.net"
-      ],
-      "expectHit": false
-    },
-    {
-      "domain": "thediamants.org",
-      "mxHosts": ["aspmx.l.google.com", "alt2.aspmx.l.google.com", "alt1.aspmx.l.google.com"],
-      "expectHit": false
-    },
-    {
-      "domain": "thelightningmail.net",
-      "mxHosts": ["mail.casadorock.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "theteastory.info",
-      "mxHosts": ["mta-gw.infomaniak.ch"],
-      "expectHit": false
-    },
-    {
-      "domain": "thex.ro",
-      "mxHosts": ["mx.zoho.com", "mx2.zoho.com"],
-      "expectHit": false
-    },
-    {
-      "domain": "thichmmo.com",
-      "mxHosts": ["emailfake.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "thirifara.com",
-      "mxHosts": ["mail1.mailcore.email", "mail2.mailcore.email"],
-      "expectHit": true
-    },
-    {
-      "domain": "thraml.com",
-      "mxHosts": ["park-mx.above.com"],
-      "expectHit": false
-    },
-    {
-      "domain": "thuha99.com",
-      "mxHosts": ["emailfake.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "thuongxg.com",
-      "mxHosts": ["emailfake.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "thxmate.com",
-      "mxHosts": ["mail.mailinator.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "tianmi.me",
-      "mxHosts": [
-        "route3.mx.cloudflare.net",
-        "route2.mx.cloudflare.net",
-        "route1.mx.cloudflare.net"
-      ],
-      "expectHit": false
-    },
-    {
-      "domain": "tikmail.org",
-      "mxHosts": ["smtp.oneb.net"],
-      "expectHit": true
-    },
-    {
-      "domain": "tiktakgrabber.com",
-      "mxHosts": ["smtp.oneb.net"],
-      "expectHit": true
-    },
-    {
-      "domain": "tilalalghafmaintenance.com",
-      "mxHosts": ["mail.tilalalghafmaintenance.com"],
-      "expectHit": false
-    },
-    {
-      "domain": "tilumo.cfd",
-      "mxHosts": ["tinyhost.shop"],
-      "expectHit": true
-    },
-    {
-      "domain": "tinyroomlife.me",
-      "mxHosts": ["email.chatgpt.org.uk"],
-      "expectHit": true
-    },
-    {
-      "domain": "tinyshortcuts.click",
-      "mxHosts": ["email.chatgpt.org.uk"],
-      "expectHit": true
-    },
-    {
-      "domain": "tivo.camdvr.org",
-      "mxHosts": ["smtp.yopmail.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "tk4em7sk.icu",
-      "mxHosts": ["email.chatgpt.org.uk"],
-      "expectHit": true
-    },
-    {
-      "domain": "tlpn.org",
-      "mxHosts": ["park-mx.above.com"],
-      "expectHit": false
-    },
-    {
-      "domain": "tmail.link",
-      "mxHosts": ["tmail.link"],
-      "expectHit": false
-    },
-    {
-      "domain": "tmail.ws",
-      "mxHosts": ["mx.moakt.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "tmail9.com",
-      "mxHosts": ["mail.jar4.cn"],
-      "expectHit": true
-    },
-    {
-      "domain": "tmailbox.site",
-      "mxHosts": ["tempm.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "tmailor.net",
-      "mxHosts": ["smtp.oneb.net"],
-      "expectHit": true
-    },
-    {
-      "domain": "tmpkit.com",
-      "mxHosts": [
-        "route3.mx.cloudflare.net",
-        "route1.mx.cloudflare.net",
-        "route2.mx.cloudflare.net"
-      ],
-      "expectHit": false
-    },
-    {
-      "domain": "tocuda.cloud",
-      "mxHosts": ["mx.tocuda.cloud"],
-      "expectHit": false
-    },
-    {
-      "domain": "toiea.com",
-      "mxHosts": ["srv4.rejecthost.com", "em4.rejecthost.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "tokfly.org",
-      "mxHosts": ["email.chatgpt.org.uk"],
-      "expectHit": true
-    },
-    {
-      "domain": "tonaeto.com",
-      "mxHosts": ["mail.wabblywabble.com", "mail.wallywatts.com"],
-      "expectHit": true
-    },
-    {
-      "domain": "tonne.to",
-      "mxHosts": ["tja.papierkorb.me"],
-      "expectHit": true
-    },
-    {
-      "domain": "toolnator.plus",
-      "mxHosts": [
-        "route1.mx.cloudflare.net",
-        "route2.mx.cloudflare.net",
-        "route3.mx.cloudflare.net"
-      ],
-      "expectHit": false
-    },
-    {
-      "domain": "toolourles.tech",
-      "mxHosts": ["generator.email"],
       "expectHit": true
     }
   ]

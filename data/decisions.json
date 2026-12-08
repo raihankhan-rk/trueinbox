@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "removals": [
     {
       "domain": "mooo.com",
@@ -312,5 +312,20 @@
     "sources": "Added gated curated sources: 7c/fakefilter, emailondeck, unkn0w, MattKetmo, castle. Multi-source \u22652 agreement; Tranco-100k gated.",
     "typo_reason": "New reason code typo_domain for provider misspellings.",
     "mx_api": "mxTimeoutMs (default 2500); reasons nxdomain / mx_lookup_failed; unmatched MX confidence demoted to likely."
+  },
+  "v0_3_1": {
+    "summary": "Benchmark regression fix: exclusive infra fingerprint, reserved-IP reject, parent-walk restore, relay MX, static FP removals, suspicious heuristics, MX FP gate.",
+    "force_remove_added": [
+      "gaggle.net",
+      "vfemail.net",
+      "c2.hu",
+      "xmail.com",
+      "33mail.com",
+      "privacy.net",
+      "email.net",
+      "mijnhva.nl"
+    ],
+    "relay_added": ["33mail.com"],
+    "notes": "33mail.com classified as relay (alias-forwarding), not disposable. Ambiguous Tranco keep-disposable entries removed pending evidence they are throwaway."
   }
 }

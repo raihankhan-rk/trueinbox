@@ -1,34 +1,23 @@
 import { defineConfig } from 'tsup'
 
-export default defineConfig([
-  {
-    entry: {
-      index: 'src/index.ts',
-      doh: 'src/doh.ts',
-    },
-    format: ['esm', 'cjs'],
-    dts: true,
-    sourcemap: false,
-    clean: true,
-    treeshake: true,
-    splitting: false,
-    target: 'es2022',
-    platform: 'neutral',
-    outDir: 'dist',
+/**
+ * Single build so index / doh / node share one data chunk (avoids double-embedding
+ * the disposable lists in the node entry).
+ */
+export default defineConfig({
+  entry: {
+    index: 'src/index.ts',
+    doh: 'src/doh.ts',
+    node: 'src/node.ts',
   },
-  {
-    entry: {
-      node: 'src/node.ts',
-    },
-    format: ['esm', 'cjs'],
-    dts: true,
-    sourcemap: false,
-    clean: false,
-    treeshake: true,
-    splitting: false,
-    target: 'es2022',
-    platform: 'node',
-    outDir: 'dist',
-    external: ['node:dns/promises', 'node:dns'],
-  },
-])
+  format: ['esm', 'cjs'],
+  dts: true,
+  sourcemap: false,
+  clean: true,
+  treeshake: true,
+  splitting: true,
+  target: 'es2022',
+  platform: 'neutral',
+  outDir: 'dist',
+  external: ['node:dns/promises', 'node:dns'],
+})

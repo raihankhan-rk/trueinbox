@@ -52,10 +52,10 @@ Reason codes of note:
 
 1. **Allowlist precedence** — Gmail, Outlook, Yahoo, iCloud, Proton, Zoho, Fastmail, Tuta, major ISPs/regionals, privacy providers (Posteo, mailbox.org, cock.li, …), plus `edu` / `gov` / `mil` can never be flagged disposable.
 2. **Shared-infrastructure denylist** — FreeDNS/No-IP/DuckDNS/free-hosting/free-subdomain _parents_ (e.g. `mooo.com`, `usa.cc`) are never listed; only specific burner children may be.
-3. **Exact disposable match by default** — parent/registrable walk applies only to `wildcard-disposable.json` (services that mint subdomains). Stops FPs like `basil.nowhere.org`.
+3. **Parent disposable matching** — listed disposable parents match children again (0.1.0 / 0.3.1), but shared-infrastructure parents never do, and allowlist always wins first.
 4. **CI collision guards** — disposable entries are checked against allowlist, relays, shared parents, and a pinned Tranco top-10k snapshot. Collisions fail CI unless justified in `data/exceptions.json`.
-5. **Independent FP scan** — `pnpm eval:fp` covers Tranco 100k + universities + real-address corpora (kernel/Enron-seed/SpamAssassin-seed) + a pinned Tranco 1M sample. Untriaged hits fail CI.
-6. **Live + holdout eval** — harvest recall, holdout precision, and gated multi-source holdout recall.
+5. **Independent FP scan** — `pnpm eval:fp` covers Tranco 100k + universities + real-address corpora + Tranco 1M sample. Untriaged hits fail CI. MX layer also has a pinned out-of-sample regression gate (`pnpm eval:fp-mx`).
+6. **Live + holdout eval** — harvest recall, holdout precision, gated multi-source holdout recall, subdomain parent-walk recall.
 7. **No SMTP probing** — we never talk to recipient servers.
 
 Wrongly flagged? Open an issue with the [wrongly flagged domain](.github/ISSUE_TEMPLATE/wrongly-flagged-domain.md) template.
@@ -96,9 +96,9 @@ await checkDoh('x@brand-new.xyz', { mx: true })
 
 ## Detection layers
 
-1. **Offline signals** — normalize → allowlist → relay → typo → static disposable (exact + wildcard parents).
-2. **Network signals** (`mx: true`) — resolve MX (and A of MX) under a time budget; match `data/infra.json` fingerprint minus `shared-mx` exclusions. Fail-open on DNS errors.
-3. **Optional weak heuristics** — never disposable alone; may yield `suspicious`.
+1. **Offline signals** — normalize → allowlist → relay → typo → static disposable (exact + parent/registrable walk; shared-infrastructure parents skipped).
+2. **Network signals** (`mx: true`) — relay MX infrastructure first (SimpleLogin / addy.io custom domains → `relay`), then exclusive MX host/IP fingerprint under a time budget. Curated MX seeds are **strong** only when they are the primary (lowest-preference) MX — a backup seed behind Google / Microsoft 365 / Zoho / Fastmail / Proton / iCloud / Yahoo is moderate and cannot disposable alone. Fail-open on DNS errors. A lookups are parallel; DNS answers use a process-wide TTL cache by default (~5 min for negative answers).
+3. **Optional weak heuristics** (`tld_prior` + `lexical`) — never disposable alone; may yield `suspicious`.
 4. **Combiner** — deterministic evidence → verdict (see Confidence above).
 
 ## Data
@@ -109,8 +109,9 @@ await checkDoh('x@brand-new.xyz', { mx: true })
 | `data/relay.json`                 | Privacy relay domains + provider labels            |
 | `data/allowlist.json`             | Never-flag domains / suffixes                      |
 | `data/mx-hosts.json`              | Seed disposable MX hostnames                       |
-| `data/infra.json`                 | MX-host + MX-IP fingerprint (≥3 burner clusters)   |
-| `data/shared-mx.json`             | Mainstream / forwarding / parking MX exclusions    |
+| `data/infra.json`                 | Exclusive MX-host + MX-IP fingerprint              |
+| `data/shared-mx.json`             | Mainstream / hosting / forwarding MX exclusions    |
+| `data/relay-mx.json`              | Privacy-relay MX hosts (custom-domain → `relay`)   |
 | `data/wildcard-disposable.json`   | Parents whose subdomains are also disposable       |
 | `data/typo-domains.json`          | Provider misspellings (`typo_domain` reason)       |
 | `data/shared-infrastructure.json` | FreeDNS/DDNS/free-subdomain parents never listed   |
@@ -127,11 +128,13 @@ pnpm data:build-infra      # rebuild MX host/IP fingerprint
 pnpm data:guard            # CI collision checks
 pnpm eval:harvest          # pull live temp-mail domains (network)
 pnpm eval:fp-dns           # pinned DNS-snapshot FP gate
+pnpm eval:fp-mx            # in-sample 716 Tranco MX FP regression
+pnpm eval:fp-mx-live       # rotating date-seeded Tranco 100k–1M live DoH gate
 pnpm eval:temporal         # future-domain recall ≥ 50%
 pnpm eval:all              # curated + live + FP + holdout + DNS FP
 ```
 
-A weekly GitHub Action runs `data:update` and opens a PR (never auto-merges). The **harvester** daily workflow (see `harvester/`) scrapes / aggregates candidates and opens a **data review PR only** — it never publishes to npm. Harvester code is not part of the published package.
+A weekly GitHub Action runs `data:update` and opens a PR (never auto-merges). The **harvester** daily workflow (see `harvester/`) scrapes / aggregates candidates and opens a **data review PR only** — it never publishes to npm. Harvester code is not part of the published package. The **MX FP live** workflow (`.github/workflows/fp-mx-live.yml`) runs on PRs / main / daily schedule and is required for release confidence.
 
 ### Sources & licenses
 
@@ -167,6 +170,18 @@ CI fails on untriaged hits across:
 ### Bundle & latency
 
 Measured with `pnpm measure` after build. Core runtime dependency: **tldts** only (PSL + IDN).
+
+Independent DoH re-benchmark (2026-12-07, Cloudflare/Google, default 1.5 s budget, 400 never-queried Tranco domains):
+
+| Case                             | p50    | p95            | Notes                                                                        |
+| -------------------------------- | ------ | -------------- | ---------------------------------------------------------------------------- |
+| Cold legit (c=1)                 | ~72 ms | **~0.8–0.9 s** | Resolver-bound; budget clips the tail                                        |
+| Same domains repeated in-process | ~12 ms | ~187 ms        | Mixed; NODATA/no-MX were only cached 30 s before 0.3.1’s ~5 min negative TTL |
+| Cache hits only                  | —      | **&lt;1 ms**   | Warm process cache                                                           |
+
+Do **not** treat a tiny same-host sample (~88 ms p95) as the cold-path number — cold p95 on unseen domains is ~0.8–0.9 s.
+
+Published pack ships `dist/` only; JSON data is embedded once in the shared chunk (`index` / `doh` / `node` share it).
 
 ## Contributing
 

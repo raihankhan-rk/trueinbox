@@ -1,34 +1,10 @@
 {
   "version": 1,
-  "description": "Privacy email relays. These are NEVER classified as disposable — verdict is always 'relay'.",
+  "description": "Privacy email relays. These are NEVER classified as disposable \u2014 verdict is always 'relay'.",
   "domains": [
     {
-      "domain": "privaterelay.appleid.com",
-      "provider": "Apple Hide My Email"
-    },
-    {
-      "domain": "mozmail.com",
-      "provider": "Firefox Relay"
-    },
-    {
-      "domain": "simplelogin.com",
-      "provider": "SimpleLogin"
-    },
-    {
-      "domain": "simplelogin.co",
-      "provider": "SimpleLogin"
-    },
-    {
-      "domain": "simplelogin.io",
-      "provider": "SimpleLogin"
-    },
-    {
-      "domain": "silomails.com",
-      "provider": "SimpleLogin"
-    },
-    {
-      "domain": "aliasbot.co",
-      "provider": "SimpleLogin"
+      "domain": "33mail.com",
+      "provider": "33mail"
     },
     {
       "domain": "8alias.com",
@@ -39,20 +15,16 @@
       "provider": "SimpleLogin"
     },
     {
+      "domain": "addy.io",
+      "provider": "addy.io"
+    },
+    {
       "domain": "aleeas.com",
       "provider": "SimpleLogin"
     },
     {
-      "domain": "slmail.me",
+      "domain": "aliasbot.co",
       "provider": "SimpleLogin"
-    },
-    {
-      "domain": "slmails.com",
-      "provider": "SimpleLogin"
-    },
-    {
-      "domain": "addy.io",
-      "provider": "addy.io"
     },
     {
       "domain": "anonaddy.com",
@@ -67,12 +39,44 @@
       "provider": "DuckDuckGo Email Protection"
     },
     {
-      "domain": "passmail.net",
-      "provider": "Proton Pass Hide-my-email"
+      "domain": "mozmail.com",
+      "provider": "Firefox Relay"
     },
     {
       "domain": "passfwd.com",
       "provider": "Proton Pass Hide-my-email"
+    },
+    {
+      "domain": "passmail.net",
+      "provider": "Proton Pass Hide-my-email"
+    },
+    {
+      "domain": "privaterelay.appleid.com",
+      "provider": "Apple Hide My Email"
+    },
+    {
+      "domain": "silomails.com",
+      "provider": "SimpleLogin"
+    },
+    {
+      "domain": "simplelogin.co",
+      "provider": "SimpleLogin"
+    },
+    {
+      "domain": "simplelogin.com",
+      "provider": "SimpleLogin"
+    },
+    {
+      "domain": "simplelogin.io",
+      "provider": "SimpleLogin"
+    },
+    {
+      "domain": "slmail.me",
+      "provider": "SimpleLogin"
+    },
+    {
+      "domain": "slmails.com",
+      "provider": "SimpleLogin"
     }
   ]
 }

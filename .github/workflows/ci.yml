@@ -62,6 +62,9 @@ jobs:
       - name: DNS-snapshot FP gate
         run: pnpm eval:fp-dns
 
+      - name: Out-of-sample MX FP regression gate
+        run: pnpm eval:fp-mx
+
       - name: Measure (informational)
         if: matrix.node == 22
         run: pnpm measure

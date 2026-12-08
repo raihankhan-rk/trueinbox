@@ -9,9 +9,11 @@ describe('isDisposable (sync offline)', () => {
     expect(isDisposable('x@guerrillamail.com')).toBe(true)
   })
 
-  it('matches subdomains only for wildcard disposable parents', () => {
+  it('matches subdomains of listed disposable parents', () => {
     expect(isDisposable('x@a.b.mailinator.com')).toBe(true)
-    // Non-wildcard parents must not flag unrelated subdomains
+    expect(isDisposable('x@abc.dropmail.me')).toBe(true)
+    expect(isDisposable('x@user.emlhub.com')).toBe(true)
+    // Force-removed / non-listed parents must not flag children
     expect(isDisposable('andi@basil.nowhere.org')).toBe(false)
     expect(isDisposable('x@aep.e-mail.com')).toBe(false)
   })

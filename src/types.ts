@@ -100,6 +100,7 @@ export type SignalId =
   | 'infra_mx'
   | 'infra_ip'
   | 'tld_prior'
+  | 'lexical'
   | 'mail_auth'
   | 'rdap_age'
   | 'feed'
@@ -126,11 +127,12 @@ export type Evidence =
   | {
       signal: 'infra_mx'
       leaning: 'disposable'
-      strength: 'strong'
+      strength: 'strong' | 'moderate'
       mxHost: string
       matched: string
       cluster: string
       seen: number
+      exclusive?: boolean
     }
   | {
       signal: 'infra_ip'
@@ -148,7 +150,7 @@ export type Evidence =
       ageDays: number
     }
   | {
-      signal: 'tld_prior' | 'mail_auth'
+      signal: 'tld_prior' | 'lexical' | 'mail_auth'
       leaning: 'disposable'
       strength: 'weak'
       detail: string
@@ -191,9 +193,14 @@ export type DnsMxStatus = 'ok' | 'nodata' | 'nxdomain' | 'error'
 
 export interface DnsMxResult {
   status: DnsMxStatus
+  /** MX exchange hosts, sorted by ascending preference (primary first). */
   hosts: string[]
+  /** Parallel preference values for `hosts` when known (same order). */
+  priorities?: number[]
   ttl?: number
   detail?: string
+  /** SOA minimum / negative TTL hint in seconds when the resolver provides one. */
+  negativeTtl?: number
 }
 
 export interface DnsAResult {
@@ -201,6 +208,8 @@ export interface DnsAResult {
   ips: string[]
   ttl?: number
   detail?: string
+  /** SOA minimum / negative TTL hint in seconds when the resolver provides one. */
+  negativeTtl?: number
 }
 
 /**

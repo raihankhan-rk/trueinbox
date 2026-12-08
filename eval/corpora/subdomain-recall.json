@@ -1,0 +1,4008 @@
+{
+  "version": 1,
+  "minRecall": 0.95,
+  "n": 1000,
+  "domains": [
+    {
+      "domain": "0gyenlcce.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "12.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "2xqgun.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "0vomphqb.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "11852dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "1195dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "1.emailfake.ml",
+      "parent": "emailfake.ml"
+    },
+    {
+      "domain": "2.emailfake.ml",
+      "parent": "emailfake.ml"
+    },
+    {
+      "domain": "3.emailfake.ml",
+      "parent": "emailfake.ml"
+    },
+    {
+      "domain": "1.fackme.gq",
+      "parent": "fackme.gq"
+    },
+    {
+      "domain": "2.fackme.gq",
+      "parent": "fackme.gq"
+    },
+    {
+      "domain": "3.fackme.gq",
+      "parent": "fackme.gq"
+    },
+    {
+      "domain": "1.moakt.co",
+      "parent": "moakt.co"
+    },
+    {
+      "domain": "enter.moakt.co",
+      "parent": "moakt.co"
+    },
+    {
+      "domain": "gmail.moakt.co",
+      "parent": "moakt.co"
+    },
+    {
+      "domain": "1.pluffy.site",
+      "parent": "pluffy.site"
+    },
+    {
+      "domain": "bemo.pluffy.site",
+      "parent": "pluffy.site"
+    },
+    {
+      "domain": "hotu.pluffy.site",
+      "parent": "pluffy.site"
+    },
+    {
+      "domain": "1.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "1gfb3h.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "2.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "1.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "111.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "2.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "10.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "a.b.c.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "aa.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "12.tmails.net",
+      "parent": "tmails.net"
+    },
+    {
+      "domain": "grodde.tmails.net",
+      "parent": "tmails.net"
+    },
+    {
+      "domain": "1633.tmail.ws",
+      "parent": "tmail.ws"
+    },
+    {
+      "domain": "4191.tmail.ws",
+      "parent": "tmail.ws"
+    },
+    {
+      "domain": "derjen.tmail.ws",
+      "parent": "tmail.ws"
+    },
+    {
+      "domain": "18mdg6.siroja.top",
+      "parent": "siroja.top"
+    },
+    {
+      "domain": "583443.siroja.top",
+      "parent": "siroja.top"
+    },
+    {
+      "domain": "hd23dj.siroja.top",
+      "parent": "siroja.top"
+    },
+    {
+      "domain": "1bi.email-temp.com",
+      "parent": "email-temp.com"
+    },
+    {
+      "domain": "5r65t767t67t76.email-temp.com",
+      "parent": "email-temp.com"
+    },
+    {
+      "domain": "bvytcrdf6t567677676.email-temp.com",
+      "parent": "email-temp.com"
+    },
+    {
+      "domain": "2.emailfreedom.ml",
+      "parent": "emailfreedom.ml"
+    },
+    {
+      "domain": "5.emailfreedom.ml",
+      "parent": "emailfreedom.ml"
+    },
+    {
+      "domain": "2.tmpeml.com",
+      "parent": "tmpeml.com"
+    },
+    {
+      "domain": "ank.tmpeml.com",
+      "parent": "tmpeml.com"
+    },
+    {
+      "domain": "gmail.tmpeml.com",
+      "parent": "tmpeml.com"
+    },
+    {
+      "domain": "2.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "aad.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "acu.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "24mail.chacuo.net",
+      "parent": "chacuo.net"
+    },
+    {
+      "domain": "24ryg.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "2dffn.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "2lmu3.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "28go4abq.goliszek.net",
+      "parent": "goliszek.net"
+    },
+    {
+      "domain": "x.goliszek.net",
+      "parent": "goliszek.net"
+    },
+    {
+      "domain": "2f2tisxv.bij.pl",
+      "parent": "bij.pl"
+    },
+    {
+      "domain": "787y849s.bij.pl",
+      "parent": "bij.pl"
+    },
+    {
+      "domain": "7twlev.bij.pl",
+      "parent": "bij.pl"
+    },
+    {
+      "domain": "2ofh0y.herilev.top",
+      "parent": "herilev.top"
+    },
+    {
+      "domain": "5ho2lg.herilev.top",
+      "parent": "herilev.top"
+    },
+    {
+      "domain": "cnp21.herilev.top",
+      "parent": "herilev.top"
+    },
+    {
+      "domain": "2zvw.ggrainn.com",
+      "parent": "ggrainn.com"
+    },
+    {
+      "domain": "qgd.ggrainn.com",
+      "parent": "ggrainn.com"
+    },
+    {
+      "domain": "3.tmpbox.net",
+      "parent": "tmpbox.net"
+    },
+    {
+      "domain": "7567hf.tmpbox.net",
+      "parent": "tmpbox.net"
+    },
+    {
+      "domain": "artex.tmpbox.net",
+      "parent": "tmpbox.net"
+    },
+    {
+      "domain": "32424.disbox.net",
+      "parent": "disbox.net"
+    },
+    {
+      "domain": "4191.disbox.net",
+      "parent": "disbox.net"
+    },
+    {
+      "domain": "d.disbox.net",
+      "parent": "disbox.net"
+    },
+    {
+      "domain": "3hr77ale.mailosaur.net",
+      "parent": "mailosaur.net"
+    },
+    {
+      "domain": "9w2db4tt.mailosaur.net",
+      "parent": "mailosaur.net"
+    },
+    {
+      "domain": "ix9hdtmo.mailosaur.net",
+      "parent": "mailosaur.net"
+    },
+    {
+      "domain": "4.moakt.cc",
+      "parent": "moakt.cc"
+    },
+    {
+      "domain": "4qi0sp.moakt.cc",
+      "parent": "moakt.cc"
+    },
+    {
+      "domain": "848949.moakt.cc",
+      "parent": "moakt.cc"
+    },
+    {
+      "domain": "5j.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "a.b.c.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "abc69616.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "6fd7a5680d8b.drmail.in",
+      "parent": "drmail.in"
+    },
+    {
+      "domain": "asdofj.drmail.in",
+      "parent": "drmail.in"
+    },
+    {
+      "domain": "chhjkllog.drmail.in",
+      "parent": "drmail.in"
+    },
+    {
+      "domain": "6srw.soniot.fr",
+      "parent": "soniot.fr"
+    },
+    {
+      "domain": "d01q.soniot.fr",
+      "parent": "soniot.fr"
+    },
+    {
+      "domain": "883.wishy.fr",
+      "parent": "wishy.fr"
+    },
+    {
+      "domain": "verifymail.iodomain883.wishy.fr",
+      "parent": "wishy.fr"
+    },
+    {
+      "domain": "a.b.c.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "aa.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "abc1.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "a.betr.co",
+      "parent": "betr.co"
+    },
+    {
+      "domain": "a.kwtest.io",
+      "parent": "kwtest.io"
+    },
+    {
+      "domain": "ab.kwtest.io",
+      "parent": "kwtest.io"
+    },
+    {
+      "domain": "ace.kwtest.io",
+      "parent": "kwtest.io"
+    },
+    {
+      "domain": "a.wxnw.net",
+      "parent": "wxnw.net"
+    },
+    {
+      "domain": "a.xunika.uk",
+      "parent": "xunika.uk"
+    },
+    {
+      "domain": "e.xunika.uk",
+      "parent": "xunika.uk"
+    },
+    {
+      "domain": "email.xunika.uk",
+      "parent": "xunika.uk"
+    },
+    {
+      "domain": "aaa.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "aaim.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "aar.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "aae.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "aayt.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "acl.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "ac-cool.c4.fr",
+      "parent": "c4.fr"
+    },
+    {
+      "domain": "account.xn--yaho-sqa.com",
+      "parent": "xn--yaho-sqa.com"
+    },
+    {
+      "domain": "op.xn--yaho-sqa.com",
+      "parent": "xn--yaho-sqa.com"
+    },
+    {
+      "domain": "addedbyjc.0rg.fr",
+      "parent": "0rg.fr"
+    },
+    {
+      "domain": "eureka.0rg.fr",
+      "parent": "0rg.fr"
+    },
+    {
+      "domain": "adja.5ixmonth.xyz",
+      "parent": "5ixmonth.xyz"
+    },
+    {
+      "domain": "aef.capcud.shop",
+      "parent": "capcud.shop"
+    },
+    {
+      "domain": "afd.capcud.shop",
+      "parent": "capcud.shop"
+    },
+    {
+      "domain": "ajy.capcud.shop",
+      "parent": "capcud.shop"
+    },
+    {
+      "domain": "ag.prout.be",
+      "parent": "prout.be"
+    },
+    {
+      "domain": "askold.prout.be",
+      "parent": "prout.be"
+    },
+    {
+      "domain": "ba.prout.be",
+      "parent": "prout.be"
+    },
+    {
+      "domain": "aijo.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "aj.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "akb.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "ak.mintemail.com",
+      "parent": "mintemail.com"
+    },
+    {
+      "domain": "ch.mintemail.com",
+      "parent": "mintemail.com"
+    },
+    {
+      "domain": "ci.mintemail.com",
+      "parent": "mintemail.com"
+    },
+    {
+      "domain": "anx.disbox.org",
+      "parent": "disbox.org"
+    },
+    {
+      "domain": "bmx-t.disbox.org",
+      "parent": "disbox.org"
+    },
+    {
+      "domain": "limes.disbox.org",
+      "parent": "disbox.org"
+    },
+    {
+      "domain": "anything.maskmy.id",
+      "parent": "maskmy.id"
+    },
+    {
+      "domain": "arta.warunkto.com",
+      "parent": "warunkto.com"
+    },
+    {
+      "domain": "asm.snapwet.com",
+      "parent": "snapwet.com"
+    },
+    {
+      "domain": "audio.now.im",
+      "parent": "now.im"
+    },
+    {
+      "domain": "dw.now.im",
+      "parent": "now.im"
+    },
+    {
+      "domain": "b.729406.xyz",
+      "parent": "729406.xyz"
+    },
+    {
+      "domain": "mali.729406.xyz",
+      "parent": "729406.xyz"
+    },
+    {
+      "domain": "qwer.729406.xyz",
+      "parent": "729406.xyz"
+    },
+    {
+      "domain": "bigtokenican2.hmail.us",
+      "parent": "hmail.us"
+    },
+    {
+      "domain": "bigtokenican3.hmail.us",
+      "parent": "hmail.us"
+    },
+    {
+      "domain": "g.hmail.us",
+      "parent": "hmail.us"
+    },
+    {
+      "domain": "bmn.ch.ma",
+      "parent": "ch.ma"
+    },
+    {
+      "domain": "bscse.okcx.edu.rs",
+      "parent": "okcx.edu.rs"
+    },
+    {
+      "domain": "bseee.okcx.edu.rs",
+      "parent": "okcx.edu.rs"
+    },
+    {
+      "domain": "btsuv23z.jeremytunnell.net",
+      "parent": "jeremytunnell.net"
+    },
+    {
+      "domain": "ek1int1m.jeremytunnell.net",
+      "parent": "jeremytunnell.net"
+    },
+    {
+      "domain": "jcpg9ryv.jeremytunnell.net",
+      "parent": "jeremytunnell.net"
+    },
+    {
+      "domain": "buddyy.buyaitools.site",
+      "parent": "buyaitools.site"
+    },
+    {
+      "domain": "maker.buyaitools.site",
+      "parent": "buyaitools.site"
+    },
+    {
+      "domain": "cc.these.cc",
+      "parent": "these.cc"
+    },
+    {
+      "domain": "ccy.bareed.ws",
+      "parent": "bareed.ws"
+    },
+    {
+      "domain": "ditaaa.bareed.ws",
+      "parent": "bareed.ws"
+    },
+    {
+      "domain": "email.bareed.ws",
+      "parent": "bareed.ws"
+    },
+    {
+      "domain": "cdvp.waroengmail.com",
+      "parent": "waroengmail.com"
+    },
+    {
+      "domain": "nasi.waroengmail.com",
+      "parent": "waroengmail.com"
+    },
+    {
+      "domain": "chechnya.conf.work",
+      "parent": "conf.work"
+    },
+    {
+      "domain": "co.10mail.tk",
+      "parent": "10mail.tk"
+    },
+    {
+      "domain": "kjhkj.10mail.tk",
+      "parent": "10mail.tk"
+    },
+    {
+      "domain": "reko.10mail.tk",
+      "parent": "10mail.tk"
+    },
+    {
+      "domain": "corp.raleigh-construction.com",
+      "parent": "raleigh-construction.com"
+    },
+    {
+      "domain": "gmail.com.raleigh-construction.com",
+      "parent": "raleigh-construction.com"
+    },
+    {
+      "domain": "randomabc123.raleigh-construction.com",
+      "parent": "raleigh-construction.com"
+    },
+    {
+      "domain": "corpqjftyp.scatterteam.com",
+      "parent": "scatterteam.com"
+    },
+    {
+      "domain": "edu.scatterteam.com",
+      "parent": "scatterteam.com"
+    },
+    {
+      "domain": "crap.kakadua.net",
+      "parent": "kakadua.net"
+    },
+    {
+      "domain": "cray.tmpmail.org",
+      "parent": "tmpmail.org"
+    },
+    {
+      "domain": "vineee.tmpmail.org",
+      "parent": "tmpmail.org"
+    },
+    {
+      "domain": "vlexy.tmpmail.org",
+      "parent": "tmpmail.org"
+    },
+    {
+      "domain": "cx.de-a.org",
+      "parent": "de-a.org"
+    },
+    {
+      "domain": "daero.moakt.ws",
+      "parent": "moakt.ws"
+    },
+    {
+      "domain": "sddfds.moakt.ws",
+      "parent": "moakt.ws"
+    },
+    {
+      "domain": "dea.soon.it",
+      "parent": "soon.it"
+    },
+    {
+      "domain": "dept.questtechsystems.com",
+      "parent": "questtechsystems.com"
+    },
+    {
+      "domain": "foo.questtechsystems.com",
+      "parent": "questtechsystems.com"
+    },
+    {
+      "domain": "digital.tempmail.cloud",
+      "parent": "tempmail.cloud"
+    },
+    {
+      "domain": "inbox.tempmail.cloud",
+      "parent": "tempmail.cloud"
+    },
+    {
+      "domain": "disposableemailaddresses.emailmiser.com",
+      "parent": "emailmiser.com"
+    },
+    {
+      "domain": "domen.4pu.com",
+      "parent": "4pu.com"
+    },
+    {
+      "domain": "elmail.4pu.com",
+      "parent": "4pu.com"
+    },
+    {
+      "domain": "xe.4pu.com",
+      "parent": "4pu.com"
+    },
+    {
+      "domain": "drigis.tmpmail.net",
+      "parent": "tmpmail.net"
+    },
+    {
+      "domain": "drive.gravityengine.cc",
+      "parent": "gravityengine.cc"
+    },
+    {
+      "domain": "gpt.gravityengine.cc",
+      "parent": "gravityengine.cc"
+    },
+    {
+      "domain": "gpt4.gravityengine.cc",
+      "parent": "gravityengine.cc"
+    },
+    {
+      "domain": "dx.abuser.eu",
+      "parent": "abuser.eu"
+    },
+    {
+      "domain": "dx.allowed.org",
+      "parent": "allowed.org"
+    },
+    {
+      "domain": "dx.awiki.org",
+      "parent": "awiki.org"
+    },
+    {
+      "domain": "dx.ez.lv",
+      "parent": "ez.lv"
+    },
+    {
+      "domain": "wer.ez.lv",
+      "parent": "ez.lv"
+    },
+    {
+      "domain": "dx.sly.io",
+      "parent": "sly.io"
+    },
+    {
+      "domain": "e.blogspam.ro",
+      "parent": "blogspam.ro"
+    },
+    {
+      "domain": "e.wupics.com",
+      "parent": "wupics.com"
+    },
+    {
+      "domain": "e.xxi2.com",
+      "parent": "xxi2.com"
+    },
+    {
+      "domain": "m.xxi2.com",
+      "parent": "xxi2.com"
+    },
+    {
+      "domain": "s.xxi2.com",
+      "parent": "xxi2.com"
+    },
+    {
+      "domain": "ecburgemail.churchinsouthampton.org.uk",
+      "parent": "churchinsouthampton.org.uk"
+    },
+    {
+      "domain": "email.churchinsouthampton.org.uk",
+      "parent": "churchinsouthampton.org.uk"
+    },
+    {
+      "domain": "mail.churchinsouthampton.org.uk",
+      "parent": "churchinsouthampton.org.uk"
+    },
+    {
+      "domain": "edu.zikzak.site",
+      "parent": "zikzak.site"
+    },
+    {
+      "domain": "email.jjj.ee",
+      "parent": "jjj.ee"
+    },
+    {
+      "domain": "en.auth2fa.com",
+      "parent": "auth2fa.com"
+    },
+    {
+      "domain": "us.auth2fa.com",
+      "parent": "auth2fa.com"
+    },
+    {
+      "domain": "en.priyo.edu.pl",
+      "parent": "priyo.edu.pl"
+    },
+    {
+      "domain": "usa.priyo.edu.pl",
+      "parent": "priyo.edu.pl"
+    },
+    {
+      "domain": "est.une.victime.ninja",
+      "parent": "victime.ninja"
+    },
+    {
+      "domain": "ete.bhana.xyz",
+      "parent": "bhana.xyz"
+    },
+    {
+      "domain": "f.moza.pl",
+      "parent": "moza.pl"
+    },
+    {
+      "domain": "fw.moza.pl",
+      "parent": "moza.pl"
+    },
+    {
+      "domain": "fan.starlight.store",
+      "parent": "starlight.store"
+    },
+    {
+      "domain": "farifluset.mailexpire.com",
+      "parent": "mailexpire.com"
+    },
+    {
+      "domain": "flashbox.5july.org",
+      "parent": "5july.org"
+    },
+    {
+      "domain": "fo.kashre.com",
+      "parent": "kashre.com"
+    },
+    {
+      "domain": "foo.oakon.com",
+      "parent": "oakon.com"
+    },
+    {
+      "domain": "randomabc123.oakon.com",
+      "parent": "oakon.com"
+    },
+    {
+      "domain": "research.oakon.com",
+      "parent": "oakon.com"
+    },
+    {
+      "domain": "freecrot.undo.it",
+      "parent": "undo.it"
+    },
+    {
+      "domain": "ss.undo.it",
+      "parent": "undo.it"
+    },
+    {
+      "domain": "g.ycn.ro",
+      "parent": "ycn.ro"
+    },
+    {
+      "domain": "get.route64.de",
+      "parent": "route64.de"
+    },
+    {
+      "domain": "gg.brivian.link",
+      "parent": "brivian.link"
+    },
+    {
+      "domain": "mail.brivian.link",
+      "parent": "brivian.link"
+    },
+    {
+      "domain": "gland.xxl.st",
+      "parent": "xxl.st"
+    },
+    {
+      "domain": "mickaben.xxl.st",
+      "parent": "xxl.st"
+    },
+    {
+      "domain": "mymailbox.xxl.st",
+      "parent": "xxl.st"
+    },
+    {
+      "domain": "gmail.com.boxfi.uk",
+      "parent": "boxfi.uk"
+    },
+    {
+      "domain": "gmail.gob.re",
+      "parent": "gob.re"
+    },
+    {
+      "domain": "gmail.necub.com",
+      "parent": "necub.com"
+    },
+    {
+      "domain": "gmail.xzsl.rr.nu",
+      "parent": "rr.nu"
+    },
+    {
+      "domain": "gmailni.p44iz.rr.nu",
+      "parent": "rr.nu"
+    },
+    {
+      "domain": "j7.rr.nu",
+      "parent": "rr.nu"
+    },
+    {
+      "domain": "gmail.yopmail.fr",
+      "parent": "yopmail.fr"
+    },
+    {
+      "domain": "smtp.yopmail.fr",
+      "parent": "yopmail.fr"
+    },
+    {
+      "domain": "gmx.s4sfoundation.org.uk",
+      "parent": "s4sfoundation.org.uk"
+    },
+    {
+      "domain": "mail.s4sfoundation.org.uk",
+      "parent": "s4sfoundation.org.uk"
+    },
+    {
+      "domain": "mx.s4sfoundation.org.uk",
+      "parent": "s4sfoundation.org.uk"
+    },
+    {
+      "domain": "go.irc.so",
+      "parent": "irc.so"
+    },
+    {
+      "domain": "gowikimusic.great-host.in",
+      "parent": "great-host.in"
+    },
+    {
+      "domain": "hello.kuromee.store",
+      "parent": "kuromee.store"
+    },
+    {
+      "domain": "hello.nondon.site",
+      "parent": "nondon.site"
+    },
+    {
+      "domain": "hug6roltcw.newmano.store",
+      "parent": "newmano.store"
+    },
+    {
+      "domain": "sasd.newmano.store",
+      "parent": "newmano.store"
+    },
+    {
+      "domain": "hydood.gurmerly.online",
+      "parent": "gurmerly.online"
+    },
+    {
+      "domain": "i.love-your.mom",
+      "parent": "love-your.mom"
+    },
+    {
+      "domain": "ibiq.tirasya.pro",
+      "parent": "tirasya.pro"
+    },
+    {
+      "domain": "ielan.displayme.store",
+      "parent": "displayme.store"
+    },
+    {
+      "domain": "in.mail.tm",
+      "parent": "mail.tm"
+    },
+    {
+      "domain": "in.mailsac.com",
+      "parent": "mailsac.com"
+    },
+    {
+      "domain": "inbox.wep.email",
+      "parent": "wep.email"
+    },
+    {
+      "domain": "invalid.luvit.wifimaple.com",
+      "parent": "wifimaple.com"
+    },
+    {
+      "domain": "it.vpnseat.com",
+      "parent": "vpnseat.com"
+    },
+    {
+      "domain": "jackymel.xl.cx",
+      "parent": "xl.cx"
+    },
+    {
+      "domain": "jjk.rukiaops.me",
+      "parent": "rukiaops.me"
+    },
+    {
+      "domain": "king.vsmailpro.com",
+      "parent": "vsmailpro.com"
+    },
+    {
+      "domain": "no.vsmailpro.com",
+      "parent": "vsmailpro.com"
+    },
+    {
+      "domain": "kk.hostpapa.dynv6.net",
+      "parent": "hostpapa.dynv6.net"
+    },
+    {
+      "domain": "krsw.sonshi.cf",
+      "parent": "sonshi.cf"
+    },
+    {
+      "domain": "le.monchu.fr",
+      "parent": "monchu.fr"
+    },
+    {
+      "domain": "m.bccto.me",
+      "parent": "bccto.me"
+    },
+    {
+      "domain": "mail.bccto.me",
+      "parent": "bccto.me"
+    },
+    {
+      "domain": "www.bccto.me",
+      "parent": "bccto.me"
+    },
+    {
+      "domain": "m.ddcrew.com",
+      "parent": "ddcrew.com"
+    },
+    {
+      "domain": "m.tartinemoi.com",
+      "parent": "tartinemoi.com"
+    },
+    {
+      "domain": "mail.3fdn.com",
+      "parent": "3fdn.com"
+    },
+    {
+      "domain": "mail.ailicke.com",
+      "parent": "ailicke.com"
+    },
+    {
+      "domain": "mail.aixnv.com",
+      "parent": "aixnv.com"
+    },
+    {
+      "domain": "mail.alisaol.com",
+      "parent": "alisaol.com"
+    },
+    {
+      "domain": "mail.almatips.com",
+      "parent": "almatips.com"
+    },
+    {
+      "domain": "mail.aniross.com",
+      "parent": "aniross.com"
+    },
+    {
+      "domain": "mail.arcadein.com",
+      "parent": "arcadein.com"
+    },
+    {
+      "domain": "mail.bcooq.com",
+      "parent": "bcooq.com"
+    },
+    {
+      "domain": "mail.berwie.com",
+      "parent": "berwie.com"
+    },
+    {
+      "domain": "post.berwie.com",
+      "parent": "berwie.com"
+    },
+    {
+      "domain": "mail.bestoption25.club",
+      "parent": "bestoption25.club"
+    },
+    {
+      "domain": "mail.blondmail.com",
+      "parent": "blondmail.com"
+    },
+    {
+      "domain": "mail.cengrop.com",
+      "parent": "cengrop.com"
+    },
+    {
+      "domain": "mail.chapsmail.com",
+      "parent": "chapsmail.com"
+    },
+    {
+      "domain": "mail.chosenx.com",
+      "parent": "chosenx.com"
+    },
+    {
+      "domain": "mail.clowmail.com",
+      "parent": "clowmail.com"
+    },
+    {
+      "domain": "mail.cubene.com",
+      "parent": "cubene.com"
+    },
+    {
+      "domain": "mail.cutsup.com",
+      "parent": "cutsup.com"
+    },
+    {
+      "domain": "mail.daouse.com",
+      "parent": "daouse.com"
+    },
+    {
+      "domain": "mail.delorex.com",
+      "parent": "delorex.com"
+    },
+    {
+      "domain": "mail.digeros.com",
+      "parent": "digeros.com"
+    },
+    {
+      "domain": "mail.dropjar.com",
+      "parent": "dropjar.com"
+    },
+    {
+      "domain": "mail.eoslux.com",
+      "parent": "eoslux.com"
+    },
+    {
+      "domain": "mail.euucn.com",
+      "parent": "euucn.com"
+    },
+    {
+      "domain": "mail.evvgo.com",
+      "parent": "evvgo.com"
+    },
+    {
+      "domain": "mail.faithkills.com",
+      "parent": "faithkills.com"
+    },
+    {
+      "domain": "mail.fettometern.com",
+      "parent": "fettometern.com"
+    },
+    {
+      "domain": "mail.fingso.com",
+      "parent": "fingso.com"
+    },
+    {
+      "domain": "mail.flexvio.com",
+      "parent": "flexvio.com"
+    },
+    {
+      "domain": "mail.funteka.com",
+      "parent": "funteka.com"
+    },
+    {
+      "domain": "mail.gimpmail.com",
+      "parent": "gimpmail.com"
+    },
+    {
+      "domain": "mail.giratex.com",
+      "parent": "giratex.com"
+    },
+    {
+      "domain": "mail.givmail.com",
+      "parent": "givmail.com"
+    },
+    {
+      "domain": "mail.gosarlar.com",
+      "parent": "gosarlar.com"
+    },
+    {
+      "domain": "mail.grassdev.com",
+      "parent": "grassdev.com"
+    },
+    {
+      "domain": "mail.guysmail.com",
+      "parent": "guysmail.com"
+    },
+    {
+      "domain": "mail.happyhome.eu.cc",
+      "parent": "happyhome.eu.cc"
+    },
+    {
+      "domain": "mail.homehappy.eu.cc",
+      "parent": "homehappy.eu.cc"
+    },
+    {
+      "domain": "mail.hsmw.net",
+      "parent": "hsmw.net"
+    },
+    {
+      "domain": "mail.huizk.com",
+      "parent": "huizk.com"
+    },
+    {
+      "domain": "mail.i-dork.com",
+      "parent": "i-dork.com"
+    },
+    {
+      "domain": "mail.ibolinva.com",
+      "parent": "ibolinva.com"
+    },
+    {
+      "domain": "mail.iconcubic.com",
+      "parent": "iconcubic.com"
+    },
+    {
+      "domain": "mail.ideuse.com",
+      "parent": "ideuse.com"
+    },
+    {
+      "domain": "mail.ikewe.com",
+      "parent": "ikewe.com"
+    },
+    {
+      "domain": "mail.ikuromi.com",
+      "parent": "ikuromi.com"
+    },
+    {
+      "domain": "mail.illistnoise.com",
+      "parent": "illistnoise.com"
+    },
+    {
+      "domain": "mail.inboxbear.com",
+      "parent": "inboxbear.com"
+    },
+    {
+      "domain": "mail.introex.com",
+      "parent": "introex.com"
+    },
+    {
+      "domain": "mail.jkotypc.com",
+      "parent": "jkotypc.com"
+    },
+    {
+      "domain": "mail.jxpomup.com",
+      "parent": "jxpomup.com"
+    },
+    {
+      "domain": "mail.kakator.com",
+      "parent": "kakator.com"
+    },
+    {
+      "domain": "mail.kisoq.com",
+      "parent": "kisoq.com"
+    },
+    {
+      "domain": "mail.konican.com",
+      "parent": "konican.com"
+    },
+    {
+      "domain": "mail.laymro.com",
+      "parent": "laymro.com"
+    },
+    {
+      "domain": "mail.linlshe.com",
+      "parent": "linlshe.com"
+    },
+    {
+      "domain": "mail.lsaar.com",
+      "parent": "lsaar.com"
+    },
+    {
+      "domain": "mail.mebeiuk.co.uk",
+      "parent": "mebeiuk.co.uk"
+    },
+    {
+      "domain": "mx.mebeiuk.co.uk",
+      "parent": "mebeiuk.co.uk"
+    },
+    {
+      "domain": "mail.mexvat.com",
+      "parent": "mexvat.com"
+    },
+    {
+      "domain": "mail.misterpinball.de",
+      "parent": "misterpinball.de"
+    },
+    {
+      "domain": "mail.mjj.edu.ge",
+      "parent": "mjj.edu.ge"
+    },
+    {
+      "domain": "mail.msarra.com",
+      "parent": "msarra.com"
+    },
+    {
+      "domain": "mail.msssg.com",
+      "parent": "msssg.com"
+    },
+    {
+      "domain": "mail.mxvia.com",
+      "parent": "mxvia.com"
+    },
+    {
+      "domain": "mail.myde.ml",
+      "parent": "myde.ml"
+    },
+    {
+      "domain": "mail.mygoo.vip",
+      "parent": "mygoo.vip"
+    },
+    {
+      "domain": "mail.namewok.com",
+      "parent": "namewok.com"
+    },
+    {
+      "domain": "mail.naverapp.com",
+      "parent": "naverapp.com"
+    },
+    {
+      "domain": "mx-goole8.naveapp.do.am.email-temp.com.gmail.naverapp.com",
+      "parent": "naverapp.com"
+    },
+    {
+      "domain": "mail.netherfieldvillagehall.co.uk",
+      "parent": "netherfieldvillagehall.co.uk"
+    },
+    {
+      "domain": "mx.netherfieldvillagehall.co.uk",
+      "parent": "netherfieldvillagehall.co.uk"
+    },
+    {
+      "domain": "mail.nsvpn.com",
+      "parent": "nsvpn.com"
+    },
+    {
+      "domain": "mail.ontasa.com",
+      "parent": "ontasa.com"
+    },
+    {
+      "domain": "mail.ostinmail.com",
+      "parent": "ostinmail.com"
+    },
+    {
+      "domain": "mail.piaa.me",
+      "parent": "piaa.me"
+    },
+    {
+      "domain": "mail.pkday.eu.cc",
+      "parent": "pkday.eu.cc"
+    },
+    {
+      "domain": "mail.pofmagic.com",
+      "parent": "pofmagic.com"
+    },
+    {
+      "domain": "mail.prohade.com",
+      "parent": "prohade.com"
+    },
+    {
+      "domain": "mail.pursip.com",
+      "parent": "pursip.com"
+    },
+    {
+      "domain": "mail.qzueos.com",
+      "parent": "qzueos.com"
+    },
+    {
+      "domain": "mail.regapts.com",
+      "parent": "regapts.com"
+    },
+    {
+      "domain": "mail.rentaen.com",
+      "parent": "rentaen.com"
+    },
+    {
+      "domain": "mail.replyloop.com",
+      "parent": "replyloop.com"
+    },
+    {
+      "domain": "mail.rezato.com",
+      "parent": "rezato.com"
+    },
+    {
+      "domain": "mail.roborena.com",
+      "parent": "roborena.com"
+    },
+    {
+      "domain": "mail.roweryo.com",
+      "parent": "roweryo.com"
+    },
+    {
+      "domain": "mail.rwstatus.com",
+      "parent": "rwstatus.com"
+    },
+    {
+      "domain": "mail.seosnaps.com",
+      "parent": "seosnaps.com"
+    },
+    {
+      "domain": "mail.skrak.com",
+      "parent": "skrak.com"
+    },
+    {
+      "domain": "mail.skygazerhub.com",
+      "parent": "skygazerhub.com"
+    },
+    {
+      "domain": "mail.smykwb.com",
+      "parent": "smykwb.com"
+    },
+    {
+      "domain": "mail.sofrge.com",
+      "parent": "sofrge.com"
+    },
+    {
+      "domain": "mail.spicysoda.com",
+      "parent": "spicysoda.com"
+    },
+    {
+      "domain": "mail.swissokalmo.org.uk",
+      "parent": "swissokalmo.org.uk"
+    },
+    {
+      "domain": "mx.swissokalmo.org.uk",
+      "parent": "swissokalmo.org.uk"
+    },
+    {
+      "domain": "mail.talmetry.com",
+      "parent": "talmetry.com"
+    },
+    {
+      "domain": "mail.tanlanav.com",
+      "parent": "tanlanav.com"
+    },
+    {
+      "domain": "mail.taobudao.com",
+      "parent": "taobudao.com"
+    },
+    {
+      "domain": "mail.tbr.fr.nf",
+      "parent": "tbr.fr.nf"
+    },
+    {
+      "domain": "mail.telvetto.com",
+      "parent": "telvetto.com"
+    },
+    {
+      "domain": "mail.temptami.com",
+      "parent": "temptami.com"
+    },
+    {
+      "domain": "mail.tospage.com",
+      "parent": "tospage.com"
+    },
+    {
+      "domain": "mail.trackden.com",
+      "parent": "trackden.com"
+    },
+    {
+      "domain": "mail.tsderp.com",
+      "parent": "tsderp.com"
+    },
+    {
+      "domain": "mail.tupmail.com",
+      "parent": "tupmail.com"
+    },
+    {
+      "domain": "mail.ubinert.com",
+      "parent": "ubinert.com"
+    },
+    {
+      "domain": "mail.vasteron.com",
+      "parent": "vasteron.com"
+    },
+    {
+      "domain": "mail.visignal.com",
+      "parent": "visignal.com"
+    },
+    {
+      "domain": "mail.vkr1.com",
+      "parent": "vkr1.com"
+    },
+    {
+      "domain": "mail.vomoto.com",
+      "parent": "vomoto.com"
+    },
+    {
+      "domain": "mail.vwhins.com",
+      "parent": "vwhins.com"
+    },
+    {
+      "domain": "mail.waivey.com",
+      "parent": "waivey.com"
+    },
+    {
+      "domain": "mail.watrf.com",
+      "parent": "watrf.com"
+    },
+    {
+      "domain": "mail.weekfly.com",
+      "parent": "weekfly.com"
+    },
+    {
+      "domain": "mail.wenkuu.com",
+      "parent": "wenkuu.com"
+    },
+    {
+      "domain": "mail.wentcity.com",
+      "parent": "wentcity.com"
+    },
+    {
+      "domain": "mail.wikfee.com",
+      "parent": "wikfee.com"
+    },
+    {
+      "domain": "mail.wmct.info",
+      "parent": "wmct.info"
+    },
+    {
+      "domain": "mail.wuzak.com",
+      "parent": "wuzak.com"
+    },
+    {
+      "domain": "mail.wwc8.com",
+      "parent": "wwc8.com"
+    },
+    {
+      "domain": "mail.wyoxafp.com",
+      "parent": "wyoxafp.com"
+    },
+    {
+      "domain": "mail.wywnxa.com",
+      "parent": "wywnxa.com"
+    },
+    {
+      "domain": "mail.xmailtm.com",
+      "parent": "xmailtm.com"
+    },
+    {
+      "domain": "mail.xstyled.net",
+      "parent": "xstyled.net"
+    },
+    {
+      "domain": "mail.yabes.ovh",
+      "parent": "yabes.ovh"
+    },
+    {
+      "domain": "mail.ycglobalmovement.com",
+      "parent": "ycglobalmovement.com"
+    },
+    {
+      "domain": "xx.ycglobalmovement.com",
+      "parent": "ycglobalmovement.com"
+    },
+    {
+      "domain": "mail.ziragold.com",
+      "parent": "ziragold.com"
+    },
+    {
+      "domain": "mail.zizo7.com",
+      "parent": "zizo7.com"
+    },
+    {
+      "domain": "mail.zudpck.com",
+      "parent": "zudpck.com"
+    },
+    {
+      "domain": "mail30.jejes.de",
+      "parent": "jejes.de"
+    },
+    {
+      "domain": "mail32.jejes.de",
+      "parent": "jejes.de"
+    },
+    {
+      "domain": "martin.securehost.com.es",
+      "parent": "securehost.com.es"
+    },
+    {
+      "domain": "mendoan.uu.gl",
+      "parent": "uu.gl"
+    },
+    {
+      "domain": "throwawaymail.uu.gl",
+      "parent": "uu.gl"
+    },
+    {
+      "domain": "milk.gage.ga",
+      "parent": "gage.ga"
+    },
+    {
+      "domain": "mpocu.hilmipremindo.com",
+      "parent": "hilmipremindo.com"
+    },
+    {
+      "domain": "ms9.mailslite.com",
+      "parent": "mailslite.com"
+    },
+    {
+      "domain": "msg.mailslite.com",
+      "parent": "mailslite.com"
+    },
+    {
+      "domain": "msh.mailslite.com",
+      "parent": "mailslite.com"
+    },
+    {
+      "domain": "mx.allwebemails.com",
+      "parent": "allwebemails.com"
+    },
+    {
+      "domain": "mx.horizonspost.com",
+      "parent": "horizonspost.com"
+    },
+    {
+      "domain": "mx.inboxorigin.com",
+      "parent": "inboxorigin.com"
+    },
+    {
+      "domain": "mx.mailmagnet.co",
+      "parent": "mailmagnet.co"
+    },
+    {
+      "domain": "mx.openmail.pro",
+      "parent": "openmail.pro"
+    },
+    {
+      "domain": "my.efxs.ca",
+      "parent": "efxs.ca"
+    },
+    {
+      "domain": "mymail.ns01.biz",
+      "parent": "ns01.biz"
+    },
+    {
+      "domain": "n.ra3.us",
+      "parent": "ra3.us"
+    },
+    {
+      "domain": "nospam.wins.com.br",
+      "parent": "wins.com.br"
+    },
+    {
+      "domain": "omicron.token.ro",
+      "parent": "token.ro"
+    },
+    {
+      "domain": "pamil.1s.fr",
+      "parent": "1s.fr"
+    },
+    {
+      "domain": "pmail.1s.fr",
+      "parent": "1s.fr"
+    },
+    {
+      "domain": "ymail.1s.fr",
+      "parent": "1s.fr"
+    },
+    {
+      "domain": "po.bot.nu",
+      "parent": "bot.nu"
+    },
+    {
+      "domain": "private.reusable.email",
+      "parent": "reusable.email"
+    },
+    {
+      "domain": "pro.jejesfb.biz.id",
+      "parent": "jejesfb.biz.id"
+    },
+    {
+      "domain": "pro92.streamtv.biz.id",
+      "parent": "streamtv.biz.id"
+    },
+    {
+      "domain": "pro93.streamtv.biz.id",
+      "parent": "streamtv.biz.id"
+    },
+    {
+      "domain": "ptsnqn.cc18.name.ng",
+      "parent": "cc18.name.ng"
+    },
+    {
+      "domain": "purkan.cc18.name.ng",
+      "parent": "cc18.name.ng"
+    },
+    {
+      "domain": "qcmail.qc.to",
+      "parent": "qc.to"
+    },
+    {
+      "domain": "rx.qc.to",
+      "parent": "qc.to"
+    },
+    {
+      "domain": "qdo3.test1byali.cfd",
+      "parent": "test1byali.cfd"
+    },
+    {
+      "domain": "qqa.cipcup.site",
+      "parent": "cipcup.site"
+    },
+    {
+      "domain": "qs.dp76.com",
+      "parent": "dp76.com"
+    },
+    {
+      "domain": "radiku.ye.vc",
+      "parent": "ye.vc"
+    },
+    {
+      "domain": "yert.ye.vc",
+      "parent": "ye.vc"
+    },
+    {
+      "domain": "randomabc123.teihu.com",
+      "parent": "teihu.com"
+    },
+    {
+      "domain": "x.teihu.com",
+      "parent": "teihu.com"
+    },
+    {
+      "domain": "randomchangeabledomainnameallowed123456.holio.day",
+      "parent": "holio.day"
+    },
+    {
+      "domain": "rx.dred.ru",
+      "parent": "dred.ru"
+    },
+    {
+      "domain": "s.vdig.com",
+      "parent": "vdig.com"
+    },
+    {
+      "domain": "say.buzzcluby.com",
+      "parent": "buzzcluby.com"
+    },
+    {
+      "domain": "smap.4nmv.ru",
+      "parent": "4nmv.ru"
+    },
+    {
+      "domain": "smtp.gdmail.top",
+      "parent": "gdmail.top"
+    },
+    {
+      "domain": "smtp.kitnastar.com",
+      "parent": "kitnastar.com"
+    },
+    {
+      "domain": "spam.2012-2016.ru",
+      "parent": "2012-2016.ru"
+    },
+    {
+      "domain": "spam.aleh.de",
+      "parent": "aleh.de"
+    },
+    {
+      "domain": "spam.quillet.eu",
+      "parent": "quillet.eu"
+    },
+    {
+      "domain": "sphinx.launders.money",
+      "parent": "launders.money"
+    },
+    {
+      "domain": "sr.ro.lt",
+      "parent": "ro.lt"
+    },
+    {
+      "domain": "student.nondon.store",
+      "parent": "nondon.store"
+    },
+    {
+      "domain": "te.caseedu.tk",
+      "parent": "caseedu.tk"
+    },
+    {
+      "domain": "team88.geminicode.shop",
+      "parent": "geminicode.shop"
+    },
+    {
+      "domain": "temp.bartdevos.be",
+      "parent": "bartdevos.be"
+    },
+    {
+      "domain": "temp.headstrong.de",
+      "parent": "headstrong.de"
+    },
+    {
+      "domain": "tempmail.altmails.com",
+      "parent": "altmails.com"
+    },
+    {
+      "domain": "test.inclick.net",
+      "parent": "inclick.net"
+    },
+    {
+      "domain": "test.shopbantkclone.com",
+      "parent": "shopbantkclone.com"
+    },
+    {
+      "domain": "test.thetechnext.net",
+      "parent": "thetechnext.net"
+    },
+    {
+      "domain": "testkkk.zik.dj",
+      "parent": "zik.dj"
+    },
+    {
+      "domain": "tm.tosunkaya.com",
+      "parent": "tosunkaya.com"
+    },
+    {
+      "domain": "tmp.x-lab.net",
+      "parent": "x-lab.net"
+    },
+    {
+      "domain": "ty.ceed.se",
+      "parent": "ceed.se"
+    },
+    {
+      "domain": "uk.bdm.ovh",
+      "parent": "bdm.ovh"
+    },
+    {
+      "domain": "us.bdm.ovh",
+      "parent": "bdm.ovh"
+    },
+    {
+      "domain": "uk.kanonmail.com",
+      "parent": "kanonmail.com"
+    },
+    {
+      "domain": "us.kanonmail.com",
+      "parent": "kanonmail.com"
+    },
+    {
+      "domain": "us.idf.ovh",
+      "parent": "idf.ovh"
+    },
+    {
+      "domain": "us.mailp.org",
+      "parent": "mailp.org"
+    },
+    {
+      "domain": "us.priyo-mail.com",
+      "parent": "priyo-mail.com"
+    },
+    {
+      "domain": "us.priyomail.us",
+      "parent": "priyomail.us"
+    },
+    {
+      "domain": "username.e4ward.com",
+      "parent": "e4ward.com"
+    },
+    {
+      "domain": "you.e4ward.com",
+      "parent": "e4ward.com"
+    },
+    {
+      "domain": "ux.dob.jp",
+      "parent": "dob.jp"
+    },
+    {
+      "domain": "vip.ep77.com",
+      "parent": "ep77.com"
+    },
+    {
+      "domain": "vought.theboys.cyou",
+      "parent": "theboys.cyou"
+    },
+    {
+      "domain": "vp.ycare.de",
+      "parent": "ycare.de"
+    },
+    {
+      "domain": "vtx.pbhak.dev",
+      "parent": "pbhak.dev"
+    },
+    {
+      "domain": "w.0w.ro",
+      "parent": "0w.ro"
+    },
+    {
+      "domain": "we.qq.my",
+      "parent": "qq.my"
+    },
+    {
+      "domain": "webmail.thshyo.org",
+      "parent": "thshyo.org"
+    },
+    {
+      "domain": "webmail.vidwobox.com",
+      "parent": "vidwobox.com"
+    },
+    {
+      "domain": "wfz.flymail.tk",
+      "parent": "flymail.tk"
+    },
+    {
+      "domain": "wr.moeri.org",
+      "parent": "moeri.org"
+    },
+    {
+      "domain": "www.barryogorman.com",
+      "parent": "barryogorman.com"
+    },
+    {
+      "domain": "www.greggamel.net",
+      "parent": "greggamel.net"
+    },
+    {
+      "domain": "www.servicee.es",
+      "parent": "servicee.es"
+    },
+    {
+      "domain": "www.snapmail.cc",
+      "parent": "snapmail.cc"
+    },
+    {
+      "domain": "www.temporary-mail.net",
+      "parent": "temporary-mail.net"
+    },
+    {
+      "domain": "x.lnovic.com",
+      "parent": "lnovic.com"
+    },
+    {
+      "domain": "x.mkzaso.com",
+      "parent": "mkzaso.com"
+    },
+    {
+      "domain": "y.bcb.ro",
+      "parent": "bcb.ro"
+    },
+    {
+      "domain": "y.dldweb.info",
+      "parent": "dldweb.info"
+    },
+    {
+      "domain": "y.iotf.net",
+      "parent": "iotf.net"
+    },
+    {
+      "domain": "ym.cypi.fr",
+      "parent": "cypi.fr"
+    },
+    {
+      "domain": "ym.digi-value.fr",
+      "parent": "digi-value.fr"
+    },
+    {
+      "domain": "ymail.ploki.fr",
+      "parent": "ploki.fr"
+    },
+    {
+      "domain": "yopmail.ploki.fr",
+      "parent": "ploki.fr"
+    },
+    {
+      "domain": "yop.kyriog.fr",
+      "parent": "kyriog.fr"
+    },
+    {
+      "domain": "yop.mabox.eu",
+      "parent": "mabox.eu"
+    },
+    {
+      "domain": "yop.mc-fly.be",
+      "parent": "mc-fly.be"
+    },
+    {
+      "domain": "yop.moolee.net",
+      "parent": "moolee.net"
+    },
+    {
+      "domain": "yop.smeux.com",
+      "parent": "smeux.com"
+    },
+    {
+      "domain": "yop.too.li",
+      "parent": "too.li"
+    },
+    {
+      "domain": "yop.uuii.in",
+      "parent": "uuii.in"
+    },
+    {
+      "domain": "yopmail.ozm.fr",
+      "parent": "ozm.fr"
+    },
+    {
+      "domain": "ypmail.sehier.fr",
+      "parent": "sehier.fr"
+    },
+    {
+      "domain": "ze.gally.jp",
+      "parent": "gally.jp"
+    },
+    {
+      "domain": "zema.ottsathi.store",
+      "parent": "ottsathi.store"
+    },
+    {
+      "domain": "zen.flashemail.site",
+      "parent": "flashemail.site"
+    },
+    {
+      "domain": "znvn7we4.imaanpharmacy.com",
+      "parent": "imaanpharmacy.com"
+    },
+    {
+      "domain": "zyqp.bjorwi.rest",
+      "parent": "bjorwi.rest"
+    },
+    {
+      "domain": "123.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "12503dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "131ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "15140dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "15375dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "16983dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "17601dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "18767dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "18822ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "19162ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "19917ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "20433dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "20529dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "21871dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "21999ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "22332ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "22856dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "23343dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "23864ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "24423dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "24591dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "25703ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "25827ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "26004ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "26175ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "26422dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "27554ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "28685ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "28719ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "28798dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "2929ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "29770ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "29830ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "2mcyy.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "2pbfp.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "3.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "3.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "30409dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "312312.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "32857dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "34328ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "36125ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "37892dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "38498ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "3sh7h.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "3veyy.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "3x2uo.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "4.emailfake.ml",
+      "parent": "emailfake.ml"
+    },
+    {
+      "domain": "4.fackme.gq",
+      "parent": "fackme.gq"
+    },
+    {
+      "domain": "4.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "40095dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "40494ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "4092ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "41282ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "4131ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "41347dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "41520dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "41903ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "42143dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "43324ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "43fe4.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "44000dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "44994dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "45505ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "45537ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "46149dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "46917ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "48031dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "48548ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "4906dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "49648ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "4b4ca.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "5.emailfake.ml",
+      "parent": "emailfake.ml"
+    },
+    {
+      "domain": "5.fackme.gq",
+      "parent": "fackme.gq"
+    },
+    {
+      "domain": "5.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "52571dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "53w7r.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "54377dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "553rg.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "5558ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "558qd0.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "56049ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "5635dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "56598ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "56818dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "56910ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "5712dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "57571ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "57646ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "58425dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "58626ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "58669ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "58803dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "58992ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "59776ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "5jzwl.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "5n3i2.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "5rw6o.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "5wtc6.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "5yg2o.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "6.emailfake.ml",
+      "parent": "emailfake.ml"
+    },
+    {
+      "domain": "6.fackme.gq",
+      "parent": "fackme.gq"
+    },
+    {
+      "domain": "6.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "60504ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "60901ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "60939dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "60986dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "61185ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "61662dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "61992ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "62814ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "62933ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "62crv.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "63956ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "64702dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "66651ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "66887ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "67804dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "68283dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "68826dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "68961dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "69059dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "69161dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "69531ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "6rbex.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "6snja.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "6tbeq.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "7.emailfake.ml",
+      "parent": "emailfake.ml"
+    },
+    {
+      "domain": "7.fackme.gq",
+      "parent": "fackme.gq"
+    },
+    {
+      "domain": "7.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "70160ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "70445ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "71343dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "72897ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "75058dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "7579dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "77009dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "77161dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "78186ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "7e3ep.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "7fnfm.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "7msof.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "7nxwl.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "7wjej.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "7zm2n.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "8.emailfake.ml",
+      "parent": "emailfake.ml"
+    },
+    {
+      "domain": "8.fackme.gq",
+      "parent": "fackme.gq"
+    },
+    {
+      "domain": "80658ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "80923dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "81122ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "81939dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "82094dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "83096ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "83998ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "84927dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "8601ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "86443ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "86911dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "88979ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "8974ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "8oivvg.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "8up0.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "9.emailfake.ml",
+      "parent": "emailfake.ml"
+    },
+    {
+      "domain": "9.fackme.gq",
+      "parent": "fackme.gq"
+    },
+    {
+      "domain": "90385ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "91792dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "92280ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "93281ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "93779dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "9462dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "95218ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "95978dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "9670ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "96826ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "96895ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "98118ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "98591ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "98865ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "99371ochman.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "9950dbmobbil.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "9azw9lpz.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "a.b.c.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "a.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "a.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "aa.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "aabx.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "aasf.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "ab.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "abc18992.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "abc25247.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "abc39938.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "abc4510.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "abc63564.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "abc65641.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "abc68650.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "abc68993.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "abc79240.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "abc94459.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "abc96544.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "abcx.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "abtx.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "adg.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "adj.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "adv.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "adwb.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "adye.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "ae.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "ae.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "ae.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "aeh.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "ael.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "aer.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "aet.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "aeu.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "aezz.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "af.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "afbj.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "afsp.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "aga.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "agg.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "ahb.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "ahd.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "ahgk.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "ahq.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "ahu.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "aij.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "aioa.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "ais.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "aiuq.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "aiv.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "aiy.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "aj.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "ajfm.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "ajnu.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "ajp.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "ajx.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "akae.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "aki.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "akoe.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "akza.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "al.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "alc.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "alf.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "aloha.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "altq.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "am.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "am.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "ama.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "aml.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "aml.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "ams.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "anfg.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "anga.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "ank.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "anm.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "anx.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "ao.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "ao.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "ao.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "ao0n3rgpc.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "aob.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "aoi.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "aooe.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "aotp.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "aoytg3.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "apd.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "apj.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "apn.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "apn.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "apnj.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "aqb.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "aqc.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "aqho.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "aqi.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "aqkg.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "aqqb.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "aqqn.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "aqr.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "aqwj.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "ar.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "ar.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "arr.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "ary.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "asd.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "asd.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "asdkjasd.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "asdq.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "ashley.barr.teml.net",
+      "parent": "teml.net"
+    },
+    {
+      "domain": "ask.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "askg.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "asnl.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "asnx.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "asqa.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "aswellas.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "at.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "ath.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "atj.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "atx.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "atyc.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "auan.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "aub.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "audience.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "aui.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "auj.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "aum.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "av.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "avl.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "avoi.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "awcu.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "awig.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "awml.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "awp.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "awv.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "awyn.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "awzf.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "axmz.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "axv.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "axv.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "ay.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "ayj.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "ayyd.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "aze.kwtest.io",
+      "parent": "kwtest.io"
+    },
+    {
+      "domain": "azne.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azq.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azsy.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc10151.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc10370.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "azzzzuhjc11020.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc11788.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "azzzzuhjc12248.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc12776.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc13839.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "azzzzuhjc15404.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc15973.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azzzzuhjc18221.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc1892.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc20638.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc23151.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azzzzuhjc23828.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc24084.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc25412.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc26044.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc26244.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc27093.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc27190.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc27929.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "azzzzuhjc28176.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc28885.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc30101.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc32352.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "azzzzuhjc32822.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azzzzuhjc33733.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc37605.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc38012.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc38225.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azzzzuhjc38359.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc38385.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "azzzzuhjc39549.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azzzzuhjc41586.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc4316.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc43651.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc45866.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc46377.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "azzzzuhjc4686.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc46996.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc47179.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc47383.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc52279.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc52503.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azzzzuhjc5408.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "azzzzuhjc55193.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc57045.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc58810.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "azzzzuhjc60560.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc60846.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "azzzzuhjc613.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azzzzuhjc61472.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc61531.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc61532.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc61851.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "azzzzuhjc62255.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc64494.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "azzzzuhjc64496.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc64904.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "azzzzuhjc65543.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "azzzzuhjc66133.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc66591.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "azzzzuhjc68142.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc70003.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc70832.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc70902.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc71456.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "azzzzuhjc73335.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azzzzuhjc73589.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "azzzzuhjc73987.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc76597.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc77680.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc78345.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc78750.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "azzzzuhjc79218.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "azzzzuhjc82993.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azzzzuhjc83429.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc83928.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "azzzzuhjc84820.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc84898.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc86989.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc87306.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "azzzzuhjc89688.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc89860.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc91753.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc91938.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "azzzzuhjc95033.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "azzzzuhjc95652.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "azzzzuhjc9598.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "azzzzuhjc96269.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc96936.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "azzzzuhjc98695.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "azzzzuhjc98930.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "azzzzuhjc99952.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "b2bf6.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b2bzf.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b2eqo.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b2hg2.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b2xta.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b35gm.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b36ij.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b36na.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b3a2p.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b3ade.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b3ou3.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b3q2n.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b3q4k.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b3uz5.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b3yd7.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b3zz7.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b43bx.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b4ekh.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b4feg.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b4gd7.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b4oyd.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b4ry5.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b4rzx.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b4s4q.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b4xex.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b5gq4.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b5pb5.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b64pc.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b666j.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b6avk.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b6fm5.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b6ha7.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b6lgf.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b6muz.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b6pni.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b76h7.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b7agx.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b7i7f.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b7m5c.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b7oun.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b7q62.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "b7rra.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "ba3ea.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "ba3iz.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "ba7hj.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "ba7lw.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bad.emltmp.com",
+      "parent": "emltmp.com"
+    },
+    {
+      "domain": "bagd5.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bal.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "baow7.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bb.10mail.org",
+      "parent": "10mail.org"
+    },
+    {
+      "domain": "bbd.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "bbf.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "bbi2q.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bbkk7.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bblt.yomail.info",
+      "parent": "yomail.info"
+    },
+    {
+      "domain": "bbmz.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "bbny5.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bbt.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "bbun.10mail.xyz",
+      "parent": "10mail.xyz"
+    },
+    {
+      "domain": "bbwcu.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bc.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "bch5z.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bchaa.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bcma.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "bcoat.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bcqh.dropmail.me",
+      "parent": "dropmail.me"
+    },
+    {
+      "domain": "bcuv.emlhub.com",
+      "parent": "emlhub.com"
+    },
+    {
+      "domain": "bcw.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "bcxv3.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bcxym.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bd3xm.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bda.freeml.net",
+      "parent": "freeml.net"
+    },
+    {
+      "domain": "bdc4u.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bdk2x.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bdkxc.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bdtf4.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bduix.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bdvah.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bdww7.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bdx.spymail.one",
+      "parent": "spymail.one"
+    },
+    {
+      "domain": "bdyii.anonbox.net",
+      "parent": "anonbox.net"
+    },
+    {
+      "domain": "bdzj.laste.ml",
+      "parent": "laste.ml"
+    },
+    {
+      "domain": "be.emlpro.com",
+      "parent": "emlpro.com"
+    },
+    {
+      "domain": "beekv.anonbox.net",
+      "parent": "anonbox.net"
+    }
+  ],
+  "description": "Sample of 0.1.0 parent-walk subdomain hits that 0.3.0 missed; 0.3.1 must recover static parent matching."
+}
